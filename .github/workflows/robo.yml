@@ -1,0 +1,53 @@
+name: Robo - monta artes e videos
+on:
+  push:
+    paths:
+      - "20*/manifesto.json"
+      - "20*/codigos.json"
+      - "20*/originais/**"
+      - "20*/video/post?.mp4"
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Pastas dos dias (ex.: 2026-11-30 2026-12-01)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: robo
+  cancel-in-progress: false
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar ferramentas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow numpy opencv-python-headless
+      - name: Descobrir dias alterados
+        id: dias
+        run: |
+          if [ -n "${{ github.event.inputs.dias }}" ]; then
+            echo "lista=${{ github.event.inputs.dias }}" >> "$GITHUB_OUTPUT"
+          else
+            L=$(git diff --name-only HEAD~1 HEAD | grep -oE '^20[0-9]{2}-[0-9]{2}-[0-9]{2}' | sort -u | tr '\n' ' ')
+            echo "lista=$L" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Montar
+        if: steps.dias.outputs.lista != ''
+        run: python3 tools/robo.py ${{ steps.dias.outputs.lista }}
+      - name: Salvar resultado
+        if: steps.dias.outputs.lista != ''
+        run: |
+          git config user.name "robo-daily-lulu"
+          git config user.email "robo@users.noreply.github.com"
+          git add -A ${{ steps.dias.outputs.lista }}
+          git diff --cached --quiet && exit 0
+          git commit -m "Robo: artes de ${{ steps.dias.outputs.lista }} [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
