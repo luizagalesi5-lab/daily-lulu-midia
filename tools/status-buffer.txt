@@ -1,0 +1,2 @@
+2026-11-29T08:48 chave do Buffer: ok
+rascunhos: ('6b0be6f86c638cc069a21468', None) | ('6b0be6f926fc92a50f0f2987', None)
