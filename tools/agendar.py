@@ -84,7 +84,7 @@ def main():
         for it in [{"canal": "pinterest", "texto": "TESTE (rascunho)", "imagem": "post2-1-pin.jpg", "titulo": "Teste",
                     "pasta": "1094867428102110306", "link": "https://s.shopee.com.br/9pgDxkdUCV", "dueAt": "2026-12-31T12:00:00-03:00"},
                    {"canal": "instagram", "texto": "TESTE (rascunho)", "video": "video/post2-final.mp4", "dueAt": "2026-12-31T12:00:00-03:00"}]:
-            e = entrada(it, base); e["saveToDraft"] = True; e.pop("mode"); e.pop("dueAt")
+            e = entrada(it, base); e["saveToDraft"] = True
             res.append(str(chama(e)))
         open("tools/status-buffer.txt", "a").write("rascunhos: " + " | ".join(res) + "\n"); print(res); return
     sha, dias = sys.argv[1], sys.argv[2:]
