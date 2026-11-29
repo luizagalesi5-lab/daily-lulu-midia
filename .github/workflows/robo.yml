@@ -4,8 +4,12 @@ on:
     paths:
       - "20*/manifesto.json"
       - "20*/codigos.json"
+      - "20*/agenda.json"
       - "20*/originais/**"
       - "20*/video/post?.mp4"
+      - "tools/checar-buffer"
+  schedule:
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       dias:
@@ -26,28 +30,48 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Instalar ferramentas
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q pillow numpy opencv-python-headless
-      - name: Descobrir dias alterados
+      - name: Descobrir dias
         id: dias
         run: |
           if [ -n "${{ github.event.inputs.dias }}" ]; then
-            echo "lista=${{ github.event.inputs.dias }}" >> "$GITHUB_OUTPUT"
+            L="${{ github.event.inputs.dias }}"
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            L="$(TZ=America/Sao_Paulo date +%F) $(TZ=America/Sao_Paulo date -d tomorrow +%F)"
           else
             L=$(git diff --name-only HEAD~1 HEAD | grep -oE '^20[0-9]{2}-[0-9]{2}-[0-9]{2}' | sort -u | tr '\n' ' ')
-            echo "lista=$L" >> "$GITHUB_OUTPUT"
           fi
+          echo "lista=$L" >> "$GITHUB_OUTPUT"
+          git diff --name-only HEAD~1 HEAD | grep -q '^tools/checar-buffer' && echo "checar=1" >> "$GITHUB_OUTPUT" || true
+      - name: Instalar ferramentas
+        if: github.event_name != 'schedule' && steps.dias.outputs.lista != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow numpy opencv-python-headless
       - name: Montar
-        if: steps.dias.outputs.lista != ''
+        if: github.event_name != 'schedule' && steps.dias.outputs.lista != ''
         run: python3 tools/robo.py ${{ steps.dias.outputs.lista }}
-      - name: Salvar resultado
+      - name: Salvar artes
         if: steps.dias.outputs.lista != ''
         run: |
           git config user.name "robo-daily-lulu"
           git config user.email "robo@users.noreply.github.com"
-          git add -A ${{ steps.dias.outputs.lista }}
-          git diff --cached --quiet && exit 0
-          git commit -m "Robo: artes de ${{ steps.dias.outputs.lista }} [skip ci]"
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          for d in ${{ steps.dias.outputs.lista }}; do [ -d "$d" ] && git add -A "$d"; done
+          git diff --cached --quiet || git commit -m "Robo: artes de ${{ steps.dias.outputs.lista }} [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Agendar no Buffer
+        if: steps.dias.outputs.lista != ''
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python3 tools/agendar.py "$(git rev-parse HEAD)" ${{ steps.dias.outputs.lista }}
+          for d in ${{ steps.dias.outputs.lista }}; do [ -f "$d/agendado.json" ] && git add "$d/agendado.json"; done
+          git diff --cached --quiet || git commit -m "Robo: agendamentos de ${{ steps.dias.outputs.lista }} [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Checar chave do Buffer
+        if: steps.dias.outputs.checar == '1'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python3 tools/agendar.py --checa
+          git add tools/status-buffer.txt && git commit -m "Robo: checagem do Buffer [skip ci]" && \
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
