@@ -38,7 +38,7 @@ jobs:
           elif [ "${{ github.event_name }}" = "schedule" ]; then
             L="$(TZ=America/Sao_Paulo date +%F) $(TZ=America/Sao_Paulo date -d tomorrow +%F)"
           else
-            L=$(git diff --name-only HEAD~1 HEAD | grep -oE '^20[0-9]{2}-[0-9]{2}-[0-9]{2}' | sort -u | tr '\n' ' ')
+            L=$(git diff --name-only HEAD~1 HEAD | grep -oE '^20[0-9]{2}-[0-9]{2}-[0-9]{2}' | sort -u | tr '\n' ' ' || true)
           fi
           echo "lista=$L" >> "$GITHUB_OUTPUT"
           git diff --name-only HEAD~1 HEAD | grep -q '^tools/checar-buffer' && echo "checar=1" >> "$GITHUB_OUTPUT" || true
