@@ -34,7 +34,13 @@ def main(man, src, out):
                 W, H = im.size
                 if i == 1:
                     m.capa_auto(im, W, H, p["capa"], ig, p.get({"ig": "capa_topo_ig", "t7": "capa_topo_t7"}.get(ig, "capa_topo")))
-                    m.codigo(im, W, H, m.fmt(pr.get("codigo")), ig)
+                    if pr.get("codigo"):
+                        top = p.get({"ig": "capa_topo_ig", "t7": "capa_topo_t7"}.get(ig, "capa_topo")) or 0.19
+                        px = im.load(); y = int(H * top); xs = [int(W * f) for f in (0.15, 0.2, 0.25, 0.75, 0.8)]
+                        while y < H and not any(min(px[x, y]) > 245 for x in xs): y += 1
+                        while y < H and any(min(px[x, y]) > 245 for x in xs): y += 1
+                        d = ImageDraw.Draw(im); fc = ImageFont.truetype(m.PH, round(W * 0.046))
+                        d.text((W / 2, y + W * 0.02), "cód. " + m.fmt(pr["codigo"]), font=fc, fill=m.PRETO, anchor="ma")
                 else:
                     etiqueta(im, W, H, pr["nome"], "cód. " + (m.fmt(pr.get("codigo")) or "XXX-XXX-XXX"), ig)
                 im.save(os.path.join(out, f"{ {'ig': 'ig', 't7': 'tk'}.get(ig, 'post') }{n}-{i}.jpg"), quality=93)
