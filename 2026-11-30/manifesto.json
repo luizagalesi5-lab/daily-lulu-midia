@@ -1,20 +1,80 @@
 {
  "data": "2026-11-30",
  "posts": [
-  {"post": 1, "horario": "12:00", "cta": "Looks pra trabalhar no calor ✨",
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Looks pra trabalhar no calor ✨",
    "fotos": [
-    {"arquivo": "p1c.jpg", "produto": "54065206764", "num": "1", "codigo": ""},
-    {"arquivo": "p1a.jpg", "produto": "20098183647", "num": "2", "codigo": ""},
-    {"arquivo": "p1b.jpg", "produto": "23094647836", "num": "3", "codigo": ""}]},
-  {"post": 2, "horario": "18:00", "cta": "Look branco pro Réveillon 🥂",
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "54065206764",
+     "num": "1",
+     "codigo": "AQEUYAKHM"
+    },
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "20098183647",
+     "num": "2",
+     "codigo": "AYDVTUMCX"
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "23094647836",
+     "num": "3",
+     "codigo": "BUUGJENYL"
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "18:00",
+   "cta": "Look branco pro Réveillon 🥂",
    "fotos": [
-    {"arquivo": "p2a.jpg", "produto": "48768376820", "num": "1", "codigo": ""},
-    {"arquivo": "p2b.jpg", "produto": "57206527628", "num": "2", "codigo": ""},
-    {"arquivo": "p2c.jpg", "produto": "22394364427", "num": "3", "codigo": ""}]},
-  {"post": 3, "horario": "20:30", "cta": "Saídas de praia que parecem de marca ✨",
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "48768376820",
+     "num": "1",
+     "codigo": "BTVUYVJNL"
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "57206527628",
+     "num": "2",
+     "codigo": "BCVWGKWZU"
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "22394364427",
+     "num": "3",
+     "codigo": "AHCCYAKMD"
+    }
+   ]
+  },
+  {
+   "post": 3,
+   "horario": "20:30",
+   "cta": "Saídas de praia que parecem de marca ✨",
    "fotos": [
-    {"arquivo": "p3a.jpg", "produto": "22793209311", "num": "1", "codigo": ""},
-    {"arquivo": "p3b.jpg", "produto": "58268087574", "num": "2", "codigo": ""},
-    {"arquivo": "p3c.jpg", "produto": "23393231145", "num": "3", "codigo": ""}]}
+    {
+     "arquivo": "p3a.jpg",
+     "produto": "22793209311",
+     "num": "1",
+     "codigo": "CGLWHEWEA"
+    },
+    {
+     "arquivo": "p3b.jpg",
+     "produto": "58268087574",
+     "num": "2",
+     "codigo": "BWQWSSKNS"
+    },
+    {
+     "arquivo": "p3c.jpg",
+     "produto": "23393231145",
+     "num": "3",
+     "codigo": "BUUQUMBPK"
+    }
+   ]
+  }
  ]
 }
