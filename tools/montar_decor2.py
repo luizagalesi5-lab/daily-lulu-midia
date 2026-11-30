@@ -6,17 +6,23 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import montar_decor as m
 
-def etiqueta(img, W, H, nome, ig):
+def etiqueta(img, W, H, nome, cod, ig):
+    """Nome + codigo sem caixa, alinhados a esquerda, na parede. Cor (preto ou branco) escolhida pelo contraste do fundo."""
+    from PIL import ImageStat
     d = ImageDraw.Draw(img)
-    f = ImageFont.truetype(m.PH, round(W * (0.05 if ig == 'tk' else 0.055)))
-    pad = W * 0.026
-    tw = m.measure(d, nome, f)
-    asc, desc = f.getmetrics()
-    bw, bh = tw + 2 * pad, asc + desc + pad * 0.9
-    x0 = (W - bw) / 2
-    y0 = H * {'ig': 0.09, 't7': 0.09}.get(ig, 0.17)
-    d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], radius=W * 0.02, fill=(255, 255, 255))
-    m.draw_text(img, d, x0 + pad, y0 + (bh - asc - desc) / 2, nome, f, m.PRETO)
+    f = ImageFont.truetype(m.PH, round(W * (0.062 if ig == 'tk' else 0.068)))
+    fc = ImageFont.truetype(m.PH, round(W * (0.046 if ig == 'tk' else 0.05)))
+    x = W * 0.07
+    y = H * {'ig': 0.07, 't7': 0.07}.get(ig, 0.16)
+    a1, d1 = f.getmetrics(); a2, d2 = fc.getmetrics()
+    tw = max(m.measure(d, nome, f), d.textlength(cod or "", font=fc))
+    box = (int(x), int(y), int(min(W, x + tw)), int(y + a1 + d1 + a2 + d2))
+    lum = ImageStat.Stat(img.convert("L").crop(box)).mean[0]
+    cor = m.PRETO if lum > 140 else (255, 255, 255)
+    m.draw_text(img, d, x, y, nome, f, cor)
+    if cod:
+        d.text((x, y + (a1 + d1) * 1.0), cod, font=fc, fill=cor)
+    return lum
 
 def main(man, src, out):
     M = json.load(open(man)); os.makedirs(out, exist_ok=True)
@@ -28,9 +34,9 @@ def main(man, src, out):
                 W, H = im.size
                 if i == 1:
                     m.capa_auto(im, W, H, p["capa"], ig, p.get({"ig": "capa_topo_ig", "t7": "capa_topo_t7"}.get(ig, "capa_topo")))
+                    m.codigo(im, W, H, m.fmt(pr.get("codigo")), ig)
                 else:
-                    etiqueta(im, W, H, pr["nome"], ig)
-                m.codigo(im, W, H, m.fmt(pr.get("codigo")), ig)
+                    etiqueta(im, W, H, pr["nome"], "cód. " + (m.fmt(pr.get("codigo")) or "XXX-XXX-XXX"), ig)
                 im.save(os.path.join(out, f"{ {'ig': 'ig', 't7': 'tk'}.get(ig, 'post') }{n}-{i}.jpg"), quality=93)
 
 if __name__ == "__main__":
