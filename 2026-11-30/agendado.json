@@ -1,16 +1,4 @@
 {
- "ig-1": {
-  "erro": "horário já passou"
- },
- "pin-1-1": {
-  "erro": "horário já passou"
- },
- "pin-1-2": {
-  "erro": "horário já passou"
- },
- "pin-1-3": {
-  "erro": "horário já passou"
- },
  "pin-2-1": {
   "id": "6b0dba85a5d374c1a86c545a",
   "dueAt": "2026-11-30T18:15:00-03:00"
