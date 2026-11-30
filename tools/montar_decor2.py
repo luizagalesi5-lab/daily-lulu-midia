@@ -27,7 +27,7 @@ def main(man, src, out):
             for im, ig in ((tk, 'tk'), (ig_im, 'ig'), (t7, 't7')):
                 W, H = im.size
                 if i == 1:
-                    m.capa_auto(im, W, H, p["capa"], ig)
+                    m.capa_auto(im, W, H, p["capa"], ig, p.get({"ig": "capa_topo_ig", "t7": "capa_topo_t7"}.get(ig, "capa_topo")))
                 else:
                     etiqueta(im, W, H, pr["nome"], ig)
                 m.codigo(im, W, H, m.fmt(pr.get("codigo")), ig)
