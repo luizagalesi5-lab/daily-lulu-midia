@@ -15,7 +15,8 @@ import json, os, sys, urllib.request, datetime
 
 API = "https://api.buffer.com"
 REPO = "luizagalesi5-lab/daily-lulu-midia"
-CANAL = {"instagram": "6ae3ee072f1f5ed64818a960", "pinterest": "6aea0eb3e29c69a1714cf5e9"}
+CANAL = {"instagram": "6ae3ee072f1f5ed64818a960", "pinterest": "6aea0eb3e29c69a1714cf5e9",
+         "decor_instagram": "6aefecc362b70b94b0b8659f"}  # decor_instagram = @ do Decor da Lulu
 ENUMS = {"schedulingType", "mode", "type"}
 
 
@@ -46,7 +47,7 @@ def chama(entrada):
 def entrada(it, base):
     e = {"channelId": CANAL[it["canal"]], "text": it["texto"], "schedulingType": "automatic",
          "mode": "customScheduled", "dueAt": it["dueAt"]}
-    if it["canal"] == "instagram":
+    if it["canal"] in ("instagram", "decor_instagram"):
         if it.get("video"):
             e["assets"] = [{"video": {"url": base + it["video"]}}]
             e["metadata"] = {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": False}}

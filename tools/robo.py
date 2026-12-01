@@ -69,6 +69,11 @@ def main():
         if not os.path.exists(os.path.join(dia, "manifesto.json")):
             print("sem manifesto:", dia); continue
         print(dia, "códigos aplicados:", aplica_codigos(dia))
+        if dia.startswith("decor/"):
+            # Decor da Lulu: 1 peça por foto; sai em <dia>/saida/ (postN-i, tkN-i, igN-i)
+            subprocess.run(["python3", f"{T}/montar_decor2.py", os.path.join(dia, "manifesto.json"), dia,
+                            os.path.join(dia, "saida")], check=True)
+            continue
         subprocess.run(["python3", f"{T}/montar_dia.py", dia], check=True)
         subprocess.run(["python3", f"{T}/montar_tt34.py", dia, os.path.join(dia, "tt")], check=True)
         video(dia)
