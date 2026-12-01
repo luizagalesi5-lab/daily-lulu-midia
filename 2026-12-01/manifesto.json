@@ -1,0 +1,80 @@
+{
+    "data": "2026-12-01",
+    "posts": [
+        {
+            "post": 1,
+            "horario": "12:00",
+            "cta": "Conjuntos de linho que parecem de marca ✨",
+            "fotos": [
+                {
+                    "arquivo": "p1a.jpg",
+                    "produto": "51204161256",
+                    "num": "1",
+                    "codigo": ""
+                },
+                {
+                    "arquivo": "p1b.jpg",
+                    "produto": "58259704987",
+                    "num": "2",
+                    "codigo": ""
+                },
+                {
+                    "arquivo": "p1c.jpg",
+                    "produto": "22093864960",
+                    "num": "3",
+                    "codigo": ""
+                }
+            ]
+        },
+        {
+            "post": 2,
+            "horario": "18:00",
+            "cta": "Vestidos de cetim pras festas de fim de ano 🥂",
+            "fotos": [
+                {
+                    "arquivo": "p2a.jpg",
+                    "produto": "22899558554",
+                    "num": "1",
+                    "codigo": ""
+                },
+                {
+                    "arquivo": "p2b.jpg",
+                    "produto": "58216196859",
+                    "num": "2",
+                    "codigo": ""
+                },
+                {
+                    "arquivo": "p2c.jpg",
+                    "produto": "22898955062",
+                    "num": "3",
+                    "codigo": ""
+                }
+            ]
+        },
+        {
+            "post": 3,
+            "horario": "20:30",
+            "cta": "Vestidinhos delicados pro calor 🌸",
+            "fotos": [
+                {
+                    "arquivo": "p3a.jpg",
+                    "produto": "21299596956",
+                    "num": "1",
+                    "codigo": ""
+                },
+                {
+                    "arquivo": "p3b.jpg",
+                    "produto": "58253274455",
+                    "num": "2",
+                    "codigo": ""
+                },
+                {
+                    "arquivo": "p3c.jpg",
+                    "produto": "44752674928",
+                    "num": "3",
+                    "codigo": ""
+                }
+            ]
+        }
+    ]
+}
