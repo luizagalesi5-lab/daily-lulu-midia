@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-01",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "sua cozinha não precisa ser sem graça pt2 🐱",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1201-1.jpg",
+     "produto": "19019398348",
+     "nome": "caneca gatinha rosa",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1201-2.jpg",
+     "produto": "18797808891",
+     "nome": "saleiro de cerâmica",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1201-3.jpg",
+     "produto": "23197617394",
+     "nome": "porta papel-toalha gatinhos",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1201-4.jpg",
+     "produto": "58259522711",
+     "nome": "porta-temperos giratório",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1201-5.jpg",
+     "produto": "22894637959",
+     "nome": "porta-ovos galinha d'angola",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1201-6.jpg",
+     "produto": "23692996346",
+     "nome": "suporte de tampa e colher",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
