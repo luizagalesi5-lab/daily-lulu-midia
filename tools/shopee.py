@@ -76,16 +76,22 @@ def num(v, padrao=0.0):
 def buscar_termo(termo, limite):
     """Duas ordenações (mais vendidos e maior comissão) para não perder bons itens."""
     achados, erros = {}, []
-    for sort in (2, 5):
-        q = ("query($k:String,$s:Int,$l:Int){productOfferV2(keyword:$k,sortType:$s,page:1,limit:$l)"
-             "{nodes{" + CAMPOS + "}}}")
-        r = chamar(q, {"k": termo, "s": sort, "l": limite})
-        if "errors" in r or "http_error" in r:
-            erros.append(json.dumps(r.get("errors") or r, ensure_ascii=False)[:300])
-            continue
-        for n in ((r.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []:
-            achados[str(n.get("itemId"))] = n
-        time.sleep(1)
+    q = ("query($k:String,$s:Int,$p:Int,$l:Int){productOfferV2(keyword:$k,sortType:$s,page:$p,limit:$l)"
+         "{nodes{" + CAMPOS + "}}}")
+    # 1 = relevância, 2 = mais vendidos, 5 = maior comissão; 2 páginas de cada.
+    for sort in (2, 5, 1):
+        for pagina in (1, 2):
+            for tentativa in range(4):  # a API devolve "System Error" [10000] quando recebe pedidos rápidos demais
+                r = chamar(q, {"k": termo, "s": sort, "p": pagina, "l": limite})
+                if "errors" not in r and "http_error" not in r:
+                    break
+                time.sleep(4 * (tentativa + 1))
+            else:
+                erros.append(f"sort {sort} p{pagina}: " + json.dumps(r.get("errors") or r, ensure_ascii=False)[:200])
+                continue
+            for n in ((r.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []:
+                achados[str(n.get("itemId"))] = n
+            time.sleep(2)
     return achados, erros
 
 
@@ -113,7 +119,7 @@ def busca(pasta):
         if iid in excluir or com < min_com or vendas <= min_vendas or preco > max_preco or nota < min_nota:
             continue
         nome = n.get("productName") or ""
-        if re.search(r"lingerie|calcinha|suti[aã]|cueca|infantil|masculin", nome, re.I):
+        if re.search(r"lingerie|calcinha|suti[aã]|cueca|infantil|masculin|beb[eê]|rec[eé]m[ -]nascid|crian[cç]a|menina|meses|anos\b|batizado|anágua|anagua|saiote|suplex|fitness", nome, re.I):
             continue
         candidatos.append({
             "itemId": iid, "nome": nome[:90], "comissao": round(com, 3), "vendas": int(vendas),
