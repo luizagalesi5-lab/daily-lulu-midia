@@ -1,10 +1,25 @@
 """Shopee Afiliados - Open API (GraphQL). Credenciais vêm dos secrets
 SHOPEE_APP_ID e SHOPEE_SECRET do GitHub; nunca são impressas.
-Uso: python3 tools/shopee.py --checa   -> grava tools/status-shopee.txt
+
+Uso:
+  python3 tools/shopee.py --checa   -> grava tools/status-shopee.txt
+  python3 tools/shopee.py --auto    -> para cada pasta AAAA-MM-DD/:
+      busca.json     sem candidatos.json -> busca por termos e grava candidatos.json
+      escolhidos.json sem links.json     -> gera links de afiliado (Sub ID por rede) em links.json
+
+busca.json:
+  {"termos": ["vestido longo chiffon babado", ...],
+   "excluir": ["<itemId já usado>", ...],          (opcional)
+   "minComissao": 0.10, "minVendas": 300, "maxPreco": 200, "minNota": 4.5, "porTermo": 50}  (opcionais)
+escolhidos.json:
+  {"itens": ["<itemId>", ...]}   ou   {"itens": [{"itemId": "...", "url": "<link do anúncio>"}]}
 """
-import hashlib, json, os, sys, time, urllib.request, urllib.error
+import glob, hashlib, json, os, re, sys, time, urllib.request, urllib.error
 
 URL = "https://open-api.affiliate.shopee.com.br/graphql"
+REDES = ["instagram", "pinterest", "tiktok"]
+CAMPOS = ("itemId productName commissionRate sales priceMin priceMax ratingStar "
+          "shopName shopId productLink offerLink imageUrl")
 
 
 def chamar(query, variables=None):
@@ -49,6 +64,128 @@ def checa():
     print(txt.splitlines()[0])
 
 
+# ---------- busca ----------
+
+def num(v, padrao=0.0):
+    try:
+        return float(v)
+    except (TypeError, ValueError):
+        return padrao
+
+
+def buscar_termo(termo, limite):
+    """Duas ordenações (mais vendidos e maior comissão) para não perder bons itens."""
+    achados, erros = {}, []
+    for sort in (2, 5):
+        q = ("query($k:String,$s:Int,$l:Int){productOfferV2(keyword:$k,sortType:$s,page:1,limit:$l)"
+             "{nodes{" + CAMPOS + "}}}")
+        r = chamar(q, {"k": termo, "s": sort, "l": limite})
+        if "errors" in r or "http_error" in r:
+            erros.append(json.dumps(r.get("errors") or r, ensure_ascii=False)[:300])
+            continue
+        for n in ((r.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []:
+            achados[str(n.get("itemId"))] = n
+        time.sleep(1)
+    return achados, erros
+
+
+def busca(pasta):
+    cfg = json.load(open(os.path.join(pasta, "busca.json"), encoding="utf-8"))
+    excluir = {str(x) for x in cfg.get("excluir", [])}
+    min_com = num(cfg.get("minComissao"), 0.10)
+    min_vendas = num(cfg.get("minVendas"), 300)
+    max_preco = num(cfg.get("maxPreco"), 200)
+    min_nota = num(cfg.get("minNota"), 4.5)
+    limite = int(cfg.get("porTermo", 50))
+
+    todos, erros, por_termo = {}, [], {}
+    for termo in cfg.get("termos", []):
+        achados, e = buscar_termo(termo, limite)
+        erros += [f"{termo}: {x}" for x in e]
+        por_termo[termo] = len(achados)
+        for iid, n in achados.items():
+            n.setdefault("_termo", termo)
+            todos.setdefault(iid, n)
+
+    candidatos = []
+    for iid, n in todos.items():
+        com, vendas, preco, nota = num(n.get("commissionRate")), num(n.get("sales")), num(n.get("priceMin")), num(n.get("ratingStar"))
+        if iid in excluir or com < min_com or vendas <= min_vendas or preco > max_preco or nota < min_nota:
+            continue
+        nome = n.get("productName") or ""
+        if re.search(r"lingerie|calcinha|suti[aã]|cueca|infantil|masculin", nome, re.I):
+            continue
+        candidatos.append({
+            "itemId": iid, "nome": nome[:90], "comissao": round(com, 3), "vendas": int(vendas),
+            "preco": round(preco, 2), "precoMax": round(num(n.get("priceMax")), 2), "nota": round(nota, 2),
+            "loja": n.get("shopName"), "shopId": str(n.get("shopId")), "termo": n.get("_termo"),
+            "anuncio": n.get("productLink"), "imagem": n.get("imageUrl"),
+        })
+    # Comissão pesa mais (objetivo nº 1), vendas como prova social.
+    candidatos.sort(key=lambda c: (c["comissao"] >= 0.20, c["comissao"] * min(c["vendas"], 20000)), reverse=True)
+    saida = {"geradoEm": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "porTermo": por_termo,
+             "total": len(candidatos), "candidatos": candidatos[:60]}
+    if erros:
+        saida["erros"] = erros[:10]
+    json.dump(saida, open(os.path.join(pasta, "candidatos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{pasta}: {len(candidatos)} candidatos ({len(todos)} achados, {len(erros)} erros)")
+
+
+# ---------- links ----------
+
+def link_curto(url, sub):
+    q = "mutation($u:String!,$s:[String]){generateShortLink(input:{originUrl:$u,subIds:$s}){shortLink}}"
+    r = chamar(q, {"u": url, "s": [sub]})
+    link = (((r.get("data") or {}).get("generateShortLink") or {}).get("shortLink"))
+    if not link:
+        raise RuntimeError(json.dumps(r.get("errors") or r, ensure_ascii=False)[:300])
+    return link
+
+
+def links(pasta):
+    cfg = json.load(open(os.path.join(pasta, "escolhidos.json"), encoding="utf-8"))
+    saida, erros = {}, []
+    for item in cfg.get("itens", []):
+        if isinstance(item, dict):
+            iid, url = str(item.get("itemId")), item.get("url")
+        else:
+            iid, url = str(item), None
+        if not url:
+            q = "query($i:Int64){productOfferV2(itemId:$i,limit:1){nodes{productLink}}}"
+            r = chamar(q, {"i": int(iid)})
+            nodes = ((r.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
+            url = nodes[0].get("productLink") if nodes else None
+        if not url:
+            erros.append(f"{iid}: anúncio não encontrado")
+            continue
+        saida[iid] = {"anuncio": url}
+        for rede in REDES:
+            try:
+                saida[iid][rede] = link_curto(url, rede)
+            except Exception as e:
+                erros.append(f"{iid}/{rede}: {e}")
+            time.sleep(1)
+    res = {"geradoEm": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "links": saida}
+    if erros:
+        res["erros"] = erros
+    json.dump(res, open(os.path.join(pasta, "links.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{pasta}: links de {len(saida)} itens ({len(erros)} erros)")
+
+
+def auto():
+    for pasta in sorted(glob.glob("20[0-9][0-9]-[01][0-9]-[0-3][0-9]")):
+        tem = lambda f: os.path.exists(os.path.join(pasta, f))
+        try:
+            if tem("busca.json") and not tem("candidatos.json"):
+                busca(pasta)
+            if tem("escolhidos.json") and not tem("links.json"):
+                links(pasta)
+        except Exception as e:
+            print(f"{pasta}: erro {type(e).__name__}: {e}")
+
+
 if __name__ == "__main__":
     if "--checa" in sys.argv:
         checa()
+    if "--auto" in sys.argv:
+        auto()
