@@ -140,7 +140,7 @@ def busca(pasta):
 # ---------- links ----------
 
 def link_curto(url, sub):
-    q = "mutation($u:String!,$s:[String]){generateShortLink(input:{originUrl:$u,subIds:$s}){shortLink}}"
+    q = "mutation($u:String!,$s:[String!]){generateShortLink(input:{originUrl:$u,subIds:$s}){shortLink}}"
     r = chamar(q, {"u": url, "s": [sub]})
     link = (((r.get("data") or {}).get("generateShortLink") or {}).get("shortLink"))
     if not link:
