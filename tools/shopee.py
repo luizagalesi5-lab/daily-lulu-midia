@@ -151,11 +151,20 @@ def link_curto(url, sub):
 def links(pasta):
     cfg = json.load(open(os.path.join(pasta, "escolhidos.json"), encoding="utf-8"))
     saida, erros = {}, []
+    # Endereço do anúncio: primeiro o que as buscas já trouxeram (candidatos.json de qualquer dia).
+    conhecidos = {}
+    for f in glob.glob("*/candidatos.json"):
+        try:
+            for c in json.load(open(f, encoding="utf-8")).get("candidatos", []):
+                conhecidos[str(c.get("itemId"))] = c.get("anuncio")
+        except Exception:
+            pass
     for item in cfg.get("itens", []):
         if isinstance(item, dict):
             iid, url = str(item.get("itemId")), item.get("url")
         else:
             iid, url = str(item), None
+        url = url or conhecidos.get(iid)
         if not url:
             q = "query($i:Int64){productOfferV2(itemId:$i,limit:1){nodes{productLink}}}"
             r = chamar(q, {"i": int(iid)})
