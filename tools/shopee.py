@@ -153,7 +153,7 @@ def links(pasta):
     saida, erros = {}, []
     # Endereço do anúncio: primeiro o que as buscas já trouxeram (candidatos.json de qualquer dia).
     conhecidos = {}
-    for f in glob.glob("*/candidatos.json"):
+    for f in glob.glob("*/candidatos.json") + glob.glob("decor/*/candidatos.json"):
         try:
             for c in json.load(open(f, encoding="utf-8")).get("candidatos", []):
                 conhecidos[str(c.get("itemId"))] = c.get("anuncio")
@@ -188,7 +188,8 @@ def links(pasta):
 
 
 def auto():
-    for pasta in sorted(glob.glob("20[0-9][0-9]-[01][0-9]-[0-3][0-9]")):
+    dias = "20[0-9][0-9]-[01][0-9]-[0-3][0-9]"
+    for pasta in sorted(glob.glob(dias) + glob.glob("decor/" + dias)):  # Daily da Lulu e Decor da Lulu
         tem = lambda f: os.path.exists(os.path.join(pasta, f))
         try:
             if tem("busca.json") and not tem("candidatos.json"):
