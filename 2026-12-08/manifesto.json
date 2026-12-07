@@ -1,0 +1,80 @@
+{
+ "data": "2026-12-08",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Blusas frente única que parecem Zara ✨",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "22994410939",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "58210236962",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "58210936726",
+     "num": "3",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "18:00",
+   "cta": "Vestidos longos que parecem de marca 💃",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "54555084337",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "22494178834",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "22594645044",
+     "num": "3",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 3,
+   "horario": "20:30",
+   "cta": "Conjuntos de saia longa pro fim de ano 🥂",
+   "fotos": [
+    {
+     "arquivo": "p3a.jpg",
+     "produto": "58209245773",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p3b.jpg",
+     "produto": "58254632985",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p3c.jpg",
+     "produto": "58209245864",
+     "num": "3",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
