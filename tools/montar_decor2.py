@@ -38,7 +38,9 @@ def main(man, src, out):
                         top = p.get({"ig": "capa_topo_ig", "t7": "capa_topo_t7"}.get(ig, "capa_topo")) or 0.19
                         px = im.load(); y = int(H * top); xs = [int(W * f) for f in (0.15, 0.2, 0.25, 0.75, 0.8)]
                         while y < H and not any(min(px[x, y]) > 245 for x in xs): y += 1
-                        while y < H and any(min(px[x, y]) > 245 for x in xs): y += 1
+                        # desce ate o fim da caixa branca: so para depois de 4% da altura sem branco (as letras pretas nao contam como fim)
+                        branco = lambda yy: any(min(px[x, yy]) > 245 for x in xs)
+                        while y < H and any(branco(yy) for yy in range(y, min(H, y + int(H * 0.04)))): y += 1
                         d = ImageDraw.Draw(im); fc = ImageFont.truetype(m.PH, round(W * 0.046))
                         d.text((W / 2, y + W * 0.02), "cód. " + m.fmt(pr["codigo"]), font=fc, fill=m.PRETO, anchor="ma")
                 else:
