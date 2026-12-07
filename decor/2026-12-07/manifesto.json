@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-07",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Natal clean que parece de loja de decoração 🎄",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1207-1.jpg",
+     "produto": "58206607459",
+     "nome": "kit Natal 5 peças branco",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1207-2.jpg",
+     "produto": "58271159356",
+     "nome": "2 mini árvores de Natal",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1207-3.jpg",
+     "produto": "58270483893",
+     "nome": "3 mini renas de cerâmica",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1207-4.jpg",
+     "produto": "22099401571",
+     "nome": "kit 6 vasos bege e dourado",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1207-5.jpg",
+     "produto": "23398517429",
+     "nome": "6 copos para vela",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1207-6.jpg",
+     "produto": "22395387155",
+     "nome": "argola de guardanapo canelada",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
