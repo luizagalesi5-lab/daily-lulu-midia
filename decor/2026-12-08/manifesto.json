@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-08",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Natal aconchegante com cara de loja de decoração ✨",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1208-1.jpg",
+     "produto": "58219796974",
+     "nome": "presépio minimalista com vela",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1208-2.jpg",
+     "produto": "22495387526",
+     "nome": "2 casinhas de Natal com LED",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1208-3.jpg",
+     "produto": "53921085900",
+     "nome": "coroa do advento moderna",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1208-4.jpg",
+     "produto": "58272834377",
+     "nome": "bandeja espelhada dourada",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1208-5.jpg",
+     "produto": "19896861057",
+     "nome": "6 taças de vidro canelado",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1208-6.jpg",
+     "produto": "58268545357",
+     "nome": "porta-vela de laço verde",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
