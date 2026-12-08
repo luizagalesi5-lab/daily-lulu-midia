@@ -1,4 +1,1 @@
-ok (2026-12-08 18:29 UTC)
-- 58207044987 | com. 0.1 | vendas 31211 | Sutiã Adesivo Push up Invisível Sem Alças para Mulheres Reut
-- 58204813363 | com. 0.03 | vendas 6820 | Vestido longo casual basico feminino ribana canelada manga m
-offerLink: tem
+erro: {"errors": [{"message": "error [10000]: System Error", "path": ["productOfferV2"], "extensions": {"code": 10000, "message": "System Error"}}]}
