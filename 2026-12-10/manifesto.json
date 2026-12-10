@@ -3,26 +3,26 @@
  "posts": [
   {
    "post": 1,
-   "horario": "12:00",
+   "horario": "19:00",
    "cta": "Vestidos de renda que parecem de marca ✨",
    "fotos": [
     {
      "arquivo": "p1a.jpg",
      "produto": "23294397954",
      "num": "1",
-     "codigo": ""
+     "codigo": "AMKTGUVCG"
     },
     {
      "arquivo": "p1b.jpg",
      "produto": "46607806406",
      "num": "2",
-     "codigo": ""
+     "codigo": "BBJKDQYSF"
     },
     {
      "arquivo": "p1c.jpg",
      "produto": "23798891761",
      "num": "3",
-     "codigo": ""
+     "codigo": "BYAYHSDDN"
     }
    ]
   },
@@ -35,19 +35,19 @@
      "arquivo": "p2a.jpg",
      "produto": "58271068618",
      "num": "1",
-     "codigo": ""
+     "codigo": "CAWJMVSNJ"
     },
     {
      "arquivo": "p2b.jpg",
      "produto": "23893766040",
      "num": "2",
-     "codigo": ""
+     "codigo": "ATYJDYBLG"
     },
     {
      "arquivo": "p2c.jpg",
      "produto": "22493420039",
      "num": "3",
-     "codigo": ""
+     "codigo": "AHRCWTARF"
     }
    ]
   },
@@ -60,19 +60,19 @@
      "arquivo": "p3a.jpg",
      "produto": "23393215115",
      "num": "1",
-     "codigo": ""
+     "codigo": "CDSDCFULY"
     },
     {
      "arquivo": "p3b.jpg",
      "produto": "58268235850",
      "num": "2",
-     "codigo": ""
+     "codigo": "CHWPMYBQH"
     },
     {
      "arquivo": "p3c.jpg",
      "produto": "58271189665",
      "num": "3",
-     "codigo": ""
+     "codigo": "AYNYZMKRB"
     }
    ]
   }
