@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-10",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "sua cozinha não precisa ser sem graça pt3 🍌",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1210-1.jpg",
+     "produto": "22292953138",
+     "nome": "kit 11 potes com tampa de bambu",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1210-2.jpg",
+     "produto": "23500633595",
+     "nome": "porta-tempero de parede com papel-toalha",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1210-3.jpg",
+     "produto": "22394335863",
+     "nome": "escorredor de louça 2 andares",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1210-4.jpg",
+     "produto": "23498464792",
+     "nome": "carrinho organizador 3 prateleiras",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1210-5.jpg",
+     "produto": "22194177725",
+     "nome": "tábua de bambu com alça",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1210-6.jpg",
+     "produto": "58214758757",
+     "nome": "suporte porta-banana",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
