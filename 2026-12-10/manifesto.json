@@ -1,0 +1,80 @@
+{
+ "data": "2026-12-10",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Vestidos de renda que parecem de marca ✨",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "23294397954",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "46607806406",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "23798891761",
+     "num": "3",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "18:00",
+   "cta": "Qual você usaria no fim de ano? 🥂",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "58271068618",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "23893766040",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "22493420039",
+     "num": "3",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 3,
+   "horario": "20:30",
+   "cta": "Looks claros pro verão ☀️",
+   "fotos": [
+    {
+     "arquivo": "p3a.jpg",
+     "produto": "23393215115",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p3b.jpg",
+     "produto": "58268235850",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p3c.jpg",
+     "produto": "58271189665",
+     "num": "3",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
