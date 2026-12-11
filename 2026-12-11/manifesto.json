@@ -1,0 +1,80 @@
+{
+ "data": "2026-12-11",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "21:00",
+   "cta": "Vestidos longos fluidos pra amar 🌸",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58203275161",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "23399653375",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "22598796458",
+     "num": "3",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "21:30",
+   "cta": "Qual você usaria no verão? ☀️",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "53715366803",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "58268876502",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "23098404666",
+     "num": "3",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 3,
+   "horario": "22:00",
+   "cta": "Looks leves pro calor ✨",
+   "fotos": [
+    {
+     "arquivo": "p3a.jpg",
+     "produto": "22397913336",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p3b.jpg",
+     "produto": "23693635654",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p3c.jpg",
+     "produto": "58268140020",
+     "num": "3",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
