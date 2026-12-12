@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-11",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Sala e quarto aconchegantes gastando pouco ✨",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1211-1.jpg",
+     "produto": "20239618122",
+     "nome": "abajur de madeira",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1211-2.jpg",
+     "produto": "20397408069",
+     "nome": "espelho orgânico de parede",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1211-3.jpg",
+     "produto": "21897729037",
+     "nome": "kit 2 difusores coração",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1211-4.jpg",
+     "produto": "21899570619",
+     "nome": "6 vasinhos com plantinha",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1211-5.jpg",
+     "produto": "58219698914",
+     "nome": "kit 2 vasos cachepot",
+     "codigo": ""
+    },
+    {
+     "arquivo": "decor-1211-6.jpg",
+     "produto": "44368239281",
+     "nome": "tapete boho clean",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
