@@ -1,0 +1,66 @@
+{
+ "itens": [
+  {
+   "chave": "ig-1",
+   "canal": "instagram",
+   "dueAt": "2026-12-13T20:30:00-03:00",
+   "texto": "Looks da Shopee pra arrasar no Natal e no Réveillon 🥂\nVermelho, branco, chocolate ou azul-marinho: qual você usaria?\nO código de cada peça tá na foto: copia e cola na busca da Shopee!\n\n#lookfesta #vestidodefesta #vestidolongo #modafeminina #roupasfemininas #dailydalulu",
+   "imagens": [
+    "igr1-1.jpg",
+    "igr1-2.jpg",
+    "igr1-3.jpg",
+    "igr1-4.jpg"
+   ],
+   "alt": [
+    "Modelo com vestido longo vermelho de tricô com fenda",
+    "Modelo com vestido longo branco de tricô rendado",
+    "Modelo com vestido curto chocolate frente única com babado",
+    "Modelo com vestido longo azul-marinho de alfaiataria com laço nas costas"
+   ]
+  },
+  {
+   "chave": "pin-1-1",
+   "canal": "pinterest",
+   "dueAt": "2026-12-13T20:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido longo de tricô com fenda, para festa, Natal e Ano Novo.\n\nCódigo da peça na Shopee: CHU-VKE-LJL\n#vestidolongo #lookfesta #modafeminina",
+   "imagem": "post1-1-pin.jpg",
+   "alt": "Modelo com vestido longo vermelho de tricô com fenda",
+   "titulo": "Vestido vermelho longo de tricô para o Natal 🎄 achadinho da Shopee",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/5AumaVJAo6"
+  },
+  {
+   "chave": "pin-1-2",
+   "canal": "pinterest",
+   "dueAt": "2026-12-13T21:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido longo de tricô rendado em linha, tomara que caia, com fendas.\n\nCódigo da peça na Shopee: BRA-AMR-SQS\n#vestidolongo #lookverao #modafeminina",
+   "imagem": "post1-2-pin.jpg",
+   "alt": "Modelo com vestido longo branco de tricô rendado",
+   "titulo": "Vestido branco longo de tricô rendado para o Réveillon 🤍",
+   "pasta": "1094867428101989956",
+   "link": "https://s.shopee.com.br/1gKuQ4o1mf"
+  },
+  {
+   "chave": "pin-1-3",
+   "canal": "pinterest",
+   "dueAt": "2026-12-13T21:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido curto frente única de gola alta com babado assimétrico.\n\nCódigo da peça na Shopee: CFZ-ZEB-EER\n#lookfesta #vestidodefesta #modafeminina",
+   "imagem": "post1-3-pin.jpg",
+   "alt": "Modelo com vestido curto chocolate frente única com babado",
+   "titulo": "Vestido curto marrom de frente única para festa de fim de ano ✨",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/qlnQY3zF0"
+  },
+  {
+   "chave": "pin-1-4",
+   "canal": "pinterest",
+   "dueAt": "2026-12-13T22:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido longo de alfaiataria, tomara que caia, com laço nas costas.\n\nCódigo da peça na Shopee: ABP-KGQ-VJC\n#vestidolongo #lookconvidada #modafeminina",
+   "imagem": "post1-4-pin.jpg",
+   "alt": "Modelo com vestido longo azul-marinho de alfaiataria com laço nas costas",
+   "titulo": "Look para convidada de casamento: vestido longo azul-marinho com laço nas costas",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/3LT8P9CPbX"
+  }
+ ]
+}
