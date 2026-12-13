@@ -32,8 +32,7 @@ def envia(y, arquivo, it):
                         "tags": it.get("tags", ["decoração", "achadinhos shopee", "decor da lulu"]), "categoryId": "26",
                         "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
             "status": {"privacyStatus": "private", "publishAt": pub, "selfDeclaredMadeForKids": False,
-                       # fotos de ambiente geradas por IA (Google Flow) com aparência real -> rótulo de conteúdo sintético
-                       "containsSyntheticMedia": True}}
+                       "containsSyntheticMedia": False}}  # decisão da Luiza (13/12/2026): sem o rótulo de IA
     req = y.videos().insert(part="snippet,status", body=body,
                             media_body=MediaFileUpload(arquivo, chunksize=8 * 1024 * 1024, resumable=True))
     r = None
