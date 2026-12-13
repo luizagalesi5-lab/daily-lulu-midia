@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-14",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Sala com clima de Natal sem gastar muito 🎄",
+   "capa_topo": 0.12,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.05,
+   "fotos": [
+    {
+     "arquivo": "decor-1214-1.jpg",
+     "produto": "19298317482",
+     "nome": "trio de quadros boho",
+     "codigo": "",
+     "cenario": "sala-sofa (parede do sofá, 3/4)"
+    },
+    {
+     "arquivo": "decor-1214-2.jpg",
+     "produto": "58270705886",
+     "nome": "casinhas de Natal com luz",
+     "codigo": "",
+     "cenario": "sala-mesinha (de perto, fim do dia)"
+    },
+    {
+     "arquivo": "decor-1214-3.jpg",
+     "produto": "58214635276",
+     "nome": "kit 4 capas de almofada",
+     "codigo": "",
+     "cenario": "sala-sofa (canto do sofá, de perto)"
+    },
+    {
+     "arquivo": "decor-1214-4.jpg",
+     "produto": "58268289539",
+     "nome": "guirlanda nevada com luz",
+     "codigo": "",
+     "cenario": "sala-rack (parede, aberta)"
+    },
+    {
+     "arquivo": "decor-1214-5.jpg",
+     "produto": "58270806531",
+     "nome": "kit 3 renas douradas",
+     "codigo": "",
+     "cenario": "sala-mesinha (de cima, de perto)"
+    },
+    {
+     "arquivo": "decor-1214-6.jpg",
+     "produto": "23699144231",
+     "nome": "kit 4 mini árvores",
+     "codigo": "",
+     "cenario": "sala-rack (tampo, de perto)"
+    }
+   ]
+  }
+ ]
+}
