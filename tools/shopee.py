@@ -188,17 +188,22 @@ def links(pasta):
 
 
 def verifica(pasta):
-    """verifica.json {"itens": [itemId, ...]} -> verificado.json: o produto ainda está no ar (oferta de afiliado ativa)?"""
+    """verifica.json {"itens": [itemId | {"itemId","shopId"}]} -> verificado.json: o produto ainda tem oferta de afiliado?"""
     cfg = json.load(open(os.path.join(pasta, "verifica.json"), encoding="utf-8"))
     out = {}
-    for iid in cfg.get("itens", []):
-        q = "query($i:Int64){productOfferV2(itemId:$i,limit:1){nodes{itemId productName priceMin sales commissionRate ratingStar}}}"
+    campos = "itemId productName priceMin sales commissionRate ratingStar"
+    for it in cfg.get("itens", []):
+        iid, sid = (str(it.get("itemId")), it.get("shopId")) if isinstance(it, dict) else (str(it), None)
         try:
-            r = chamar(q, {"i": int(iid)})
+            if sid:
+                r = chamar("query($s:Int64,$i:Int64){productOfferV2(shopId:$s,itemId:$i,limit:1){nodes{%s}}}" % campos,
+                           {"s": int(sid), "i": int(iid)})
+            else:
+                r = chamar("query($i:Int64){productOfferV2(itemId:$i,limit:1){nodes{%s}}}" % campos, {"i": int(iid)})
             nodes = ((r.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
-            out[str(iid)] = dict(nodes[0], noAr=True) if nodes else {"noAr": False}
+            out[iid] = dict(nodes[0], noAr=True) if nodes else {"noAr": False, "resposta": json.dumps(r, ensure_ascii=False)[:300]}
         except Exception as e:
-            out[str(iid)] = {"erro": str(e)[:200]}
+            out[iid] = {"erro": str(e)[:200]}
         time.sleep(1)
     res = {"geradoEm": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "itens": out}
     json.dump(res, open(os.path.join(pasta, "verificado.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
