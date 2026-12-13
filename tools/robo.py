@@ -73,6 +73,8 @@ def main():
             # Decor da Lulu: 1 peça por foto; sai em <dia>/saida/ (postN-i, tkN-i, igN-i)
             subprocess.run(["python3", f"{T}/montar_decor2.py", os.path.join(dia, "manifesto.json"), dia,
                             os.path.join(dia, "saida")], check=True)
+            # Shopee Vídeo: 1 vídeo por peça, com música de domínio público (saida/shopee/sv-i.mp4)
+            subprocess.run(["python3", f"{T}/shopee_video_decor.py", dia], check=False)
             continue
         subprocess.run(["python3", f"{T}/montar_dia.py", dia], check=True)
         subprocess.run(["python3", f"{T}/montar_tt34.py", dia, os.path.join(dia, "tt")], check=True)
