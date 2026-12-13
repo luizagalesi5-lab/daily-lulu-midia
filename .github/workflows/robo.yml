@@ -73,6 +73,24 @@ jobs:
           for d in ${{ steps.dias.outputs.lista }}; do [ -f "$d/agendado.json" ] && git add "$d/agendado.json"; done
           git diff --cached --quiet || git commit -m "Robo: agendamentos de ${{ steps.dias.outputs.lista }} [skip ci]"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Agendar Shorts do Decor no YouTube
+        if: github.event_name != 'schedule' && steps.dias.outputs.lista != ''
+        continue-on-error: true
+        env:
+          YT_DECOR_CLIENT_ID: ${{ secrets.YT_DECOR_CLIENT_ID }}
+          YT_DECOR_CLIENT_SECRET: ${{ secrets.YT_DECOR_CLIENT_SECRET }}
+          YT_DECOR_REFRESH_TOKEN: ${{ secrets.YT_DECOR_REFRESH_TOKEN }}
+        run: |
+          pip install -q google-api-python-client google-auth
+          python3 tools/youtube_decor.py ${{ steps.dias.outputs.lista }}
+          git config user.name "robo-daily-lulu"
+          git config user.email "robo@users.noreply.github.com"
+          for d in ${{ steps.dias.outputs.lista }}; do
+            [ -f "$d/agendado.json" ] && git add "$d/agendado.json"
+            ls "$d"/saida/yt-*.mp4 >/dev/null 2>&1 && git add "$d"/saida/yt-*.mp4
+          done
+          git diff --cached --quiet || git commit -m "Robo: Shorts do Decor no YouTube [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - name: Checar chave do Buffer
         if: steps.dias.outputs.checar == '1'
         env:
