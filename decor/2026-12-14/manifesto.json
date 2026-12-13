@@ -5,9 +5,9 @@
    "post": 1,
    "horario": "19:30",
    "capa": "Sala com clima de Natal sem gastar muito 🎄",
-   "capa_topo": 0.12,
-   "capa_topo_ig": 0.05,
-   "capa_topo_t7": 0.05,
+   "capa_topo": 0.09,
+   "capa_topo_ig": 0.025,
+   "capa_topo_t7": 0.025,
    "fotos": [
     {
      "arquivo": "decor-1214-1.jpg",
