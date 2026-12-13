@@ -10,7 +10,6 @@ Gravações do Musopen no Wikimedia Commons, em domínio público (composição 
 | 04 | Robert Schumann - scenes from childhood, op. 15 - vii. dreaming.ogg | Public domain | https://commons.wikimedia.org/wiki/File%3ARobert_Schumann_-_scenes_from_childhood%2C_op._15_-_vii._dreaming.ogg |
 | 05 | Johannes Brahms - klavierstucke, op. 118 - ii. intermezzo.ogg | Public domain | https://commons.wikimedia.org/wiki/File%3AJohannes_Brahms_-_klavierstucke%2C_op._118_-_ii._intermezzo.ogg |
 | 06 | Mozart - Symphony No. 40 in G minor, K550 - II. Andante (Musopen Symphony).flac | Public domain | https://commons.wikimedia.org/wiki/File%3AMozart_-_Symphony_No._40_in_G_minor%2C_K550_-_II._Andante_%28Musopen_Symphony%29.flac |
-| 07 | Moonlight Sonata Presto.ogg | Public domain | https://commons.wikimedia.org/wiki/File%3AMoonlight_Sonata_Presto.ogg |
 | 08 | Chopin nocturne op27 2b - Frank Levy.ogg | PDM-owner | https://commons.wikimedia.org/wiki/File%3AChopin_nocturne_op27_2b_-_Frank_Levy.ogg |
 | 09 | Prelude Op. 28 no. 15.mp3 | CC0 | https://commons.wikimedia.org/wiki/File%3APrelude_Op._28_no._15.mp3 |
 | 10 | Chopin-waltz-op-64-no-2-in-c-sharp-minor.oga | CC0 | https://commons.wikimedia.org/wiki/File%3AChopin-waltz-op-64-no-2-in-c-sharp-minor.oga |
