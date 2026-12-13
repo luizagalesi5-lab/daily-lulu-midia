@@ -195,11 +195,8 @@ def verifica(pasta):
     for it in cfg.get("itens", []):
         iid, sid = (str(it.get("itemId")), it.get("shopId")) if isinstance(it, dict) else (str(it), None)
         try:
-            if sid:
-                r = chamar("query($s:Int64,$i:Int64){productOfferV2(shopId:$s,itemId:$i,limit:1){nodes{%s}}}" % campos,
-                           {"s": int(sid), "i": int(iid)})
-            else:
-                r = chamar("query($i:Int64){productOfferV2(itemId:$i,limit:1){nodes{%s}}}" % campos, {"i": int(iid)})
+            filtro = (f"shopId:{int(sid)}," if sid else "") + f"itemId:{int(iid)}"  # números direto na consulta ("wrong type" com variável)
+            r = chamar("{productOfferV2(%s,limit:1){nodes{%s}}}" % (filtro, campos))
             nodes = ((r.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
             out[iid] = dict(nodes[0], noAr=True) if nodes else {"noAr": False, "resposta": json.dumps(r, ensure_ascii=False)[:300]}
         except Exception as e:
