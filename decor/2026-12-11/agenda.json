@@ -21,6 +21,55 @@
     "Kit 2 vasos cachepot brancos com relevo",
     "Tapete jacquard boho clean bege"
    ]
+  },
+  {
+   "chave": "yt-1",
+   "canal": "decor_youtube",
+   "dueAt": "2026-12-15T12:00:00-03:00",
+   "titulo": "Sala e quarto aconchegantes: 6 achadinhos da Shopee #shorts",
+   "descricao": "Abajur de madeira, espelho orgânico, difusores de coração, vasinhos com plantinha, vasos cachepot e tapete boho, tudo achado na Shopee.",
+   "imagens": [
+    "saida/ig1-1.jpg",
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "abertura": [
+    "Casa aconchegante gastando pouco",
+    "6 achadinhos da Shopee pra sala e quarto"
+   ],
+   "itens": [
+    {
+     "nome": "Abajur de madeira",
+     "motivo": "Luz quentinha no criado-mudo"
+    },
+    {
+     "nome": "Espelho orgânico",
+     "motivo": "A peça que chama atenção na parede"
+    },
+    {
+     "nome": "Difusores coração",
+     "motivo": "Kit com 2 difusores elétricos"
+    },
+    {
+     "nome": "Vasinhos com plantinha",
+     "motivo": "6 vasinhos brancos pra prateleira"
+    },
+    {
+     "nome": "Vasos cachepot",
+     "motivo": "2 vasos brancos com relevo"
+    },
+    {
+     "nome": "Tapete boho clean",
+     "motivo": "Jacquard bege que aquece o quarto"
+    }
+   ],
+   "final": [
+    "Salva pra deixar a casa assim",
+    "O código de cada peça está na foto"
+   ]
   }
  ]
 }

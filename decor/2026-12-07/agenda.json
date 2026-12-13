@@ -21,6 +21,55 @@
     "Kit 6 copos de vidro para vela com tampa de bambu",
     "Argola de guardanapo canelada verde e dourada"
    ]
+  },
+  {
+   "chave": "yt-1",
+   "canal": "decor_youtube",
+   "dueAt": "2026-12-13T12:00:00-03:00",
+   "titulo": "Natal clean com cara de loja: 6 achadinhos da Shopee #shorts",
+   "descricao": "Kit de Natal branco, mini árvores, renas de cerâmica, vasos bege e dourado, copos para vela e argolas de guardanapo, tudo achado na Shopee.",
+   "imagens": [
+    "saida/ig1-1.jpg",
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "abertura": [
+    "Natal clean sem gastar muito",
+    "6 achadinhos da Shopee que parecem de loja"
+   ],
+   "itens": [
+    {
+     "nome": "Kit Natal branco",
+     "motivo": "5 peças pra montar um cantinho clean"
+    },
+    {
+     "nome": "Mini árvores",
+     "motivo": "Duas arvorezinhas pra mesa ou aparador"
+    },
+    {
+     "nome": "Renas de cerâmica",
+     "motivo": "3 renas que ficam lindas juntas"
+    },
+    {
+     "nome": "Vasos bege e dourado",
+     "motivo": "Kit com 6 vasos em tons neutros"
+    },
+    {
+     "nome": "Copos para vela",
+     "motivo": "6 copos pra luz quentinha na mesa"
+    },
+    {
+     "nome": "Argola de guardanapo",
+     "motivo": "Detalhe canelado pra mesa de Natal"
+    }
+   ],
+   "final": [
+    "Salva pra decorar no fim de semana",
+    "O código de cada peça está na foto"
+   ]
   }
  ]
 }

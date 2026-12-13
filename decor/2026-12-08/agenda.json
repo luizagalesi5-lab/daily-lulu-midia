@@ -1,0 +1,53 @@
+{
+ "itens": [
+  {
+   "chave": "yt-1",
+   "canal": "decor_youtube",
+   "dueAt": "2026-12-14T12:00:00-03:00",
+   "titulo": "Natal aconchegante: 6 achadinhos da Shopee #shorts",
+   "descricao": "Presépio minimalista, casinhas com LED, coroa do advento, bandeja espelhada, taças caneladas e porta-vela de laço, tudo achado na Shopee.",
+   "imagens": [
+    "saida/ig1-1.jpg",
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "abertura": [
+    "Quer um Natal aconchegante?",
+    "Esses 6 achadinhos da Shopee resolvem"
+   ],
+   "itens": [
+    {
+     "nome": "Presépio minimalista",
+     "motivo": "Presépio moderno que vem com vela"
+    },
+    {
+     "nome": "Casinhas com LED",
+     "motivo": "Duas casinhas que acendem à noite"
+    },
+    {
+     "nome": "Coroa do advento",
+     "motivo": "Versão moderna pra mesa de centro"
+    },
+    {
+     "nome": "Bandeja espelhada",
+     "motivo": "Dourada: valoriza tudo que vai em cima"
+    },
+    {
+     "nome": "Taças caneladas",
+     "motivo": "Jogo de 6 taças de vidro canelado"
+    },
+    {
+     "nome": "Porta-vela de laço",
+     "motivo": "Laço verde: toque de Natal na mesa"
+    }
+   ],
+   "final": [
+    "Qual dessas vai pra sua casa?",
+    "Código na foto: cola na busca da Shopee"
+   ]
+  }
+ ]
+}
