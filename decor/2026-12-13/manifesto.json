@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-13",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Banheiro com cara de hotel gastando pouco 🤍",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1213-1.jpg",
+     "produto": "58200997840",
+     "nome": "cesto de roupa de bambu",
+     "codigo": "",
+     "cenario": "banheiro-pia (canto ao lado do gabinete, aberta)"
+    },
+    {
+     "arquivo": "decor-1213-2.jpg",
+     "produto": "42671442048",
+     "nome": "kit de banheiro p/ pia",
+     "codigo": "",
+     "cenario": "banheiro-pia (de perto)"
+    },
+    {
+     "arquivo": "decor-1213-3.jpg",
+     "produto": "22998515832",
+     "nome": "tapete bolinha macio",
+     "codigo": "",
+     "cenario": "banheiro-pia (chão em frente ao gabinete, de cima)"
+    },
+    {
+     "arquivo": "decor-1213-4.jpg",
+     "produto": "58210339467",
+     "nome": "jogo de toalhas 4 peças",
+     "codigo": "",
+     "cenario": "banheiro-pia (outro canto da bancada, de perto)"
+    },
+    {
+     "arquivo": "decor-1213-5.jpg",
+     "produto": "58254497220",
+     "nome": "prateleira de corda",
+     "codigo": "",
+     "cenario": "banheiro-pia (parede, aberta)"
+    },
+    {
+     "arquivo": "decor-1213-6.jpg",
+     "produto": "52010363784",
+     "nome": "bandeja com espelho",
+     "codigo": "",
+     "cenario": "banheiro-pia (bancada de cima, de perto)"
+    }
+   ]
+  }
+ ]
+}
