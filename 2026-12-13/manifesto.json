@@ -1,0 +1,36 @@
+{
+ "data": "2026-12-13",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "20:30",
+   "cta": "Looks da Shopee pro Natal e Réveillon 🥂",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "23596909678",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "22999170275",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "58219090704",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "22499799112",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
