@@ -1,0 +1,53 @@
+{
+ "itens": [
+  {
+   "chave": "yt-1",
+   "canal": "decor_youtube",
+   "dueAt": "2026-12-16T12:00:00-03:00",
+   "titulo": "Cozinha nada sem graça pt1: 6 achadinhos da Shopee #shorts",
+   "descricao": "Caneca de gatinho, porta-ovos de galinha, fruteira cacho de banana, petisqueira de coração, porta papel-toalha de bonequinho e bandejas de árvore de Natal, tudo achado na Shopee.",
+   "imagens": [
+    "saida/ig1-1.jpg",
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "abertura": [
+    "Sua cozinha não precisa ser sem graça",
+    "Parte 1: 6 achadinhos da Shopee"
+   ],
+   "itens": [
+    {
+     "nome": "Caneca gatinho",
+     "motivo": "O café fica mais fofo"
+    },
+    {
+     "nome": "Porta-ovos galinha",
+     "motivo": "Ovos à mostra e organizados"
+    },
+    {
+     "nome": "Fruteira de banana",
+     "motivo": "Pendura o cacho na bancada"
+    },
+    {
+     "nome": "Petisqueira coração",
+     "motivo": "Pra servir petisco com charme"
+    },
+    {
+     "nome": "Porta papel-toalha",
+     "motivo": "Bonequinho que segura o rolo"
+    },
+    {
+     "nome": "Bandejas árvore de Natal",
+     "motivo": "Pra servir na ceia de Natal"
+    }
+   ],
+   "final": [
+    "Segue pra ver a parte 2",
+    "Código na foto: cola na busca da Shopee"
+   ]
+  }
+ ]
+}

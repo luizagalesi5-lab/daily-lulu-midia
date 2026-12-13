@@ -21,6 +21,55 @@
     "Tábua de corte de bambu com alça",
     "Suporte porta-banana de mesa"
    ]
+  },
+  {
+   "chave": "yt-1",
+   "canal": "decor_youtube",
+   "dueAt": "2026-12-18T12:00:00-03:00",
+   "titulo": "Cozinha nada sem graça pt3: 6 achadinhos da Shopee #shorts",
+   "descricao": "Kit de potes com tampa de bambu, porta-tempero de parede, escorredor de 2 andares, carrinho organizador, tábua de bambu e suporte de banana, tudo achado na Shopee.",
+   "imagens": [
+    "saida/ig1-1.jpg",
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "abertura": [
+    "Cozinha organizada e bonita",
+    "Parte 3: 6 achadinhos da Shopee"
+   ],
+   "itens": [
+    {
+     "nome": "Potes tampa de bambu",
+     "motivo": "Kit com 11 potes pra despensa"
+    },
+    {
+     "nome": "Porta-tempero parede",
+     "motivo": "Libera espaço na bancada"
+    },
+    {
+     "nome": "Escorredor 2 andares",
+     "motivo": "Mais louça em menos espaço"
+    },
+    {
+     "nome": "Carrinho organizador",
+     "motivo": "3 prateleiras que vão onde precisar"
+    },
+    {
+     "nome": "Tábua de bambu",
+     "motivo": "Tábua com alça pra servir e cortar"
+    },
+    {
+     "nome": "Suporte porta-banana",
+     "motivo": "A banana fica pendurada na bancada"
+    }
+   ],
+   "final": [
+    "Qual parte você mais gostou?",
+    "Código na foto: cola na busca da Shopee"
+   ]
   }
  ]
 }

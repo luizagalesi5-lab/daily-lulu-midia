@@ -21,6 +21,50 @@
     "Galinha de barro porta-ovos",
     "Suporte para tampa de panela e porta-colher"
    ]
+  },
+  {
+   "chave": "yt-1",
+   "canal": "decor_youtube",
+   "dueAt": "2026-12-17T12:00:00-03:00",
+   "titulo": "Cozinha nada sem graça pt2: 5 achadinhos da Shopee #shorts",
+   "descricao": "Saleiro de cerâmica, porta papel-toalha de gatinhos, porta-temperos giratório, porta-ovos de galinha d'angola e suporte de tampa e colher, tudo achado na Shopee.",
+   "imagens": [
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "abertura": [
+    "A cozinha mais fofa da internet",
+    "Parte 2: mais 5 achadinhos da Shopee"
+   ],
+   "itens": [
+    {
+     "nome": "Saleiro de cerâmica",
+     "motivo": "Sal sempre à mão perto do fogão"
+    },
+    {
+     "nome": "Papel-toalha gatinhos",
+     "motivo": "Gatinhos que seguram o rolo"
+    },
+    {
+     "nome": "Porta-temperos giratório",
+     "motivo": "Gira e você acha o tempero rápido"
+    },
+    {
+     "nome": "Porta-ovos d'angola",
+     "motivo": "Galinha d'angola guardando os ovos"
+    },
+    {
+     "nome": "Suporte tampa e colher",
+     "motivo": "Sem sujeira na bancada ao cozinhar"
+    }
+   ],
+   "final": [
+    "Segue pra ver a parte 3",
+    "O código de cada peça está na foto"
+   ]
   }
  ]
 }
