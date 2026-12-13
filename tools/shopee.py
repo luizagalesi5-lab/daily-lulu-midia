@@ -187,6 +187,24 @@ def links(pasta):
     print(f"{pasta}: links de {len(saida)} itens ({len(erros)} erros)")
 
 
+def verifica(pasta):
+    """verifica.json {"itens": [itemId, ...]} -> verificado.json: o produto ainda está no ar (oferta de afiliado ativa)?"""
+    cfg = json.load(open(os.path.join(pasta, "verifica.json"), encoding="utf-8"))
+    out = {}
+    for iid in cfg.get("itens", []):
+        q = "query($i:Int64){productOfferV2(itemId:$i,limit:1){nodes{itemId productName priceMin sales commissionRate ratingStar}}}"
+        try:
+            r = chamar(q, {"i": int(iid)})
+            nodes = ((r.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
+            out[str(iid)] = dict(nodes[0], noAr=True) if nodes else {"noAr": False}
+        except Exception as e:
+            out[str(iid)] = {"erro": str(e)[:200]}
+        time.sleep(1)
+    res = {"geradoEm": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "itens": out}
+    json.dump(res, open(os.path.join(pasta, "verificado.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{pasta}: {sum(1 for v in out.values() if v.get('noAr'))} de {len(out)} no ar")
+
+
 def auto():
     dias = "20[0-9][0-9]-[01][0-9]-[0-3][0-9]"
     for pasta in sorted(glob.glob(dias) + glob.glob("decor/" + dias)):  # Daily da Lulu e Decor da Lulu
@@ -196,6 +214,8 @@ def auto():
                 busca(pasta)
             if tem("escolhidos.json") and not tem("links.json"):
                 links(pasta)
+            if tem("verifica.json") and not tem("verificado.json"):
+                verifica(pasta)
         except Exception as e:
             print(f"{pasta}: erro {type(e).__name__}: {e}")
 
