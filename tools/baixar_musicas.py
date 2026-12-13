@@ -1,0 +1,72 @@
+"""Robô (uma vez): baixa ~20 músicas calmas em DOMÍNIO PÚBLICO para os Shorts do Decor.
+
+Fonte: gravações do Musopen no Wikimedia Commons (composição antiga + gravação liberada pelo Musopen em domínio público).
+Para cada busca: pega o 1º arquivo de áudio cuja licença no Commons é domínio público/CC0 E cujo crédito/autor cita Musopen.
+Corta 60 s a partir do início, com fade, e salva em musicas/NN-nome.mp3. Grava musicas/CREDITOS.md (título, link, licença).
+Uso: python3 tools/baixar_musicas.py
+"""
+import json, os, re, subprocess, urllib.parse, urllib.request
+
+API = "https://commons.wikimedia.org/w/api.php"
+UA = {"User-Agent": "daily-lulu-midia/1.0 (github.com/luizagalesi5-lab/daily-lulu-midia)"}
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "musicas")
+BUSCAS = [
+    "Satie gymnopedies Musopen", "Chopin nocturne Musopen", "Debussy arabesque Musopen", "Debussy reverie Musopen",
+    "Grieg morning Musopen", "Bach air Musopen", "Pachelbel canon Musopen", "Schumann traumerei Musopen",
+    "Liszt liebestraum Musopen", "Mendelssohn song without words Musopen", "Tchaikovsky barcarolle Musopen",
+    "Faure pavane Musopen", "Massenet meditation Musopen", "Elgar salut d'amour Musopen", "Schubert serenade Musopen",
+    "Brahms intermezzo Musopen", "Saint-Saens swan Musopen", "Mozart andante Musopen", "Beethoven moonlight sonata Musopen",
+    "Field nocturne Musopen", "Chopin prelude Musopen", "Chopin waltz Musopen", "Debussy clair de lune Musopen",
+    "Grieg lyric pieces Musopen", "Bach prelude Musopen",
+]
+PD = re.compile(r"public domain|cc0|pd\b|pdm", re.I)
+
+
+def get(params):
+    url = API + "?" + urllib.parse.urlencode({**params, "format": "json"})
+    return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
+
+
+def limpa(s):
+    return re.sub(r"<[^>]+>", "", s or "").strip()
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    creditos, vistos, n = [], set(), 0
+    for q in BUSCAS:
+        if n >= 20:
+            break
+        r = get({"action": "query", "generator": "search", "gsrsearch": q + " filetype:audio", "gsrnamespace": 6,
+                 "gsrlimit": 8, "prop": "imageinfo", "iiprop": "url|extmetadata|mime"})
+        pags = sorted((r.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        for p in pags:
+            t = p["title"]
+            if t in vistos or not p.get("imageinfo"):
+                continue
+            ii = p["imageinfo"][0]; md = ii.get("extmetadata", {})
+            lic = limpa(md.get("LicenseShortName", {}).get("value", ""))
+            quem = " ".join(limpa(md.get(k, {}).get("value", "")) for k in ("Artist", "Credit", "ImageDescription"))
+            if not ii.get("mime", "").startswith(("audio/", "application/ogg")) or not PD.search(lic) or "musopen" not in quem.lower():
+                continue
+            vistos.add(t); n += 1
+            nome = re.sub(r"[^a-z0-9]+", "-", t.split(":", 1)[1].rsplit(".", 1)[0].lower()).strip("-")[:50]
+            bruto = os.path.join(OUT, "_bruto")
+            with open(bruto, "wb") as f:
+                f.write(urllib.request.urlopen(urllib.request.Request(ii["url"], headers=UA), timeout=120).read())
+            dst = os.path.join(OUT, f"{n:02d}-{nome}.mp3")
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", bruto, "-t", "60", "-af", "afade=t=out:st=57:d=3,loudnorm=I=-18",
+                            "-ac", "2", "-ar", "44100", "-b:a", "128k", dst], check=True)
+            os.remove(bruto)
+            creditos.append(f"| {n:02d} | {t.split(':', 1)[1]} | {lic} | {p.get('fullurl') or 'https://commons.wikimedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_'))} |")
+            print("ok:", dst, "|", lic)
+            break
+    open(os.path.join(OUT, "CREDITOS.md"), "w", encoding="utf-8").write(
+        "# Músicas dos Shorts do Decor (domínio público)\n\nGravações do Musopen no Wikimedia Commons, em domínio público "
+        "(composição e gravação). Trechos de 60 s.\n\n| Nº | Arquivo original | Licença no Commons | Link |\n|---|---|---|---|\n"
+        + "\n".join(creditos) + "\n")
+    print(n, "músicas")
+
+
+if __name__ == "__main__":
+    main()

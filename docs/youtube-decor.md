@@ -37,4 +37,4 @@ O Claude só precisa acrescentar, no `decor/AAAA-MM-DD/agenda.json`, um item `de
 - Agenda como privado + publicação no horário do `dueAt` e grava o link em `agendado.json` (`yt-N`).
 - Máximo de 3 envios do Decor por rodada (a cota da API é dividida com o Below The Headline).
 - Se der erro, grava `{"erro": ...}` em `agendado.json` e não atrapalha o Buffer.
-- Música: ainda sem (o vídeo sai com som vazio; a música entra quando a pasta de músicas estiver definida).
+- Música: o robô sorteia (sempre a mesma por post) uma faixa de `musicas/` — gravações do Musopen em domínio público (ver `musicas/CREDITOS.md`).
