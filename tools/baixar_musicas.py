@@ -22,9 +22,21 @@ BUSCAS = [
 PD = re.compile(r"public domain|cc0|pd\b|pdm", re.I)
 
 
+def abre(url, timeout=120):
+    """Baixa com pausa e nova tentativa quando o Wikimedia pede calma (erro 429)."""
+    import time, urllib.error
+    for tent in range(6):
+        try:
+            time.sleep(4)
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or tent == 5:
+                raise
+            time.sleep(30 * (tent + 1))
+
+
 def get(params):
-    url = API + "?" + urllib.parse.urlencode({**params, "format": "json"})
-    return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
+    return json.loads(abre(API + "?" + urllib.parse.urlencode({**params, "format": "json"}), 60))
 
 
 def limpa(s):
@@ -52,8 +64,12 @@ def main():
             vistos.add(t); n += 1
             nome = re.sub(r"[^a-z0-9]+", "-", t.split(":", 1)[1].rsplit(".", 1)[0].lower()).strip("-")[:50]
             bruto = os.path.join(OUT, "_bruto")
+            try:
+                dados = abre(ii["url"])
+            except Exception as e:
+                print("falhou:", t, e); vistos.add(t); n -= 1; continue
             with open(bruto, "wb") as f:
-                f.write(urllib.request.urlopen(urllib.request.Request(ii["url"], headers=UA), timeout=120).read())
+                f.write(dados)
             dst = os.path.join(OUT, f"{n:02d}-{nome}.mp3")
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", bruto, "-t", "60", "-af", "afade=t=out:st=57:d=3,loudnorm=I=-18",
                             "-ac", "2", "-ar", "44100", "-b:a", "128k", dst], check=True)
