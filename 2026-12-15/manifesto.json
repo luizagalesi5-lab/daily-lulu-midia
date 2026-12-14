@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-15",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Blusinhas da Shopee pro verão ☀️",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "54668208496",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "28390545218",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "22394858434",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "48405388540",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Parece Zara, mas é tudo da Shopee ✨",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "58266070727",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "58269110153",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "58258824456",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "58207229296",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
