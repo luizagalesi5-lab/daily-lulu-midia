@@ -18,7 +18,7 @@ O Claude só precisa acrescentar, no `decor/AAAA-MM-DD/agenda.json`, um item `de
  "itens": [
   {"nome": "Abajur de madeira", "motivo": "Luz quentinha = clima de hotel à noite"}
  ],
- "final": ["Qual você levaria? Comenta o número!", "Código na foto: cola na busca da Shopee"]
+ "final": ["Qual você levaria? Comenta o número!", "Código na foto e link na descrição"]
 }
 ```
 
@@ -29,6 +29,9 @@ O Claude só precisa acrescentar, no `decor/AAAA-MM-DD/agenda.json`, um item `de
 - **Variar** de um post para o outro (regra do YouTube contra conteúdo repetitivo): alternar o tipo de abertura
   (pergunta, "por menos de R$ X" só se o preço for real, "erro que todo mundo comete", antes/depois) e o texto do final.
 - `titulo`: até 70 letras, termina com `#shorts`. `descricao`: 1–2 frases; o robô acrescenta sozinho o aviso dos códigos e de afiliada.
+- **Links na descrição (Luiza, 14/12/2026):** o robô põe na descrição a lista "1. Nome: link" com o link de afiliada de cada produto
+  (Sub ID `youtube`, gerado pelo robô da Shopee no `links.json`; se faltar, usa o do Instagram). O link não vira clique no Short
+  (regra do YouTube), mas fica para copiar. Por isso o 2º texto do `final` sempre avisa: código na foto **e link na descrição**.
 - Sem emojis nos textos do vídeo (`abertura`, `itens`, `final`): a fonte do vídeo não desenha emoji.
 - Mostrar à Luiza os textos do Short junto com a legenda do Instagram, na mesma aprovação ("pronto").
 

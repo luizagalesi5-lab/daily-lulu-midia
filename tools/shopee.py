@@ -174,7 +174,7 @@ def links(pasta):
             erros.append(f"{iid}: anúncio não encontrado")
             continue
         saida[iid] = {"anuncio": url}
-        for rede in REDES:
+        for rede in (REDES + ["youtube"] if "decor" in pasta else REDES):  # Decor: link próprio para a descrição do Short
             try:
                 saida[iid][rede] = link_curto(url, rede)
             except Exception as e:
@@ -185,6 +185,24 @@ def links(pasta):
         res["erros"] = erros
     json.dump(res, open(os.path.join(pasta, "links.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{pasta}: links de {len(saida)} itens ({len(erros)} erros)")
+
+
+def links_youtube(pasta):
+    """Decor: acrescenta o link com Sub ID "youtube" aos itens do links.json que ainda não têm (posts já feitos)."""
+    p = os.path.join(pasta, "links.json")
+    res = json.load(open(p, encoding="utf-8"))
+    novos = 0
+    for iid, d in res.get("links", {}).items():
+        if d.get("youtube") or not d.get("anuncio"):
+            continue
+        try:
+            d["youtube"] = link_curto(d["anuncio"], "youtube"); novos += 1
+        except Exception as e:
+            res.setdefault("erros", []).append(f"{iid}/youtube: {e}")
+        time.sleep(1)
+    if novos:
+        json.dump(res, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{pasta}: {novos} links do YouTube")
 
 
 def verifica(pasta):
@@ -216,6 +234,10 @@ def auto():
                 busca(pasta)
             if tem("escolhidos.json") and not tem("links.json"):
                 links(pasta)
+            # Decor: posts de hoje em diante sem o link do YouTube (Short) ganham o link com Sub ID "youtube"
+            if (pasta.startswith("decor/") and tem("links.json") and os.path.basename(pasta) >= time.strftime("%Y-%m-%d")
+                    and '"youtube"' not in open(os.path.join(pasta, "links.json"), encoding="utf-8").read()):
+                links_youtube(pasta)
             if tem("verifica.json") and not tem("verificado.json"):
                 verifica(pasta)
         except Exception as e:
