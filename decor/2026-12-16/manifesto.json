@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-16",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Quarto aconchegante com cara de hotel ✨",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1216-1.jpg",
+     "produto": "58263125593",
+     "nome": "almofadas bola bouclê",
+     "codigo": "",
+     "cenario": "quarto-cama (perto)"
+    },
+    {
+     "arquivo": "decor-1216-2.jpg",
+     "produto": "21996887093",
+     "nome": "abajur de madeira",
+     "codigo": "",
+     "cenario": "quarto-criado-noite (perto)"
+    },
+    {
+     "arquivo": "decor-1216-3.jpg",
+     "produto": "58200984045",
+     "nome": "espelho de mesa dourado",
+     "codigo": "",
+     "cenario": "quarto-comoda (perto)"
+    },
+    {
+     "arquivo": "decor-1216-4.jpg",
+     "produto": "58216129729",
+     "nome": "manta de tricô",
+     "codigo": "",
+     "cenario": "quarto-cama (aberta)"
+    },
+    {
+     "arquivo": "decor-1216-5.jpg",
+     "produto": "21449768277",
+     "nome": "mini umidificador",
+     "codigo": "",
+     "cenario": "quarto-criado-noite (perto)"
+    },
+    {
+     "arquivo": "decor-1216-6.jpg",
+     "produto": "58270099000",
+     "nome": "bandeja espelhada",
+     "codigo": "",
+     "cenario": "quarto-comoda (de cima)"
+    }
+   ]
+  }
+ ]
+}
