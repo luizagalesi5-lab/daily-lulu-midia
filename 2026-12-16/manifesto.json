@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-16",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Conjuntos pra usar o verão inteiro ☀️",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58258296035",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "58213349216",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "58251277260",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "58265988464",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "18:00",
+   "cta": "Vestidos longos pras festas de fim de ano 🥂",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "58267144783",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "55100828231",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "52703282863",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "58269623023",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
