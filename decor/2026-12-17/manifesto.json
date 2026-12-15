@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-17",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Mesa posta de Natal com cara de revista 🎄",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1217-1.jpg",
+     "produto": "48852424107",
+     "nome": "taças diamond",
+     "codigo": "",
+     "cenario": "jantar-mesa (perto, lado)"
+    },
+    {
+     "arquivo": "decor-1217-2.jpg",
+     "produto": "22797625312",
+     "nome": "capa de sousplat xadrez",
+     "codigo": "",
+     "cenario": "jantar-mesa (de cima)"
+    },
+    {
+     "arquivo": "decor-1217-3.jpg",
+     "produto": "23197834030",
+     "nome": "velas retorcidas douradas",
+     "codigo": "",
+     "cenario": "jantar-mesa (perto, frente)"
+    },
+    {
+     "arquivo": "decor-1217-4.jpg",
+     "produto": "23193574821",
+     "nome": "talheres dourados",
+     "codigo": "",
+     "cenario": "jantar-mesa (de cima)"
+    },
+    {
+     "arquivo": "decor-1217-5.jpg",
+     "produto": "23898220727",
+     "nome": "anel porta-guardanapo",
+     "codigo": "",
+     "cenario": "jantar-mesa (bem de perto)"
+    },
+    {
+     "arquivo": "decor-1217-6.jpg",
+     "produto": "58257938302",
+     "nome": "caminho de mesa jacquard",
+     "codigo": "",
+     "cenario": "jantar-mesa (3/4)"
+    }
+   ]
+  }
+ ]
+}
