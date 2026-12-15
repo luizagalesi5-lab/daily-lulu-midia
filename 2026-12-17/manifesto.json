@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-17",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Vestidos longos pro verão inteiro ☀️",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58250090531",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "22594329626",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "58212455620",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "58205132641",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Looks pra ceia de Natal ✨",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "58218273848",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "58271901765",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "23694418598",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "23499043471",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
