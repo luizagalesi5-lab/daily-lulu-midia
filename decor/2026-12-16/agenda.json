@@ -1,0 +1,75 @@
+{
+ "itens": [
+  {
+   "chave": "ig-1",
+   "canal": "decor_instagram",
+   "dueAt": "2026-12-16T19:30:00-03:00",
+   "texto": "Quarto aconchegante com cara de hotel ✨\nAlmofadas de bouclê, abajur de madeira, espelho dourado e mais 3 achadinhos da Shopee pra deixar o quarto mais gostoso de ficar.\n\nCopia o código da foto e cola na busca da Shopee 🛒\n\n#decoracaodequarto #quartoaconchegante #casadecorada #achadinhosdecasa #decoracao #decordalulu",
+   "imagens": [
+    "saida/ig1-1.jpg",
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "alt": [
+    "Kit 2 almofadas redondas de bouclê off-white na cama",
+    "Abajur de madeira com cúpula clara no criado-mudo",
+    "Espelho de mesa redondo dourado na cômoda",
+    "Manta peseira de tricô verde-musgo no pé da cama",
+    "Mini umidificador em formato de ovo com luz LED azul no criado-mudo",
+    "Bandeja espelhada redonda dourada com perfumes na cômoda"
+   ]
+  },
+  {
+   "chave": "yt-1",
+   "canal": "decor_youtube",
+   "dueAt": "2026-12-16T19:30:00-03:00",
+   "imagens": [
+    "saida/ig1-1.jpg",
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "titulo": "Quarto aconchegante com cara de hotel: 6 achadinhos da Shopee #shorts",
+   "descricao": "Almofadas de bouclê, abajur de madeira, espelho dourado, manta de tricô, mini umidificador e bandeja espelhada, tudo achado na Shopee.",
+   "abertura": [
+    "Seu quarto com cara de hotel",
+    "6 achadinhos da Shopee pra montar o seu"
+   ],
+   "itens": [
+    {
+     "nome": "Almofadas bola",
+     "motivo": "Bouclê felpudo, 45 cm, já vem cheia"
+    },
+    {
+     "nome": "Abajur de madeira",
+     "motivo": "Base vazada e cúpula clara, kit com 2"
+    },
+    {
+     "nome": "Espelho dourado",
+     "motivo": "Gira e fica de pé na cômoda"
+    },
+    {
+     "nome": "Manta de tricô",
+     "motivo": "Peseira de 2 m x 1 m pro pé da cama"
+    },
+    {
+     "nome": "Mini umidificador",
+     "motivo": "Formato de ovo, USB e luz de LED"
+    },
+    {
+     "nome": "Bandeja espelhada",
+     "motivo": "Dourada, 22,5 cm, organiza os perfumes"
+    }
+   ],
+   "final": [
+    "Qual você levaria? Comenta o número!",
+    "Código na foto e link na descrição"
+   ]
+  }
+ ]
+}
