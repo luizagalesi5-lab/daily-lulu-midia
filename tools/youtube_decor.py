@@ -1,9 +1,13 @@
-"""Robô: agenda no YouTube (canal Decor da Lulu) os itens "decor_youtube" do agenda.json.
+"""Robô: agenda no YouTube os Shorts do Decor da Lulu (itens "decor_youtube", pastas decor/AAAA-MM-DD) e do
+Daily da Lulu (itens "daily_youtube", pastas AAAA-MM-DD na raiz). Cada canal tem a sua chave (refresh token);
+o ID e a chave secreta do cliente OAuth são os mesmos (YT_DECOR_CLIENT_ID / YT_DECOR_CLIENT_SECRET).
 
 Para cada item ainda não agendado: monta o Short (tools/short_decor.py) e envia pela API do YouTube como
 privado + publishAt = mesmo horário do Instagram. Grava o id em agendado.json (chave do item, ex.: "yt-1").
-Credenciais SÓ nos segredos YT_DECOR_CLIENT_ID, YT_DECOR_CLIENT_SECRET, YT_DECOR_REFRESH_TOKEN (nunca imprimir).
-O projeto da API é dividido com o Below The Headline: no máximo 3 envios do Decor por rodada.
+Credenciais SÓ nos segredos YT_DECOR_CLIENT_ID, YT_DECOR_CLIENT_SECRET, YT_DECOR_REFRESH_TOKEN e
+YT_DAILY_REFRESH_TOKEN (nunca imprimir).
+Cota: o projeto da API é dividido com o Below The Headline (~6 envios/dia no total). Combinado: Decor 1 + Daily 2
+por dia; por rodada, no máximo LIMITE envios por canal e LIMITE_TOTAL somando os dois.
 Uso: python3 tools/youtube_decor.py decor/2026-12-11 [decor/2026-12-12 ...]
 """
 import datetime, json, os, re, sys
@@ -12,6 +16,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import short_decor
 
 LIMITE = 3
+LIMITE_TOTAL = 4
+CANAIS = {
+    "decor_youtube": {"token": "YT_DECOR_REFRESH_TOKEN", "tags": ["decoração", "achadinhos shopee", "decor da lulu"]},
+    "daily_youtube": {"token": "YT_DAILY_REFRESH_TOKEN",
+                      "tags": ["moda feminina", "achadinhos shopee", "look do dia", "daily da lulu"]},
+}
 RODAPE = ("\n\nCódigo de cada produto na foto: copie e cole na busca da Shopee."
           "\nPosso receber comissão pelas compras feitas a partir das indicações (afiliada Shopee).")
 RODAPE_LINKS = ("\n\nTambém dá para copiar o código de cada produto na foto e colar na busca da Shopee."
@@ -28,7 +38,8 @@ def lista_links(dia, it):
     n = int(re.sub(r"\D", "", it.get("chave", "yt-1")) or 1)
     post = next((p for p in man.get("posts", []) if int(p.get("post", 1)) == n), (man.get("posts") or [{}])[0])
     fotos, out = post.get("fotos", []), []
-    for k, img in enumerate(it.get("imagens", [])):
+    imgs = it.get("imagens") or [f"-{i + 1}.jpg" for i in range(len(fotos))]  # vídeo da modelo: todas as peças do post
+    for k, img in enumerate(imgs):
         m = re.search(r"-(\d+)\.jpg$", img)
         i = int(m.group(1)) - 1 if m else k
         if i >= len(fotos):
@@ -37,22 +48,24 @@ def lista_links(dia, it):
         url = d.get("youtube") or d.get("instagram")
         if not url:
             return []
-        nome = (it.get("itens") or [{}] * (k + 1))[k].get("nome") or fotos[i].get("nome", "")
+        its = it.get("itens") or []
+        nome = (its[k].get("nome") if k < len(its) else "") or fotos[i].get("nome", "") or f"Peça {k + 1}"
         out.append(f"{k + 1}. {nome}: {url}")
     return out
 
 
 def descricao(dia, it):
     linhas = lista_links(dia, it)
+    onde = "no vídeo" if it.get("video") else "na foto"
     if not linhas:
-        return it.get("descricao", "") + RODAPE
-    return it.get("descricao", "") + "\n\nLinks dos produtos na Shopee:\n" + "\n".join(linhas) + RODAPE_LINKS
+        return it.get("descricao", "") + RODAPE.replace("na foto", onde)
+    return it.get("descricao", "") + "\n\nLinks dos produtos na Shopee:\n" + "\n".join(linhas) + RODAPE_LINKS.replace("na foto", onde)
 
 
-def yt():
+def yt(token="YT_DECOR_REFRESH_TOKEN"):
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
-    c = Credentials(None, refresh_token=os.environ["YT_DECOR_REFRESH_TOKEN"], client_id=os.environ["YT_DECOR_CLIENT_ID"],
+    c = Credentials(None, refresh_token=os.environ[token], client_id=os.environ["YT_DECOR_CLIENT_ID"],
                     client_secret=os.environ["YT_DECOR_CLIENT_SECRET"], token_uri="https://oauth2.googleapis.com/token",
                     scopes=["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube"])
     return build("youtube", "v3", credentials=c, cache_discovery=False)
@@ -62,7 +75,7 @@ def envia(y, arquivo, it, dia=""):
     from googleapiclient.http import MediaFileUpload
     pub = datetime.datetime.fromisoformat(it["dueAt"]).astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     body = {"snippet": {"title": it["titulo"][:100], "description": descricao(dia, it)[:4900],
-                        "tags": it.get("tags", ["decoração", "achadinhos shopee", "decor da lulu"]), "categoryId": "26",
+                        "tags": it.get("tags", CANAIS.get(it.get("canal"), CANAIS["decor_youtube"])["tags"]), "categoryId": "26",
                         "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
             "status": {"privacyStatus": "private", "publishAt": pub, "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": False}}  # decisão da Luiza (13/12/2026): sem o rótulo de IA
@@ -85,18 +98,26 @@ def atualiza_descricao(y, vid, texto):
 
 
 def main():
-    faltam = [k for k in ("YT_DECOR_CLIENT_ID", "YT_DECOR_CLIENT_SECRET", "YT_DECOR_REFRESH_TOKEN") if not os.environ.get(k)]
     agora = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=20)
-    y, enviados = None, 0
+    clientes, enviados = {}, {}
     for dia in sys.argv[1:]:
         ap = os.path.join(dia, "agenda.json")
-        if not dia.startswith("decor/") or not os.path.exists(ap):
+        if not os.path.exists(ap):
             continue
-        itens = [it for it in json.load(open(ap))["itens"] if it.get("canal") == "decor_youtube"]
+        canal = "decor_youtube" if dia.startswith("decor/") else "daily_youtube"
+        cfg = CANAIS[canal]
+        faltam = [k for k in ("YT_DECOR_CLIENT_ID", "YT_DECOR_CLIENT_SECRET", cfg["token"]) if not os.environ.get(k)]
+        itens = [it for it in json.load(open(ap))["itens"] if it.get("canal") == canal]
         if not itens:
             continue
         op = os.path.join(dia, "agendado.json")
         feito = json.load(open(op)) if os.path.exists(op) else {}
+
+        def cliente():
+            if canal not in clientes:
+                clientes[canal] = yt(cfg["token"])
+            return clientes[canal]
+
         for it in itens:
             k = it["chave"]
             if feito.get(k, {}).get("id"):
@@ -104,8 +125,7 @@ def main():
                 if (not faltam and not feito[k].get("descLinks") and lista_links(dia, it)
                         and datetime.datetime.fromisoformat(feito[k].get("dueAt", it["dueAt"])) > agora):
                     try:
-                        y = y or yt()
-                        atualiza_descricao(y, feito[k]["id"], descricao(dia, it))
+                        atualiza_descricao(cliente(), feito[k]["id"], descricao(dia, it))
                         feito[k]["descLinks"] = True; print(dia, k, "descrição com links atualizada")
                     except Exception as e:
                         print(dia, k, "ERRO ao atualizar descrição:", str(e)[:300])
@@ -113,13 +133,12 @@ def main():
             if datetime.datetime.fromisoformat(it["dueAt"]) <= agora:
                 feito[k] = {"erro": "horário já passou"}; print(dia, k, "horário já passou"); continue
             try:
-                arq = short_decor.monta(dia, it)
+                arq = short_decor.prepara(dia, it)
                 if faltam:
                     feito[k] = {"erro": "faltam os segredos do YouTube: " + ", ".join(faltam)}; print(dia, k, feito[k]["erro"]); continue
-                if enviados >= LIMITE:
+                if enviados.get(canal, 0) >= LIMITE or sum(enviados.values()) >= LIMITE_TOTAL:
                     print(dia, k, "PENDENTE: limite de envios desta rodada"); continue
-                y = y or yt()
-                vid = envia(y, arq, it, dia); enviados += 1
+                vid = envia(cliente(), arq, it, dia); enviados[canal] = enviados.get(canal, 0) + 1
                 feito[k] = {"id": vid, "dueAt": it["dueAt"], "link": f"https://youtu.be/{vid}"}
                 print(dia, k, "agendado:", f"https://youtu.be/{vid}")
             except Exception as e:  # não derruba o resto do robô (Buffer etc.)

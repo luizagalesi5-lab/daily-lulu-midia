@@ -113,11 +113,36 @@ def monta(dia, item):
     return dst
 
 
+def video_com_musica(dia, item):
+    """Daily: o vídeo da modelo que já foi pro Instagram (item["video"]) vira o Short, trocando o som por uma música
+    de domínio público (sem música disponível, mantém o som original). Nada é gerado no Flow."""
+    src = os.path.join(dia, item["video"])
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                               capture_output=True, text=True, check=True).stdout.strip())
+    dur = min(dur, 175.0)
+    dst = os.path.join(dia, "saida", item["chave"] + ".mp4"); os.makedirs(os.path.dirname(dst), exist_ok=True)
+    m = musica(dia + item["chave"])
+    if m:
+        cmd = ["ffmpeg", "-y", "-v", "error", "-i", src, "-stream_loop", "-1", "-i", m, "-map", "0:v", "-map", "1:a",
+               "-af", f"afade=t=in:d=0.5,afade=t=out:st={max(dur - 1.5, 0):.2f}:d=1.5,volume=0.8", "-t", f"{dur:.2f}",
+               "-c:v", "copy", "-c:a", "aac", "-movflags", "+faststart", dst]
+    else:
+        cmd = ["ffmpeg", "-y", "-v", "error", "-i", src, "-t", f"{dur:.2f}", "-c", "copy", "-movflags", "+faststart", dst]
+    subprocess.run(cmd, check=True)
+    print("short (vídeo):", dst, f"({dur:.1f}s)", "música: " + os.path.basename(m) if m else "som original")
+    return dst
+
+
+def prepara(dia, item):
+    """Short pronto para envio: vídeo da modelo (item com "video") ou montagem das fotos (item com "imagens")."""
+    return video_com_musica(dia, item) if item.get("video") else monta(dia, item)
+
+
 def main():
     dia, chave = sys.argv[1], sys.argv[2]
     for it in json.load(open(os.path.join(dia, "agenda.json")))["itens"]:
         if it["chave"] == chave:
-            return monta(dia, it)
+            return prepara(dia, it)
     raise SystemExit("item não encontrado: " + chave)
 
 

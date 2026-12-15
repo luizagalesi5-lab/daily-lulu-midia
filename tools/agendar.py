@@ -99,7 +99,7 @@ def main():
         base = f"https://raw.githubusercontent.com/{REPO}/{sha}/{dia}/"
         for it in json.load(open(ap))["itens"]:
             k = it["chave"]
-            if it.get("canal") == "decor_youtube":  # YouTube do Decor: quem agenda é tools/youtube_decor.py
+            if it.get("canal") in ("decor_youtube", "daily_youtube"):  # YouTube: quem agenda é tools/youtube_decor.py
                 continue
             if feito.get(k, {}).get("id"):
                 continue
