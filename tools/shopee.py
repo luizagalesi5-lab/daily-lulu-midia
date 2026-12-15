@@ -225,6 +225,18 @@ def verifica(pasta):
     print(f"{pasta}: {sum(1 for v in out.values() if v.get('noAr'))} de {len(out)} no ar")
 
 
+def short_futuro(pasta):
+    """Decor: a pasta tem um Short do YouTube agendado para depois de agora (agendado.json, chave yt-N)?"""
+    import datetime
+    try:
+        ag = json.load(open(os.path.join(pasta, "agendado.json"), encoding="utf-8"))
+    except Exception:
+        return False
+    agora = datetime.datetime.now(datetime.timezone.utc)
+    return any(k.startswith("yt-") and v.get("dueAt") and datetime.datetime.fromisoformat(v["dueAt"]) > agora
+               for k, v in ag.items() if isinstance(v, dict))
+
+
 def auto():
     dias = "20[0-9][0-9]-[01][0-9]-[0-3][0-9]"
     for pasta in sorted(glob.glob(dias) + glob.glob("decor/" + dias)):  # Daily da Lulu e Decor da Lulu
@@ -235,7 +247,7 @@ def auto():
             if tem("escolhidos.json") and not tem("links.json"):
                 links(pasta)
             # Decor: posts de hoje em diante sem o link do YouTube (Short) ganham o link com Sub ID "youtube"
-            if (pasta.startswith("decor/") and tem("links.json") and os.path.basename(pasta) >= time.strftime("%Y-%m-%d")
+            if (pasta.startswith("decor/") and tem("links.json") and (os.path.basename(pasta) >= time.strftime("%Y-%m-%d") or short_futuro(pasta))
                     and '"youtube"' not in open(os.path.join(pasta, "links.json"), encoding="utf-8").read()):
                 links_youtube(pasta)
             if tem("verifica.json") and not tem("verificado.json"):

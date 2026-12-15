@@ -74,6 +74,16 @@ def envia(y, arquivo, it, dia=""):
     return r["id"]
 
 
+def atualiza_descricao(y, vid, texto):
+    r = y.videos().list(part="snippet", id=vid).execute()
+    if not r.get("items"):
+        raise RuntimeError("vídeo não encontrado")
+    sn = r["items"][0]["snippet"]
+    novo = {k: sn[k] for k in ("title", "categoryId", "tags", "defaultLanguage", "defaultAudioLanguage") if k in sn}
+    novo["description"] = texto[:4900]
+    y.videos().update(part="snippet", body={"id": vid, "snippet": novo}).execute()
+
+
 def main():
     faltam = [k for k in ("YT_DECOR_CLIENT_ID", "YT_DECOR_CLIENT_SECRET", "YT_DECOR_REFRESH_TOKEN") if not os.environ.get(k)]
     agora = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=20)
@@ -90,6 +100,15 @@ def main():
         for it in itens:
             k = it["chave"]
             if feito.get(k, {}).get("id"):
+                # Short já agendado e ainda não publicado: põe os links dos produtos na descrição (uma vez só)
+                if (not faltam and not feito[k].get("descLinks") and lista_links(dia, it)
+                        and datetime.datetime.fromisoformat(feito[k].get("dueAt", it["dueAt"])) > agora):
+                    try:
+                        y = y or yt()
+                        atualiza_descricao(y, feito[k]["id"], descricao(dia, it))
+                        feito[k]["descLinks"] = True; print(dia, k, "descrição com links atualizada")
+                    except Exception as e:
+                        print(dia, k, "ERRO ao atualizar descrição:", str(e)[:300])
                 continue
             if datetime.datetime.fromisoformat(it["dueAt"]) <= agora:
                 feito[k] = {"erro": "horário já passou"}; print(dia, k, "horário já passou"); continue
