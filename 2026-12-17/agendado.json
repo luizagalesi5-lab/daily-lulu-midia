@@ -38,6 +38,12 @@
  "yt-1": {
   "id": "pfO9KozAts0",
   "dueAt": "2026-12-17T12:00:00-03:00",
-  "link": "https://youtu.be/pfO9KozAts0"
+  "link": "https://youtu.be/pfO9KozAts0",
+  "descLinks": true
+ },
+ "yt-2": {
+  "id": "f0NpaygXux4",
+  "dueAt": "2026-12-17T20:30:00-03:00",
+  "link": "https://youtu.be/f0NpaygXux4"
  }
 }
