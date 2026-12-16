@@ -123,6 +123,84 @@
    "titulo": "Vestido midi de tricô verde com costas trançadas ✨ achadinho da Shopee",
    "pasta": "1094867428102110306",
    "link": "https://s.shopee.com.br/2BHFNGk0k3"
+  },
+  {
+   "chave": "yt-1",
+   "canal": "daily_youtube",
+   "dueAt": "2026-12-17T12:00:00-03:00",
+   "titulo": "Vestidos longos da Shopee pro verão #shorts",
+   "descricao": "Amarelo, verde, listrado ou terracota: qual você levaria pra praia ou pro passeio?",
+   "imagens": [
+    "igr1-1.jpg",
+    "igr1-2.jpg",
+    "igr1-3.jpg",
+    "igr1-4.jpg"
+   ],
+   "abertura": [
+    "Vestidos longos da Shopee",
+    "pro verão inteiro"
+   ],
+   "final": [
+    "Qual é o seu favorito? Comenta!",
+    "Código na foto e link na descrição"
+   ],
+   "itens": [
+    {
+     "nome": "Longo amarelo manteiga",
+     "motivo": "Frente única com argola no decote"
+    },
+    {
+     "nome": "Longo verde oliva",
+     "motivo": "Soltinho e com bolsos"
+    },
+    {
+     "nome": "Longo listrado",
+     "motivo": "Costas abertas com amarração"
+    },
+    {
+     "nome": "Longo terracota",
+     "motivo": "Babado na barra e fenda"
+    }
+   ]
+  },
+  {
+   "chave": "yt-2",
+   "canal": "daily_youtube",
+   "dueAt": "2026-12-17T20:30:00-03:00",
+   "titulo": "Looks da Shopee pra ceia de Natal #shorts",
+   "descricao": "Vermelho clássico, amarelo manteiga ou verde: qual vai ser o seu na noite do dia 24?",
+   "imagens": [
+    "igr2-1.jpg",
+    "igr2-2.jpg",
+    "igr2-3.jpg",
+    "igr2-4.jpg"
+   ],
+   "abertura": [
+    "Looks pra ceia de Natal",
+    "todos da Shopee"
+   ],
+   "final": [
+    "Qual você usaria na ceia? Comenta!",
+    "Código na foto e link na descrição"
+   ],
+   "itens": [
+    {
+     "nome": "Vermelho com fivela",
+     "motivo": "Um ombro só e fenda lateral"
+    },
+    {
+     "nome": "Midi vermelho de babado",
+     "motivo": "Babado em camada e fenda"
+    },
+    {
+     "nome": "Conjunto amarelo",
+     "motivo": "Alfaiataria com short saia"
+    },
+    {
+     "nome": "Midi de tricô verde",
+     "motivo": "Costas trançadas com laço"
+    }
+   ]
   }
  ]
 }

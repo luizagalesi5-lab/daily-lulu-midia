@@ -112,6 +112,67 @@
    "titulo": "Vestido longo magenta três Marias com manga de babado 💗",
    "pasta": "1094867428102110310",
    "link": "https://s.shopee.com.br/8po9COruug"
+  },
+  {
+   "chave": "yt-1",
+   "canal": "daily_youtube",
+   "dueAt": "2026-12-16T12:00:00-03:00",
+   "titulo": "Conjuntos da Shopee pra usar o verão inteiro #shorts",
+   "descricao": "Saia com cropped, pantalona, frente única ou tomara que caia: qual combina mais com você?",
+   "imagens": [
+    "igr1-1.jpg",
+    "igr1-2.jpg",
+    "igr1-3.jpg",
+    "igr1-4.jpg"
+   ],
+   "abertura": [
+    "4 conjuntos da Shopee",
+    "pra usar o verão inteiro"
+   ],
+   "final": [
+    "Qual você usaria? Comenta o número!",
+    "Código na foto e link na descrição"
+   ],
+   "itens": [
+    {
+     "nome": "Saia e cropped amarelo",
+     "motivo": "Cropped de amarração e cor manteiga"
+    },
+    {
+     "nome": "Conjunto pantalona bege",
+     "motivo": "Cropped com cinto e calça fluida"
+    },
+    {
+     "nome": "Frente única branco",
+     "motivo": "Estilo vestido e costas abertas"
+    },
+    {
+     "nome": "Tomara que caia menta",
+     "motivo": "Short de alfaiataria combinando"
+    }
+   ]
+  },
+  {
+   "chave": "yt-2",
+   "canal": "daily_youtube",
+   "dueAt": "2026-12-16T18:00:00-03:00",
+   "titulo": "Vestidos longos da Shopee pras festas de fim de ano #shorts",
+   "descricao": "Vinho, verde, off-white ou magenta: qual você usaria no Natal ou no Réveillon?",
+   "video": "video/post2-final.mp4",
+   "itens": [
+    {
+     "nome": "Vestido longo vinho"
+    },
+    {
+     "nome": "Vestido longo verde"
+    },
+    {
+     "nome": "Vestido longo off-white"
+    },
+    {
+     "nome": "Vestido três Marias magenta"
+    }
+   ]
   }
  ]
 }
