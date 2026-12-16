@@ -32,9 +32,11 @@
   "dueAt": "2026-12-16T18:45:00-03:00"
  },
  "pin-2-3": {
-  "erro": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+  "id": "6b224d3a7d5b780da2812a25",
+  "dueAt": "2026-12-16T19:15:00-03:00"
  },
  "pin-2-4": {
-  "erro": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+  "id": "6b224d3a1af6095928c363c3",
+  "dueAt": "2026-12-16T19:45:00-03:00"
  }
 }
