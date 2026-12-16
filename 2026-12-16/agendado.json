@@ -38,5 +38,15 @@
  "pin-2-4": {
   "id": "6b224d3a1af6095928c363c3",
   "dueAt": "2026-12-16T19:45:00-03:00"
+ },
+ "yt-1": {
+  "id": "OZQipSFEaAU",
+  "dueAt": "2026-12-16T12:00:00-03:00",
+  "link": "https://youtu.be/OZQipSFEaAU"
+ },
+ "yt-2": {
+  "id": "wbYVjCfdzGM",
+  "dueAt": "2026-12-16T18:00:00-03:00",
+  "link": "https://youtu.be/wbYVjCfdzGM"
  }
 }
