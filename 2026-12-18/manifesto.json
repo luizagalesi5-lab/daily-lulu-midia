@@ -1,67 +1,67 @@
 {
- "data": "2026-12-18",
- "posts": [
-  {
-   "post": 1,
-   "horario": "12:00",
-   "cta": "Vestidinhos de babado pro verão ☀️",
-   "fotos": [
+  "data": "2026-12-18",
+  "posts": [
     {
-     "arquivo": "p1a.jpg",
-     "produto": "23397593520",
-     "num": "1",
-     "codigo": ""
+      "post": 1,
+      "horario": "12:00",
+      "cta": "Vestidinhos de babado pro verão ☀️",
+      "fotos": [
+        {
+          "arquivo": "p1a.jpg",
+          "produto": "23397593520",
+          "num": "1",
+          "codigo": ""
+        },
+        {
+          "arquivo": "p1b.jpg",
+          "produto": "23192788898",
+          "num": "2",
+          "codigo": ""
+        },
+        {
+          "arquivo": "p1c.jpg",
+          "produto": "23499189149",
+          "num": "3",
+          "codigo": ""
+        },
+        {
+          "arquivo": "p1d.jpg",
+          "produto": "23099458052",
+          "num": "4",
+          "codigo": ""
+        }
+      ]
     },
     {
-     "arquivo": "p1b.jpg",
-     "produto": "23192788898",
-     "num": "2",
-     "codigo": ""
-    },
-    {
-     "arquivo": "p1c.jpg",
-     "produto": "23499189149",
-     "num": "3",
-     "codigo": ""
-    },
-    {
-     "arquivo": "p1d.jpg",
-     "produto": "23099458052",
-     "num": "4",
-     "codigo": ""
+      "post": 2,
+      "horario": "18:00",
+      "cta": "Looks pro Réveillon e as festas ✨",
+      "fotos": [
+        {
+          "arquivo": "p2a.jpg",
+          "produto": "58270168091",
+          "num": "1",
+          "codigo": ""
+        },
+        {
+          "arquivo": "p2b.jpg",
+          "produto": "55720077974",
+          "num": "2",
+          "codigo": ""
+        },
+        {
+          "arquivo": "p2c.jpg",
+          "produto": "22998765587",
+          "num": "3",
+          "codigo": ""
+        },
+        {
+          "arquivo": "p2d.jpg",
+          "produto": "22498675710",
+          "num": "4",
+          "codigo": ""
+        }
+      ]
     }
-   ]
-  },
-  {
-   "post": 2,
-   "horario": "18:00",
-   "cta": "Looks pro Réveillon e as festas ✨",
-   "fotos": [
-    {
-     "arquivo": "p2a.jpg",
-     "produto": "58270168091",
-     "num": "1",
-     "codigo": ""
-    },
-    {
-     "arquivo": "p2b.jpg",
-     "produto": "55720077974",
-     "num": "2",
-     "codigo": ""
-    },
-    {
-     "arquivo": "p2c.jpg",
-     "produto": "22998765587",
-     "num": "3",
-     "codigo": ""
-    },
-    {
-     "arquivo": "p2d.jpg",
-     "produto": "22498675710",
-     "num": "4",
-     "codigo": ""
-    }
-   ]
-  }
- ]
+  ]
 }
