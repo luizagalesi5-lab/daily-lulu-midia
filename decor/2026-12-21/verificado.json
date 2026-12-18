@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-18 16:19 UTC",
+ "itens": {
+  "22398222444": {
+   "itemId": 22398222444,
+   "productName": "Kit Decorativo Sala Porta Controle + Bandeja + Vaso com Capim do Pampa | Organizador Moderno",
+   "priceMin": "59.9",
+   "sales": 414,
+   "commissionRate": "0.19",
+   "ratingStar": "4.8",
+   "periodStartTime": 1789385597,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "56967037343": {
+   "itemId": 56967037343,
+   "productName": "Vaso para Planta Canelado 34x26 Coluna Decorativo Jardim Sala Moderno Resistente",
+   "priceMin": "49.9",
+   "sales": 818,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1793795497,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58271680283": {
+   "itemId": 58271680283,
+   "productName": "Kit 2 Caixa Livro Decorativa Couro Caramelo ou Linho Porta Objetos Sala",
+   "priceMin": "57.9",
+   "sales": 425,
+   "commissionRate": "0.13",
+   "ratingStar": "5",
+   "periodStartTime": 1797436800,
+   "periodEndTime": 1798643399,
+   "noAr": true
+  },
+  "58219551396": {
+   "itemId": 58219551396,
+   "productName": "Kit Quadros Decorativos Trio Sala Quarto Floral Vaso Iluminado Minimalista Bege Dourado",
+   "priceMin": "34.99",
+   "sales": 585,
+   "commissionRate": "0.15",
+   "ratingStar": "4.8",
+   "periodStartTime": 1792786857,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22594430531": {
+   "itemId": 22594430531,
+   "productName": "Arranjo de Orquídea Artificial Planta Decorativa Vaso e Casca Polida",
+   "priceMin": "44.99",
+   "sales": 1631,
+   "commissionRate": "0.13",
+   "ratingStar": "4.7",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23194303631": {
+   "itemId": 23194303631,
+   "productName": "Puff Redondo Decorativo 36cm Banqueta Estofada Suede Reforçada Suporta Até 130kg sem Impacto",
+   "priceMin": "43.17",
+   "sales": 372,
+   "commissionRate": "0.16",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-18 16:19 UTC",
+ "itens": {
+  "58215930527": {
+   "itemId": 58215930527,
+   "productName": "Organizador Gato Sorridente Porta Canetas Mesa Escritório Estudo Decoração Fofinha",
+   "priceMin": "33.16",
+   "sales": 193,
+   "commissionRate": "0.14",
+   "ratingStar": "5",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "14251402174": {
+   "itemId": 14251402174,
+   "productName": "Suporte Apoio Base Elevado Ergonômico Notebook Monitor Mesa Escritório Home Office Pc Mdf Organizador Divisória",
+   "priceMin": "31.3",
+   "sales": 149,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23294522224": {
+   "itemId": 23294522224,
+   "productName": "Abajur 🍄 Cogu Mesa Cabeceira Luminária 110V/220V cogumelo quarto sala escritório",
+   "priceMin": "74.9",
+   "sales": 165,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22795743014": {
+   "itemId": 22795743014,
+   "productName": "Mouse Pad Grande Couro Bege Claro Feltro Costurado Básico",
+   "priceMin": "18.9",
+   "sales": 768,
+   "commissionRate": "0.25",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58252723759": {
+   "itemId": 58252723759,
+   "productName": "Organizador de Mesa Escritório Home Office Porta Caneta Acessórios Objetos Multifuncional",
+   "priceMin": "29.84",
+   "sales": 97,
+   "commissionRate": "0.16",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22194161018": {
+   "itemId": 22194161018,
+   "productName": "Suporte Livros Acrílico Aparador Organizador Estante Bibliocanto Balcão Decoração",
+   "priceMin": "14.89",
+   "sales": 135,
+   "commissionRate": "0.16",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-18 16:19 UTC",
+ "itens": {
+  "22999448491": {
+   "itemId": 22999448491,
+   "productName": "Organizador de Cozinha Porta Utensílios Canelado Pote Bancada Pia Talheres Banheiro Escritório",
+   "priceMin": "24.9",
+   "sales": 236,
+   "commissionRate": "0.23",
+   "ratingStar": "4.9",
+   "periodStartTime": 1793073588,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22997716018": {
+   "itemId": 22997716018,
+   "productName": "Fruteira de Mesa ou Cesto Multiuso Cesta de metal portátil Organizador para Casa Cozinha Escritório ES",
+   "priceMin": "38.8",
+   "sales": 2123,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "9711136322": {
+   "itemId": 9711136322,
+   "productName": "Boleira de Vidro Com Pé e Tampa Acrílica Gourmet Suporte Para Bolo Doces e Sobremesas - Ruvolo",
+   "priceMin": "46",
+   "sales": 617,
+   "commissionRate": "0.18",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787766180,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "20999651673": {
+   "itemId": 20999651673,
+   "productName": "Kit 2 Galheteiros de Vidro 200ml + Suporte Bico Dosador Porta Azeite Vinagre Molho Pimenta Cozinha Culinária",
+   "priceMin": "34.9",
+   "sales": 241,
+   "commissionRate": "0.19",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58271745500": {
+   "itemId": 58271745500,
+   "productName": "Kit Porta Guardanapo Bambu + Porta Papel Toalha Cozinha Suporte de Mesa Bancada",
+   "priceMin": "26.9",
+   "sales": 412,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1793227355,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58214456058": {
+   "itemId": 58214456058,
+   "productName": "Descanso de Colher Orgânico 17x10cm para 1 Utensílio Suporte para Cozinha Organizador de Bancada",
+   "priceMin": "16.9",
+   "sales": 353,
+   "commissionRate": "0.2",
+   "ratingStar": "4.6",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}
