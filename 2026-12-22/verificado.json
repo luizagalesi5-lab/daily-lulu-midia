@@ -1,0 +1,64 @@
+{
+ "geradoEm": "2026-12-18 16:41 UTC",
+ "itens": {
+  "58271259039": {
+   "itemId": 58271259039,
+   "productName": "Conjunto Feminino Saia Midi com Bolso e Cropped 2 Peças Elegante Casual Verão",
+   "priceMin": "44.71",
+   "sales": 279,
+   "commissionRate": "0.19",
+   "ratingStar": "4.7",
+   "periodStartTime": 1792782248,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "20599605876": {
+   "itemId": 20599605876,
+   "productName": "H978-Vestido feminino sem mangas com decote redondo, cintura alta, slim",
+   "priceMin": "82",
+   "sales": 477,
+   "commissionRate": "0.17",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22799140254": {
+   "itemId": 22799140254,
+   "productName": "Conjunto Alfaiataria Shorts e Cropped Feminino Casual Elegante Cintura Alta Confortavel Fresquinho",
+   "priceMin": "99.99",
+   "sales": 453,
+   "commissionRate": "0.15",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58251621546": {
+   "itemId": 58251621546,
+   "productName": "Vestido Longo Floral Feminino Elegante com Alça Fina Estampado Vermelho Moda Verão Festa Casual Chic",
+   "priceMin": "63.6",
+   "sales": 594,
+   "commissionRate": "0.16",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22698831264": {
+   "itemId": 22698831264,
+   "productName": "Macacão Feminino Pantalona Romana Amarração Elegante Chique Sensorial Marrant",
+   "priceMin": "99.99",
+   "sales": 562,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22694688239": {
+   "noAr": false,
+   "resposta": "{\"data\": {\"productOfferV2\": {\"nodes\": []}}}"
+  }
+ }
+}
