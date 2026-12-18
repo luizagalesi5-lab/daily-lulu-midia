@@ -1,0 +1,105 @@
+{
+ "itens": [
+  {
+   "chave": "ig-2",
+   "canal": "instagram",
+   "dueAt": "2026-12-20T20:30:00-03:00",
+   "texto": "Look de rica, achadinho da Shopee ✨\nParece de marca, mas é tudo da Shopee 💅\nQual é o seu favorito: 1, 2, 3 ou 4? Salva na pastinha!\nO código de cada peça tá na foto: copia e cola na busca da Shopee!\n\n#lookchic #alfaiataria #outfitinspo #modafeminina #roupasfemininas #dailydalulu",
+   "imagens": [
+    "igr2-1.jpg",
+    "igr2-2.jpg",
+    "igr2-3.jpg",
+    "igr2-4.jpg"
+   ],
+   "alt": [
+    "Modelo com conjunto risca de giz de colete e short, branco",
+    "Modelo com macacão longo ombro a ombro com cintura marcada, bege",
+    "Modelo com vestido midi gola boba com drapeado lateral e fenda, preto",
+    "Modelo com conjunto de cropped tomara que caia e pantalona de alfaiataria, cinza"
+   ]
+  },
+  {
+   "chave": "yt-2",
+   "canal": "daily_youtube",
+   "dueAt": "2026-12-20T20:30:00-03:00",
+   "titulo": "Look de rica, achadinho da Shopee #shorts",
+   "descricao": "Risca de giz, bege, preto ou cinza: qual tem mais cara de rica?",
+   "imagens": [
+    "igr2-1.jpg",
+    "igr2-2.jpg",
+    "igr2-3.jpg",
+    "igr2-4.jpg"
+   ],
+   "abertura": [
+    "Look de rica",
+    "achadinho da Shopee"
+   ],
+   "final": [
+    "Qual tem mais cara de rica?",
+    "Código na foto: cola na busca da Shopee"
+   ],
+   "itens": [
+    {
+     "motivo": "Tecido fresco pros dias quentes",
+     "nome": "Colete e short risca de giz"
+    },
+    {
+     "motivo": "Ombro a ombro e cintura marcada",
+     "nome": "Macacão bege"
+    },
+    {
+     "motivo": "Gola boba, drapeado e fenda",
+     "nome": "Vestido midi preto"
+    },
+    {
+     "motivo": "Cropped com elástico e pantalona",
+     "nome": "Conjunto cinza"
+    }
+   ]
+  },
+  {
+   "chave": "pin-2-1",
+   "canal": "pinterest",
+   "dueAt": "2026-12-20T20:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nColete com botões e short em risca de giz, tecido fresco para dias quentes, mais de 600 vendidos.\n\nCódigo da peça na Shopee: AYQ-TEW-PTW\n#conjuntofeminino #alfaiataria #modafeminina",
+   "imagem": "post2-1-pin.jpg",
+   "alt": "Modelo com conjunto risca de giz de colete e short, branco",
+   "titulo": "Conjunto risca de giz branco: colete e short 🤍 achadinho da Shopee",
+   "pasta": "1094867428102011546",
+   "link": "https://s.shopee.com.br/9KkTVcCTpD"
+  },
+  {
+   "chave": "pin-2-2",
+   "canal": "pinterest",
+   "dueAt": "2026-12-20T21:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nMacacão longo de duna com decote canoa ombro a ombro e pernas amplas, mais de 500 vendidos.\n\nCódigo da peça na Shopee: BCU-CHT-HPH\n#macacaofeminino #lookfesta #modafeminina",
+   "imagem": "post2-2-pin.jpg",
+   "alt": "Modelo com macacão longo ombro a ombro com cintura marcada, bege",
+   "titulo": "Macacão longo bege ombro a ombro elegante para festa 🤎",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/6fjiKieA6w"
+  },
+  {
+   "chave": "pin-2-3",
+   "canal": "pinterest",
+   "dueAt": "2026-12-20T21:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido midi de gola boba com drapeado na lateral, fenda e amarração nas costas, mais de 500 vendidos.\n\nCódigo da peça na Shopee: BFC-GVE-GSW\n#vestidopreto #lookfesta #modafeminina",
+   "imagem": "post2-3-pin.jpg",
+   "alt": "Modelo com vestido midi gola boba com drapeado lateral e fenda, preto",
+   "titulo": "Vestido midi preto com fenda e gola boba: pretinho básico 🖤 achadinho da Shopee",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/1LiByvKX78"
+  },
+  {
+   "chave": "pin-2-4",
+   "canal": "pinterest",
+   "dueAt": "2026-12-20T22:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nCropped tomara que caia com elástico nas costas e calça pantalona, mais de 800 vendidos.\n\nCódigo da peça na Shopee: CED-ALS-LHB\n#conjuntofeminino #alfaiataria #modafeminina",
+   "imagem": "post2-4-pin.jpg",
+   "alt": "Modelo com conjunto de cropped tomara que caia e pantalona de alfaiataria, cinza",
+   "titulo": "Conjunto de alfaiataria cinza: cropped e pantalona 🩶",
+   "pasta": "1094867428102011546",
+   "link": "https://s.shopee.com.br/8poCuiE34K"
+  }
+ ]
+}
