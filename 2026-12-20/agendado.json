@@ -19,6 +19,7 @@
  "yt-2": {
   "id": "3zPKSRm_xhs",
   "dueAt": "2026-12-20T20:30:00-03:00",
-  "link": "https://youtu.be/3zPKSRm_xhs"
+  "link": "https://youtu.be/3zPKSRm_xhs",
+  "descLinks": true
  }
 }
