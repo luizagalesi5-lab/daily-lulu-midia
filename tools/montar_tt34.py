@@ -45,6 +45,6 @@ for p in m["posts"]:
         if i == 1: arte.desenha_cta(im, p["cta"], 0.70)
         if f.get("num"): arte.desenha_num(im, f["num"])
         if f.get("cta2"): arte.desenha_cta(im, f["cta2"], 0.70)
-        if f.get("codigo"): arte.desenha_codigo(im, f["codigo"])
+        # sem código no TikTok (Luiza, 18/12/2026); Instagram continua com código (montar_dia.py)
         im.convert("RGB").save(os.path.join(out, nome), quality=92)
 print("ok")

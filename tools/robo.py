@@ -6,7 +6,7 @@ Entrada na pasta do dia (AAAA-MM-DD/):
   codigos.json     opcional: {"<id do produto>": "ABCDEFGHI", ...} — os códigos da Luiza
   video/postN.mp4  opcional: vídeo bruto do Flow (3 cenas, uma por foto do post N)
 
-Saída na mesma pasta: postN-i.jpg, igrN-i.jpg, postN-i-pin.jpg, tt/ttN-i.jpg, video/postN-final.mp4
+Saída na mesma pasta: postN-i.jpg, igrN-i.jpg, postN-i-pin.jpg, tt/ttN-i.jpg, video/postN-final.mp4 (Instagram), video/postN-tt.mp4 (TikTok, sem código)
 Uso: python3 tools/robo.py 2026-11-30 [2026-12-01 ...]
 """
 import json, os, subprocess, sys
@@ -28,8 +28,9 @@ def aplica_codigos(dia):
     return n
 
 
-def video(dia):
-    """Coloca número, código e chamadas no vídeo de cada post que tiver video/postN.mp4."""
+def video(dia, tiktok=False):
+    """Coloca número, código e chamadas no vídeo de cada post que tiver video/postN.mp4.
+    tiktok=True: sai postN-tt.mp4, sem código (Luiza, 18/12/2026)."""
     from PIL import Image
     import arte
     m = json.load(open(os.path.join(dia, "manifesto.json"))); V = os.path.join(dia, "video")
@@ -48,15 +49,15 @@ def video(dia):
         for i, f in enumerate(p["fotos"], 1):
             def d(im, i=i, f=f):
                 arte.desenha_num(im, i)
-                if f.get("codigo"): arte.desenha_codigo(im, f["codigo"])
+                if f.get("codigo") and not tiktok: arte.desenha_codigo(im, f["codigo"])
             camadas.append((png(f"_ov{p['post']}-{i}.png", d), f"between(t,{(i-1)*cena:.2f},{i*cena:.2f})"))
         camadas.append((png(f"_cta{p['post']}a.png", lambda im: arte.desenha_cta(im, p["cta"], 0.62)), "lt(t,2.5)"))
-        fim = p.get("ctaFinal", "Copia o código e cola na busca da Shopee 🛍️")
+        fim = "Qual é o seu favorito? 🤍" if tiktok else p.get("ctaFinal", "Copia o código e cola na busca da Shopee 🛍️")
         camadas.append((png(f"_cta{p['post']}b.png", lambda im: arte.desenha_cta(im, fim, 0.62)), f"gte(t,{dur-2:.2f})"))
         for k, (cam, quando) in enumerate(camadas, 1):
             ins += ["-i", cam]; saida = "v" if k == len(camadas) else f"s{k}"
             filt.append(f"[{ult}][{k}:v]overlay=enable='{quando}'[{saida}]"); ult = saida
-        dst = os.path.join(V, f"post{p['post']}-final.mp4")
+        dst = os.path.join(V, f"post{p['post']}-{'tt' if tiktok else 'final'}.mp4")
         subprocess.run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", ";".join(filt), "-map", "[v]", "-an",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
                         "-movflags", "+faststart", dst], check=True)
@@ -79,6 +80,7 @@ def main():
         subprocess.run(["python3", f"{T}/montar_dia.py", dia], check=True)
         subprocess.run(["python3", f"{T}/montar_tt34.py", dia, os.path.join(dia, "tt")], check=True)
         video(dia)
+        video(dia, tiktok=True)
 
 
 if __name__ == "__main__":
