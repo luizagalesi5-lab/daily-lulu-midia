@@ -10,7 +10,7 @@ arredondada com letra preta a ~2/3 da altura, código só com as 9 letras
 (XXX-XXX-XXX) em preto no canto superior direito.
 """
 import argparse, os, re, shutil
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 FONTE = os.path.join(AQUI, "PatrickHand-Regular.ttf")
@@ -65,7 +65,30 @@ def desenha_codigo_grande(img, codigo, y=0.80):
     ImageDraw.Draw(img).text((W / 2, by0 + alt / 2 + 2), txt, font=f, fill=(17, 17, 17), anchor="mm")
 
 
+def desenha_cta_solta(img, cta, y):
+    """Estilo "inspiração" (Luiza, 17/12/2026): texto branco solto na foto, sem caixa, com sombra suave. "|" quebra a linha."""
+    W, H = img.size
+    f = ImageFont.truetype(FONTE, round(W * 0.078)); te = round(f.size * 0.85); alt = round(f.size * 1.05)
+    linhas = [[(("e" if EMOJI_RE.fullmatch(s) else "t"), s) for s in re.split("(" + EMOJI_RE.pattern + ")", l.strip()) if s] for l in cta.split("|")]
+    texto = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(texto)
+    for n, partes in enumerate(linhas):
+        x = (W - sum(f.getlength(s) if k == "t" else te for k, s in partes)) / 2
+        ym = round(H * y) + alt * n + alt / 2
+        for k, s in partes:
+            if k == "t":
+                d.text((x, ym), s, font=f, fill=(255, 255, 255, 255), anchor="lm"); x += f.getlength(s)
+            else:
+                png = emoji_png(s)
+                if png: texto.alpha_composite(png.resize((te, te), Image.LANCZOS), (round(x), round(ym - te / 2)))
+                x += te
+    forma = texto.getchannel("A").filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(W * 0.006))
+    sombra = Image.new("RGBA", img.size, (30, 20, 15, 0)); sombra.putalpha(forma.point(lambda a: min(230, round(a * 1.1))))
+    img.alpha_composite(sombra); img.alpha_composite(texto)
+
+
 def desenha_cta(img, cta, y=0.66):
+    if cta.startswith("~"):  # "~texto" no manifesto = estilo solto, sem caixa
+        return desenha_cta_solta(img, cta[1:], y - 0.04)
     W, H = img.size
     f = ImageFont.truetype(FONTE, round(W * 0.047))
     partes = [(m.start(), m.end()) for m in EMOJI_RE.finditer(cta)]
