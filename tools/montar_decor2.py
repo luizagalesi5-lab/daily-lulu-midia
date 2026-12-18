@@ -29,7 +29,7 @@ def main(man, src, out):
     for p in M["posts"]:
         n = p["post"]
         for i, pr in enumerate(p["fotos"], 1):
-            tk, ig_im, t7 = m.formatos(Image.open(os.path.join(src, pr["arquivo"])))
+            tk, ig_im, t7 = m.formatos(Image.open(os.path.join(src, pr["arquivo"])), pr.get("corte_ig", 0.105), pr.get("corte_t7", 0.10))  # corte opcional por foto
             for im, ig in ((tk, 'tk'), (ig_im, 'ig'), (t7, 't7')):
                 W, H = im.size
                 if i == 1:

@@ -28,7 +28,8 @@
      "produto": "56967037343",
      "nome": "vaso canelado",
      "codigo": "CHWYAFDMV",
-     "cenario": "sala-sofa (canto, media)"
+     "cenario": "sala-sofa (canto, media)",
+     "corte_ig": 0.18
     },
     {
      "arquivo": "decor-1221-4.jpg",
@@ -42,7 +43,9 @@
      "produto": "23194303631",
      "nome": "puff redondo",
      "codigo": "AAEASFDPE",
-     "cenario": "sala-sofa (media)"
+     "cenario": "sala-sofa (media)",
+     "corte_ig": 0.285,
+     "corte_t7": 0.185
     },
     {
      "arquivo": "decor-1221-6.jpg",

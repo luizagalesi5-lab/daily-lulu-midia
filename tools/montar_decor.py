@@ -184,11 +184,11 @@ def slide_final(img, W, H, linha, ig=False):
         y += bh + gap
     return total
 
-def formatos(src):
+def formatos(src, corte_ig=0.105, corte_t7=0.10):
     tk = src.convert("RGB").resize((768, 1376), Image.LANCZOS)
-    top = round(1376 * 0.105); ch = round(768 * 1350 / 1080)
+    top = round(1376 * corte_ig); ch = round(768 * 1350 / 1080)
     ig = tk.crop((0, top, 768, top + ch)).resize((1080, 1350), Image.LANCZOS)
-    t7h = round(768 / 0.7); t7top = round(1376 * 0.10)
+    t7h = round(768 / 0.7); t7top = round(1376 * corte_t7)
     t7 = tk.crop((0, t7top, 768, t7top + t7h)).resize((1080, 1543), Image.LANCZOS)
     return tk, ig, t7
 
