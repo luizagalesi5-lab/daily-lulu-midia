@@ -50,8 +50,9 @@ def colagem(fotos):
     cols, rows = 2, (n + 1) // 2
     w, h = 1080 // cols - 6, 1350 // rows - 6
     for k, im in enumerate(fotos):
-        t = im.resize((w, int(w * im.height / im.width)))
-        t = t.crop((0, max(0, t.height - h), w, t.height))      # parte de baixo: tira o texto do topo da foto
+        lw = 1080 if n % 2 and k == n - 1 else w                # número ímpar: a última ocupa a largura toda
+        t = im.resize((lw, int(lw * im.height / im.width)))
+        t = t.crop((0, max(0, t.height - h), lw, t.height))      # parte de baixo: tira o texto do topo da foto
         g.paste(t, ((k % cols) * (w + 12), (k // cols) * (h + 9)))
     return g
 
