@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-19",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Últimos looks que amei 🤍",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58265585414",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "27293108442",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "21599849503",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "58220317935",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Inspiração de looks pro ano novo ✨",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "22698805904",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "58206951173",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "44484676824",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "58218009974",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
