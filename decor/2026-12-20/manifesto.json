@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-20",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Um home office que dá vontade de trabalhar 🤍",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-1220-1.jpg",
+     "produto": "58215930527",
+     "nome": "porta-canetas gatinho",
+     "codigo": "",
+     "cenario": "escritorio (perto, 3/4)"
+    },
+    {
+     "arquivo": "decor-1220-2.jpg",
+     "produto": "14251402174",
+     "nome": "suporte de notebook",
+     "codigo": "",
+     "cenario": "escritorio (aberto)"
+    },
+    {
+     "arquivo": "decor-1220-3.jpg",
+     "produto": "23294522224",
+     "nome": "luminária cogumelo",
+     "codigo": "",
+     "cenario": "escritorio (perto, noite)"
+    },
+    {
+     "arquivo": "decor-1220-4.jpg",
+     "produto": "22795743014",
+     "nome": "desk pad bege",
+     "codigo": "",
+     "cenario": "mesa (de cima)"
+    },
+    {
+     "arquivo": "decor-1220-5.jpg",
+     "produto": "58252723759",
+     "nome": "organizador canelado",
+     "codigo": "",
+     "cenario": "escritorio (perto, frente)"
+    },
+    {
+     "arquivo": "decor-1220-6.jpg",
+     "produto": "22194161018",
+     "nome": "aparador de livros",
+     "codigo": "",
+     "cenario": "escritorio (prateleira, perto)"
+    }
+   ]
+  }
+ ]
+}
