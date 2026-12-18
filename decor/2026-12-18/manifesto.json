@@ -17,13 +17,6 @@
      "cenario": "sala-sofa (frente)"
     },
     {
-     "arquivo": "decor-1218-2.jpg",
-     "produto": "23997089080",
-     "nome": "guirlanda com luzinhas",
-     "codigo": "",
-     "cenario": "entrada (porta)"
-    },
-    {
      "arquivo": "decor-1218-3.jpg",
      "produto": "58265343898",
      "nome": "jogo de banheiro Noel",
@@ -31,25 +24,11 @@
      "cenario": "banheiro (de cima)"
     },
     {
-     "arquivo": "decor-1218-4.jpg",
-     "produto": "49501972204",
-     "nome": "mini árvore de Natal",
-     "codigo": "",
-     "cenario": "cozinha-bancada (perto)"
-    },
-    {
      "arquivo": "decor-1218-5.jpg",
      "produto": "55069345892",
      "nome": "festão de Natal",
      "codigo": "",
      "cenario": "sala-rack (3/4)"
-    },
-    {
-     "arquivo": "decor-1218-6.jpg",
-     "produto": "23494524864",
-     "nome": "cortina de LED estrelas",
-     "codigo": "",
-     "cenario": "quarto-cama (noite)"
     }
    ]
   }
