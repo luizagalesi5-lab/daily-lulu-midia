@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-19",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Bancada da cozinha com cara de Pinterest ✨",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1219-1.jpg",
+     "produto": "22999448491",
+     "nome": "porta-utensílios canelado",
+     "codigo": "",
+     "cenario": "bancada (perto, frente)"
+    },
+    {
+     "arquivo": "decor-1219-2.jpg",
+     "produto": "22997716018",
+     "nome": "fruteira 2 andares",
+     "codigo": "",
+     "cenario": "bancada (canto, 3/4)"
+    },
+    {
+     "arquivo": "decor-1219-3.jpg",
+     "produto": "20999651673",
+     "nome": "galheteiros de vidro",
+     "codigo": "",
+     "cenario": "bancada (perto, frente)"
+    },
+    {
+     "arquivo": "decor-1219-4.jpg",
+     "produto": "9711136322",
+     "nome": "boleira de vidro com pé",
+     "codigo": "",
+     "cenario": "bancada (perto, canto)"
+    },
+    {
+     "arquivo": "decor-1219-5.jpg",
+     "produto": "58214456058",
+     "nome": "descanso de colher",
+     "codigo": "",
+     "cenario": "bancada (de cima)"
+    },
+    {
+     "arquivo": "decor-1219-6.jpg",
+     "produto": "58271745500",
+     "nome": "kit de bambu",
+     "codigo": "",
+     "cenario": "bancada (canto, 3/4)"
+    }
+   ]
+  }
+ ]
+}
