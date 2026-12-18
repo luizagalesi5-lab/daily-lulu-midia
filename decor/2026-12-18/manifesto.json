@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-18",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Natal em cada cantinho da casa 🎄",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.08,
+   "capa_topo_t7": 0.08,
+   "fotos": [
+    {
+     "arquivo": "decor-1218-1.jpg",
+     "produto": "20397875296",
+     "nome": "capas de almofada de Natal",
+     "codigo": "",
+     "cenario": "sala-sofa (frente)"
+    },
+    {
+     "arquivo": "decor-1218-2.jpg",
+     "produto": "23997089080",
+     "nome": "guirlanda com luzinhas",
+     "codigo": "",
+     "cenario": "entrada (porta)"
+    },
+    {
+     "arquivo": "decor-1218-3.jpg",
+     "produto": "58265343898",
+     "nome": "jogo de banheiro Noel",
+     "codigo": "",
+     "cenario": "banheiro (de cima)"
+    },
+    {
+     "arquivo": "decor-1218-4.jpg",
+     "produto": "49501972204",
+     "nome": "mini árvore de Natal",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    },
+    {
+     "arquivo": "decor-1218-5.jpg",
+     "produto": "55069345892",
+     "nome": "festão de Natal",
+     "codigo": "",
+     "cenario": "sala-rack (3/4)"
+    },
+    {
+     "arquivo": "decor-1218-6.jpg",
+     "produto": "23494524864",
+     "nome": "cortina de LED estrelas",
+     "codigo": "",
+     "cenario": "quarto-cama (noite)"
+    }
+   ]
+  }
+ ]
+}
