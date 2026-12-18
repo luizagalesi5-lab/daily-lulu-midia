@@ -209,7 +209,7 @@ def verifica(pasta):
     """verifica.json {"itens": [itemId | {"itemId","shopId"}]} -> verificado.json: o produto ainda tem oferta de afiliado?"""
     cfg = json.load(open(os.path.join(pasta, "verifica.json"), encoding="utf-8"))
     out = {}
-    campos = "itemId productName priceMin sales commissionRate ratingStar"
+    campos = "itemId productName priceMin sales commissionRate ratingStar periodStartTime periodEndTime"
     for it in cfg.get("itens", []):
         iid, sid = (str(it.get("itemId")), it.get("shopId")) if isinstance(it, dict) else (str(it), None)
         try:
