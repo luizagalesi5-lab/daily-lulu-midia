@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-20",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Look de domingo, versão preguiça chique ☀️",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58271601892",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "42535150100",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "22893482493",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "41383864863",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Look de rica, achadinho da Shopee ✨",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "22694420159",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "20363604137",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "22899244057",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "23594649642",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
