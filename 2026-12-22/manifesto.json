@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-22",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Looks de verão ☀️",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "23798937035",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "58267602809",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "22298555807",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "19698108884",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Inspo look tardezinha 🌸",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "23593707125",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "58270139602",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "23294846562",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "19299566847",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
