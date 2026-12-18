@@ -151,6 +151,8 @@ def link_curto(url, sub):
 def links(pasta):
     cfg = json.load(open(os.path.join(pasta, "escolhidos.json"), encoding="utf-8"))
     saida, erros = {}, []
+    if os.path.exists(os.path.join(pasta, "links.json")):  # troca de peça: mantém os links já feitos e só cria os que faltam
+        saida = json.load(open(os.path.join(pasta, "links.json"), encoding="utf-8")).get("links", {})
     # Endereço do anúncio: primeiro o que as buscas já trouxeram (candidatos.json de qualquer dia).
     conhecidos = {}
     for f in glob.glob("*/candidatos.json") + glob.glob("decor/*/candidatos.json"):
@@ -164,6 +166,8 @@ def links(pasta):
             iid, url = str(item.get("itemId")), item.get("url")
         else:
             iid, url = str(item), None
+        if iid in saida:
+            continue
         url = url or conhecidos.get(iid)
         if not url:
             q = "query($i:Int64){productOfferV2(itemId:$i,limit:1){nodes{productLink}}}"
@@ -185,6 +189,13 @@ def links(pasta):
         res["erros"] = erros
     json.dump(res, open(os.path.join(pasta, "links.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{pasta}: links de {len(saida)} itens ({len(erros)} erros)")
+
+
+def falta_link(pasta):
+    """Há peça em escolhidos.json que ainda não está em links.json?"""
+    ler = lambda f: json.load(open(os.path.join(pasta, f), encoding="utf-8"))
+    ids = {str(i.get("itemId") if isinstance(i, dict) else i) for i in ler("escolhidos.json").get("itens", [])}
+    return not ids <= set(ler("links.json").get("links", {}))
 
 
 def links_youtube(pasta):
@@ -244,7 +255,7 @@ def auto():
         try:
             if tem("busca.json") and not tem("candidatos.json"):
                 busca(pasta)
-            if tem("escolhidos.json") and not tem("links.json"):
+            if tem("escolhidos.json") and (not tem("links.json") or (os.path.basename(pasta) >= time.strftime("%Y-%m-%d") and falta_link(pasta))):
                 links(pasta)
             # Daily e Decor: posts de hoje em diante sem o link do YouTube (Short) ganham o link com Sub ID "youtube"
             if (tem("links.json") and (os.path.basename(pasta) >= time.strftime("%Y-%m-%d") or short_futuro(pasta))
