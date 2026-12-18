@@ -6,6 +6,7 @@
  "yt-1": {
   "id": "uLlixJl6Dpw",
   "dueAt": "2026-12-21T19:30:00-03:00",
-  "link": "https://youtu.be/uLlixJl6Dpw"
+  "link": "https://youtu.be/uLlixJl6Dpw",
+  "descLinks": true
  }
 }
