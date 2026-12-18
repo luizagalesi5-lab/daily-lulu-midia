@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-21",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Sua sala de revista 🤍",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-1221-1.jpg",
+     "produto": "58219551396",
+     "nome": "trio de quadros",
+     "codigo": "",
+     "cenario": "sala-sofa (aberto)"
+    },
+    {
+     "arquivo": "decor-1221-2.jpg",
+     "produto": "22398222444",
+     "nome": "kit porta-controle",
+     "codigo": "",
+     "cenario": "sala-mesinha (perto)"
+    },
+    {
+     "arquivo": "decor-1221-3.jpg",
+     "produto": "56967037343",
+     "nome": "vaso canelado",
+     "codigo": "",
+     "cenario": "sala-sofa (canto, media)"
+    },
+    {
+     "arquivo": "decor-1221-4.jpg",
+     "produto": "58271680283",
+     "nome": "caixas-livro",
+     "codigo": "",
+     "cenario": "sala-rack (perto)"
+    },
+    {
+     "arquivo": "decor-1221-5.jpg",
+     "produto": "23194303631",
+     "nome": "puff redondo",
+     "codigo": "",
+     "cenario": "sala-sofa (media)"
+    },
+    {
+     "arquivo": "decor-1221-6.jpg",
+     "produto": "22594430531",
+     "nome": "orquídea artificial",
+     "codigo": "",
+     "cenario": "sala-mesinha (perto, de cima)"
+    }
+   ]
+  }
+ ]
+}
