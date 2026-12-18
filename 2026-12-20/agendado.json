@@ -14,5 +14,10 @@
  },
  "pin-2-4": {
   "erro": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+ },
+ "yt-2": {
+  "id": "3zPKSRm_xhs",
+  "dueAt": "2026-12-20T20:30:00-03:00",
+  "link": "https://youtu.be/3zPKSRm_xhs"
  }
 }
