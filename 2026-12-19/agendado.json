@@ -28,13 +28,16 @@
   "dueAt": "2026-12-19T20:45:00-03:00"
  },
  "pin-2-2": {
-  "erro": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+  "id": "6b25d0489707a666005878bc",
+  "dueAt": "2026-12-19T21:15:00-03:00"
  },
  "pin-2-3": {
-  "erro": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+  "id": "6b25d0489707a666005878be",
+  "dueAt": "2026-12-19T21:45:00-03:00"
  },
  "pin-2-4": {
-  "erro": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed."
+  "id": "6b25d0490f5247b3d5a0580a",
+  "dueAt": "2026-12-19T22:15:00-03:00"
  },
  "yt-1": {
   "id": "sMcH3Ttk8bU",
