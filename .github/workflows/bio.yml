@@ -1,0 +1,61 @@
+name: Pagina da bio
+on:
+  push:
+    branches: [main]
+    paths:
+      - "20*/agenda.json"
+      - "decor/20*/agenda.json"
+      - "tools/bio.py"
+      - ".github/workflows/bio.yml"
+  schedule:
+    - cron: "40 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: bio
+  cancel-in-progress: true
+jobs:
+  bio:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/bio.py
+            /tools/shopee.py
+            /20*/*.json
+            /20*/originais/
+            /decor/20*/*.json
+            /decor/20*/*.jpg
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Montar as paginas (confere na Shopee o que segue no ar)
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: pip install -q pillow && python tools/bio.py _site --verifica
+      - name: O GitHub Pages ja foi ligado?
+        id: ligado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          P=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)
+          echo "sim=$P" >> "$GITHUB_OUTPUT"
+          echo "::notice::Pages ligado: $P"
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.ligado.outputs.sim == 'true'
+        with:
+          path: _site
+      - id: pagina
+        if: steps.ligado.outputs.sim == 'true'
+        uses: actions/deploy-pages@v4
