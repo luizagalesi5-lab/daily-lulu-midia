@@ -99,7 +99,7 @@ def verifica(listas):
     confia = anuncios and mudas <= len(anuncios) * .3 and len(fora) <= len(anuncios) * .3
     print(f"::{'notice' if confia else 'warning'}::Shopee: {len(anuncios)} pecas, {len(fora)} sem oferta, {mudas} sem resposta" + ("" if confia else " - nada foi tirado"))
     for a in sorted(fora):
-        print("fora:", a)
+        print("::notice::fora:", a, "|", "; ".join(f"{p['id']} {c['nome']}" for ps in listas for p in ps for c in p["pecas"] if c["anuncio"] == a))
     if confia:
         for ps in listas:
             for p in ps:
