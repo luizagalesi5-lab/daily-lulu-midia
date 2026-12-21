@@ -21,7 +21,8 @@ MOV = [
 
 def musicas():
     p = os.path.join(RAIZ, "musicas")
-    return [os.path.join(p, f) for f in sorted(os.listdir(p)) if f.lower().endswith((".mp3", ".m4a", ".ogg", ".wav"))]
+    return [os.path.join(p, f) for f in sorted(os.listdir(p)) if f.lower().endswith((".mp3", ".m4a", ".ogg", ".wav"))
+            and not f.startswith("21-handel")]  # YouTube reivindicou a melodia (16/12/2026)
 
 
 def monta(foto, dst, k, musica):
