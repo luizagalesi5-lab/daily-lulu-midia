@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-23",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Looks casual chic ✨",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58269907151",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "52157091483",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "56717628224",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "58200737091",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Com qual look você viraria o ano? 🥂",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "58217987621",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "23194270381",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "58270946451",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "58218716786",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
