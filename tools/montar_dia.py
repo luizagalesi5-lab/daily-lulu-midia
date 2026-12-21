@@ -10,6 +10,10 @@ T = os.path.dirname(os.path.abspath(__file__))
 dia = sys.argv[1]; out = sys.argv[2] if len(sys.argv) > 2 else dia
 m = json.load(open(os.path.join(dia, "manifesto.json"))); os.makedirs(out, exist_ok=True)
 O = os.path.join(dia, "originais")
+# Desde 23/12/2026 nenhuma arte leva código (Luiza, 21/12); "semCodigo": true no post vale para dias anteriores.
+for p in m["posts"]:
+    if p.get("semCodigo") or str(m.get("data", "")) >= "2026-12-23":
+        for f in p["fotos"]: f["codigo"] = ""
 
 def ig_crop(src, dst):
     im = Image.open(src).convert("RGB"); W, H = im.size; h = round(W * 5 / 4)

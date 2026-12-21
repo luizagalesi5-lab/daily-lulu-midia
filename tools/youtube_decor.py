@@ -28,6 +28,19 @@ RODAPE_LINKS = ("\n\nTambém dá para copiar o código de cada produto na foto e
                 "\nOs links são de afiliada: posso receber comissão pelas compras feitas a partir deles.")
 
 
+RODAPE_CODIGO = ("\n\nSe preferir, copie o código da peça e cole na busca da Shopee."
+                 "\nOs links são de afiliada: posso receber comissão pelas compras feitas a partir deles.")
+
+
+def arte_sem_codigo(dia, it):
+    """Daily: desde 23/12/2026 (ou post com "semCodigo") o código sai só no texto, nunca na arte (Luiza, 21/12/2026)."""
+    if it.get("canal") != "daily_youtube":
+        return False
+    man = json.load(open(os.path.join(dia, "manifesto.json"), encoding="utf-8"))
+    n = int(re.sub(r"\D", "", it.get("chave", "yt-1")) or 1)
+    return str(man.get("data", "")) >= "2026-12-23" or any(p.get("semCodigo") for p in man["posts"] if int(p.get("post", 1)) == n)
+
+
 def lista_links(dia, it):
     """Linhas "1. Nome: link" com o link de afiliada (Sub ID youtube; se faltar, o do Instagram) de cada foto do Short."""
     try:
@@ -50,13 +63,18 @@ def lista_links(dia, it):
             return []
         its = it.get("itens") or []
         nome = (its[k].get("nome") if k < len(its) else "") or fotos[i].get("nome", "") or f"Peça {k + 1}"
-        out.append(f"{k + 1}. {nome}: {url}")
+        c = fotos[i].get("codigo") or ""
+        cod = f" (código {c[:3]}-{c[3:6]}-{c[6:]})" if len(c) == 9 and arte_sem_codigo(dia, it) else ""
+        out.append(f"{k + 1}. {nome}: {url}{cod}")
     return out
 
 
 def descricao(dia, it):
     linhas = lista_links(dia, it)
     onde = "no vídeo" if it.get("video") else "na foto"
+    if linhas and arte_sem_codigo(dia, it):
+        rod = RODAPE_CODIGO if any("(código " in x for x in linhas) else RODAPE_CODIGO.replace("\n\nSe preferir, copie o código da peça e cole na busca da Shopee.\n", "\n\n")
+        return it.get("descricao", "") + "\n\nLinks dos produtos na Shopee:\n" + "\n".join(linhas) + rod
     if not linhas:
         return it.get("descricao", "") + RODAPE.replace("na foto", onde)
     return it.get("descricao", "") + "\n\nLinks dos produtos na Shopee:\n" + "\n".join(linhas) + RODAPE_LINKS.replace("na foto", onde)

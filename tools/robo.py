@@ -42,6 +42,7 @@ def video(dia, tiktok=False):
         W, H = map(int, subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                                                  "stream=width,height", "-of", "csv=p=0", src]).decode().strip().split(","))
         n = len(p["fotos"]); cena = dur / n
+        sem = tiktok or p.get("semCodigo") or str(m.get("data", "")) >= "2026-12-23"  # arte sem código (Luiza, 21/12/2026)
         ins, filt, ult = ["-i", src], [], "0:v"
         def png(nome, desenha):
             im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); desenha(im); cam = os.path.join(V, nome); im.save(cam); return cam
@@ -49,10 +50,10 @@ def video(dia, tiktok=False):
         for i, f in enumerate(p["fotos"], 1):
             def d(im, i=i, f=f):
                 arte.desenha_num(im, i)
-                if f.get("codigo") and not tiktok: arte.desenha_codigo(im, f["codigo"])
+                if f.get("codigo") and not sem: arte.desenha_codigo(im, f["codigo"])
             camadas.append((png(f"_ov{p['post']}-{i}.png", d), f"between(t,{(i-1)*cena:.2f},{i*cena:.2f})"))
         camadas.append((png(f"_cta{p['post']}a.png", lambda im: arte.desenha_cta(im, p["cta"], 0.62)), "lt(t,2.5)"))
-        fim = "Qual é o seu favorito? 🤍" if tiktok else p.get("ctaFinal", "Copia o código e cola na busca da Shopee 🛍️")
+        fim = "Qual é o seu favorito? 🤍" if sem else p.get("ctaFinal", "Copia o código e cola na busca da Shopee 🛍️")
         camadas.append((png(f"_cta{p['post']}b.png", lambda im: arte.desenha_cta(im, fim, 0.62)), f"gte(t,{dur-2:.2f})"))
         for k, (cam, quando) in enumerate(camadas, 1):
             ins += ["-i", cam]; saida = "v" if k == len(camadas) else f"s{k}"

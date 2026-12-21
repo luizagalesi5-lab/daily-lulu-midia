@@ -17,7 +17,7 @@ O Claude só acrescenta, no `AAAA-MM-DD/agenda.json`, um item `daily_youtube` pa
  "imagens": ["<as mesmas imagens do ig-1, na mesma ordem>"],
  "abertura": ["Conjuntos da Shopee", "pra usar o verão inteiro"],
  "itens": [{"nome": "Saia e cropped amarelo", "motivo": "Cor manteiga clareia o look no calor"}],
- "final": ["Qual você usaria? Comenta o número!", "Código na foto: cola na busca da Shopee"]
+ "final": ["Qual você usaria? Comenta o número!", "Links na descrição"]
 }
 ```
 
@@ -34,7 +34,7 @@ O Claude só acrescenta, no `AAAA-MM-DD/agenda.json`, um item `daily_youtube` pa
  "itens": [{"nome": "Vestido longo vinho"}, {"nome": "Vestido longo verde"}]
 }
 ```
-O robô troca o som do vídeo por uma música de domínio público (`musicas/`). Os códigos já estão no vídeo.
+O robô troca o som do vídeo por uma música de domínio público (`musicas/`). Desde 23/12/2026 nenhuma arte leva código: o robô escreve link e código de cada peça na descrição.
 `itens` aqui serve só para os nomes da lista de links na descrição (um por peça do post, na ordem do manifesto).
 
 ## Regras
