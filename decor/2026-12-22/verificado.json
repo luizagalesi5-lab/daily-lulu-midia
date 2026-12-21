@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-21 17:06 UTC",
+ "itens": {
+  "58214143517": {
+   "itemId": 58214143517,
+   "productName": "Bandeja Decorativa Moderna Oval Para Perfumes Cosméticos Velas e Lavabo",
+   "priceMin": "24.9",
+   "sales": 319,
+   "commissionRate": "0.23",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23797451955": {
+   "itemId": 23797451955,
+   "productName": "Difusor Varetas Ambiente Aromatizador Presente Perfumado Notavel Aroma",
+   "priceMin": "30.9",
+   "sales": 453,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1791985980,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22794677688": {
+   "itemId": 22794677688,
+   "productName": "Organizador Porta Batom Com 9 Divisórias Acrílico Organize Maquiagem Esmalte Batom",
+   "priceMin": "17.99",
+   "sales": 421,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23098925320": {
+   "itemId": 23098925320,
+   "productName": "Espelho de Maquiagem de Flor Soft Aesthetic para Mesa de Penteadeira de Escritório Espelho Portátil",
+   "priceMin": "12",
+   "sales": 363,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58260404771": {
+   "itemId": 58260404771,
+   "productName": "Suporte Porta Joias Expositor Organizador Bijuterias Colares Pulseiras Anéis Luxo Mesa Decorativo",
+   "priceMin": "29.4",
+   "sales": 360,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1797722100,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "21898268298": {
+   "itemId": 21898268298,
+   "productName": "Organizador Multifuncional de Maquiagem Giratório 3 Andares para Pincéis e Joias",
+   "priceMin": "19.99",
+   "sales": 164,
+   "commissionRate": "0.16",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}
