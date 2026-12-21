@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-21 17:09 UTC",
+ "geradoEm": "2026-12-21 17:19 UTC",
  "links": {
   "29490649664": {
    "anuncio": "https://shopee.com.br/product/373745451/29490649664",
@@ -35,9 +35,13 @@
    "pinterest": "https://s.shopee.com.br/8VBSKyRcHM",
    "tiktok": "https://s.shopee.com.br/2BHOnKyWf9",
    "youtube": "https://s.shopee.com.br/AUwWieXCWX"
+  },
+  "43909471609": {
+   "anuncio": "https://shopee.com.br/product/300706621/43909471609",
+   "instagram": "https://s.shopee.com.br/5qAhAmjuXM",
+   "pinterest": "https://s.shopee.com.br/1qeYPR41I5",
+   "tiktok": "https://s.shopee.com.br/60U7N5sYd4",
+   "youtube": "https://s.shopee.com.br/6fjoAJuQ2x"
   }
- },
- "erros": [
-  "43909471609: anúncio não encontrado"
- ]
+ }
 }
