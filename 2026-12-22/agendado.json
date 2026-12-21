@@ -22,6 +22,7 @@
  "yt-1": {
   "id": "Vm1ckm5xlRo",
   "dueAt": "2026-12-22T12:00:00-03:00",
-  "link": "https://youtu.be/Vm1ckm5xlRo"
+  "link": "https://youtu.be/Vm1ckm5xlRo",
+  "descLinks": true
  }
 }
