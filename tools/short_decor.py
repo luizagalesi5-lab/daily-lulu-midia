@@ -73,7 +73,8 @@ def musica(semente):
     pasta = os.environ.get("MUSICAS_DIR") or os.path.join(os.path.dirname(T), "musicas")
     if not os.path.isdir(pasta):
         return None
-    fx = sorted(f for f in os.listdir(pasta) if f.lower().endswith((".mp3", ".m4a", ".wav", ".aac", ".ogg")))
+    fx = sorted(f for f in os.listdir(pasta) if f.lower().endswith((".mp3", ".m4a", ".wav", ".aac", ".ogg"))
+                and not f.startswith("21-handel"))  # YouTube reivindicou a melodia (Short de 16/12/2026)
     if not fx:
         return None
     return os.path.join(pasta, fx[int(hashlib.md5(semente.encode()).hexdigest(), 16) % len(fx)])
