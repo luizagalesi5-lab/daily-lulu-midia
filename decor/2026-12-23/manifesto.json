@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-23",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Seu quarto mais aconchegante 🤍",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-1223-1.jpg",
+     "produto": "43909471609",
+     "nome": "colcha cobre-leito",
+     "codigo": "",
+     "cenario": "quarto-cama (aberto)"
+    },
+    {
+     "arquivo": "decor-1223-2.jpg",
+     "produto": "29490649664",
+     "nome": "abajur plissado",
+     "codigo": "",
+     "cenario": "quarto-criado-noite (perto, noite)"
+    },
+    {
+     "arquivo": "decor-1223-3.jpg",
+     "produto": "51060825665",
+     "nome": "umidificador branco",
+     "codigo": "",
+     "cenario": "quarto-comoda (perto)"
+    },
+    {
+     "arquivo": "decor-1223-4.jpg",
+     "produto": "58255022784",
+     "nome": "capas de almofada",
+     "codigo": "",
+     "cenario": "quarto-cama (perto)"
+    },
+    {
+     "arquivo": "decor-1223-5.jpg",
+     "produto": "18957880985",
+     "nome": "cesta de palha",
+     "codigo": "",
+     "cenario": "quarto-comoda (perto)"
+    },
+    {
+     "arquivo": "decor-1223-6.jpg",
+     "produto": "58253823210",
+     "nome": "espelho de chão",
+     "codigo": "",
+     "cenario": "quarto-criado-noite (aberto)"
+    }
+   ]
+  }
+ ]
+}
