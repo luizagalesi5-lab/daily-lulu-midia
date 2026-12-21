@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-21 17:09 UTC",
+ "itens": {
+  "43909471609": {
+   "itemId": 43909471609,
+   "productName": "Cobre Leito Só Belle 400 Fios Toque Macio Aconchegante E Confortavel",
+   "priceMin": "55",
+   "sales": 947,
+   "commissionRate": "0.21",
+   "ratingStar": "4.5",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "29490649664": {
+   "itemId": 29490649664,
+   "productName": "Abajur de Mesa Retrátil Recarregável LED Quente para Quarto/Escritório/Sala",
+   "priceMin": "44.84",
+   "sales": 736,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "51060825665": {
+   "itemId": 51060825665,
+   "productName": "Umidificador De Ar Ambiente 400ml Difusor Ultrassônico Aromatizador LED Bivolt Silencioso Portátil purificador Casa",
+   "priceMin": "29.99",
+   "sales": 124,
+   "commissionRate": "0.15",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58255022784": {
+   "itemId": 58255022784,
+   "productName": "Kit 2 Capas de Almofada Suede Veludo 45x45 com Zíper Reforçado Decoração Sala Sofá",
+   "priceMin": "18.99",
+   "sales": 849,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "18957880985": {
+   "itemId": 18957880985,
+   "productName": "Cesta Redonda Wolff com Alça e Forro Tecido Bege 27cm Organizadora Multiuso para Decoração Banheiro Quarto Sala e Closet",
+   "priceMin": "31.9",
+   "sales": 156,
+   "commissionRate": "0.14",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58253823210": {
+   "itemId": 58253823210,
+   "productName": "Espelho Retangular Com Suporte Chão 115 x 36cm Moderno",
+   "priceMin": "132",
+   "sales": 218,
+   "commissionRate": "0.16",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}
