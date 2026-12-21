@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-25",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Últimos looks que amei 🤍",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58220145340",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "20998184271",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "53961163661",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "23493552844",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Looks pra festa à noite ✨",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "58209537832",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "58269708519",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "22595162548",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "58220682427",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}

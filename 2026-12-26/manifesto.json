@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-26",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Looks pra viajar no verão ☀️",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "14452174551",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "58218184358",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "21299857390",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "22198979438",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Looks pra um jantar especial 🥂",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "58201723864",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "22499193848",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "58219948592",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "58264125568",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
