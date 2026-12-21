@@ -49,7 +49,8 @@
      "produto": "21898268298",
      "nome": "organizador giratório",
      "codigo": "",
-     "cenario": "ang5-canto (perto)"
+     "cenario": "ang5-canto (perto)",
+     "corte_ig": 0.17
     }
    ]
   }

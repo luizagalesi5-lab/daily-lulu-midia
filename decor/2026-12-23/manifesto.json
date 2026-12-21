@@ -28,7 +28,8 @@
      "produto": "51060825665",
      "nome": "umidificador branco",
      "codigo": "",
-     "cenario": "quarto-comoda (perto)"
+     "cenario": "quarto-comoda (perto)",
+     "corte_ig": 0.15
     },
     {
      "arquivo": "decor-1223-4.jpg",
@@ -49,7 +50,8 @@
      "produto": "58253823210",
      "nome": "espelho de chão",
      "codigo": "",
-     "cenario": "quarto-criado-noite (aberto)"
+     "cenario": "quarto-criado-noite (aberto)",
+     "corte_ig": 0.2
     }
    ]
   }
