@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-22 03:21 UTC",
+ "itens": {
+  "20597987665": {
+   "itemId": 20597987665,
+   "productName": "Jarra De Vidro 1,3 Litros Com Tampa Grande Litros Água Suco Drinks",
+   "priceMin": "28.88",
+   "sales": 550,
+   "commissionRate": "0.22",
+   "ratingStar": "4.9",
+   "periodStartTime": 1782874800,
+   "periodEndTime": 1798772399,
+   "noAr": true
+  },
+  "21699552487": {
+   "itemId": 21699552487,
+   "productName": "05 Potes de Vidro Hermético Transparente Tampa Bambu Porta Alimentos",
+   "priceMin": "79.9",
+   "sales": 1306,
+   "commissionRate": "0.16",
+   "ratingStar": "4.9",
+   "periodStartTime": 1782874800,
+   "periodEndTime": 1798772399,
+   "noAr": true
+  },
+  "19299895194": {
+   "itemId": 19299895194,
+   "productName": "Kit Jogo Americano Sousplat de Couro com Porta Copos para Mesa Jantar com 2 4 6 8 Peças Premium",
+   "priceMin": "19.9",
+   "sales": 670,
+   "commissionRate": "0.18",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "21199562435": {
+   "itemId": 21199562435,
+   "productName": "Porta Guardanapos Cestinha, Utensílio Doméstico, Acessório Cozinha, Retrô Designs 4 You",
+   "priceMin": "22.9",
+   "sales": 223,
+   "commissionRate": "0.13",
+   "ratingStar": "4.6",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22499204057": {
+   "itemId": 22499204057,
+   "productName": "Escadinha Decorativa Suporte para Pano De Prato Decoração Cozinha",
+   "priceMin": "15.08",
+   "sales": 314,
+   "commissionRate": "0.15",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23093209487": {
+   "itemId": 23093209487,
+   "productName": "Centro de Mesa Giratorio Wolff de Vidro Temperado 45cm para Decoracao Mesa de Jantar Sala e Mesa Posta Elegante Casa Uso",
+   "priceMin": "99.99",
+   "sales": 167,
+   "commissionRate": "0.14",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}
