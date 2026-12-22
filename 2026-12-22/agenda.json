@@ -100,6 +100,107 @@
    "titulo": "Vestido midi de poá preto soltinho para o dia a dia 🖤",
    "pasta": "1094867428102110306",
    "link": "https://s.shopee.com.br/8AYW7YAVCi"
+  },
+  {
+   "chave": "ig-2",
+   "canal": "instagram",
+   "dueAt": "2026-12-22T20:30:00-03:00",
+   "texto": "Inspo look tardezinha 🌅\nPra ver o pôr do sol bem linda 🌅\nAchadinhos da Shopee. Qual é o seu favorito? Salva na pastinha!\nO link de cada peça tá na bio 🔗\n\n#lookinspiracao #outfitinspo #lookverao #modafeminina #roupasfemininas #dailydalulu",
+   "imagens": [
+    "igr2-1.jpg",
+    "igr2-2.jpg",
+    "igr2-3.jpg",
+    "igr2-4.jpg"
+   ],
+   "alt": [
+    "Modelo com vestido midi de laise com botões e babado, verde",
+    "Modelo com cropped corset tomara que caia com bordado floral, preto",
+    "Modelo com vestido curto de tricô vazado com desenhos de sol e palmeira, amarelo claro",
+    "Modelo com vestido longo soltinho de costas nuas, chocolate"
+   ]
+  },
+  {
+   "chave": "yt-2",
+   "canal": "daily_youtube",
+   "dueAt": "2026-12-22T20:30:00-03:00",
+   "titulo": "Inspo look tardezinha #shorts",
+   "descricao": "Verde, jeans, amarelo ou chocolate: qual você usaria no fim de tarde?",
+   "imagens": [
+    "igr2-1.jpg",
+    "igr2-2.jpg",
+    "igr2-3.jpg",
+    "igr2-4.jpg"
+   ],
+   "abertura": [
+    "Inspo look",
+    "tardezinha"
+   ],
+   "final": [
+    "Qual você usaria no fim de tarde?",
+    "O link de cada look tá na descrição"
+   ],
+   "itens": [
+    {
+     "motivo": "Laise com botões na frente",
+     "nome": "Vestido de laise verde"
+    },
+    {
+     "motivo": "Bordado floral e bojo",
+     "nome": "Corset preto com jeans"
+    },
+    {
+     "motivo": "Tricô vazado com sol e palmeira",
+     "nome": "Vestido de tricô amarelo"
+    },
+    {
+     "motivo": "Costas nuas e alças finas",
+     "nome": "Vestido longo chocolate"
+    }
+   ]
+  },
+  {
+   "chave": "pin-2-1",
+   "canal": "pinterest",
+   "dueAt": "2026-12-22T20:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido midi de laise com bojo, botões na frente e babado na barra, mais de 400 vendidos.\n\nCódigo da peça na Shopee: BVF-DVG-SAV\n#vestidomidi #vestidolaise #modafeminina",
+   "imagem": "post2-1-pin.jpg",
+   "alt": "Modelo com vestido midi de laise com botões e babado, verde",
+   "titulo": "Vestido midi de laise verde com botões para a primavera e o verão 💚 achadinho da Shopee",
+   "pasta": "1094867428102110310",
+   "link": "https://s.shopee.com.br/7VIpKKZ6hS"
+  },
+  {
+   "chave": "pin-2-2",
+   "canal": "pinterest",
+   "dueAt": "2026-12-22T21:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nCropped corset com bojo, bordado floral e amarração nas costas, mais de 1.000 vendidos.\n\nCódigo da peça na Shopee: APE-FDS-DQZ\n#cropped #blusafeminina #modafeminina",
+   "imagem": "post2-2-pin.jpg",
+   "alt": "Modelo com cropped corset tomara que caia com bordado floral, preto",
+   "titulo": "Cropped corset preto com bordado floral para usar com jeans 🖤",
+   "pasta": "1094867428102006241",
+   "link": "https://s.shopee.com.br/7fcFWdpw0y"
+  },
+  {
+   "chave": "pin-2-3",
+   "canal": "pinterest",
+   "dueAt": "2026-12-22T21:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido curto regata de tricô vazado, com desenhos de sol e palmeira na frente, mais de 500 vendidos.\n\nCódigo da peça na Shopee: ANH-WJV-TNY\n#vestidocurto #modapraia #modafeminina",
+   "imagem": "post2-3-pin.jpg",
+   "alt": "Modelo com vestido curto de tricô vazado com desenhos de sol e palmeira, amarelo claro",
+   "titulo": "Vestido curto de tricô amarelo para praia e fim de tarde 💛 achadinho da Shopee",
+   "pasta": "1094867428101989956",
+   "link": "https://s.shopee.com.br/9V3uhnxTAP"
+  },
+  {
+   "chave": "pin-2-4",
+   "canal": "pinterest",
+   "dueAt": "2026-12-22T22:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido longo soltinho de alças finas e costas nuas, mais de 700 vendidos.\n\nCódigo da peça na Shopee: CAJ-ULX-EPV\n#vestidolongo #lookfesta #modafeminina",
+   "imagem": "post2-4-pin.jpg",
+   "alt": "Modelo com vestido longo soltinho de costas nuas, chocolate",
+   "titulo": "Vestido longo chocolate de costas nuas, alça fina 🤎",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/6fjiKobjou"
   }
  ]
 }

@@ -1,0 +1,206 @@
+{
+ "itens": [
+  {
+   "chave": "ig-1",
+   "canal": "instagram",
+   "dueAt": "2026-12-25T12:00:00-03:00",
+   "texto": "Últimos looks que amei 🤍\nFloral, linho terracota, body rosa e três marias: tudo achadinho da Shopee ✨\nQual é o seu favorito: 1, 2, 3 ou 4? Salva na pastinha!\nO link de cada peça tá na bio 🔗\n\n#lookdodia #inspiracaodelook #outfitinspo #modafeminina #roupasfemininas #dailydalulu",
+   "imagens": [
+    "igr1-1.jpg",
+    "igr1-2.jpg",
+    "igr1-3.jpg",
+    "igr1-4.jpg"
+   ],
+   "alt": [
+    "Modelo com vestido longo floral com busto torcido e fenda, preto",
+    "Modelo com conjunto de linho com blusa e bermuda, terracota",
+    "Modelo com body de um ombro só drapeado, rosa bebê",
+    "Modelo com vestido longo três marias com decote V, azul-marinho"
+   ]
+  },
+  {
+   "chave": "yt-1",
+   "canal": "daily_youtube",
+   "dueAt": "2026-12-25T12:00:00-03:00",
+   "titulo": "Últimos looks que amei #shorts",
+   "descricao": "Floral, linho, body e três marias: qual é a sua cara?",
+   "imagens": [
+    "igr1-1.jpg",
+    "igr1-2.jpg",
+    "igr1-3.jpg",
+    "igr1-4.jpg"
+   ],
+   "abertura": [
+    "Últimos looks",
+    "que amei"
+   ],
+   "final": [
+    "Qual é a sua cara? Comenta!",
+    "Links na descrição"
+   ],
+   "itens": [
+    {
+     "motivo": "Busto torcido e fenda",
+     "nome": "Vestido longo floral"
+    },
+    {
+     "motivo": "Blusa e bermuda de linho",
+     "nome": "Conjunto terracota"
+    },
+    {
+     "motivo": "Drapeado, vem em kit com 2",
+     "nome": "Body rosa um ombro"
+    },
+    {
+     "motivo": "Babados e decote V com bojo",
+     "nome": "Vestido três marias"
+    }
+   ]
+  },
+  {
+   "chave": "pin-1-1",
+   "canal": "pinterest",
+   "dueAt": "2026-12-25T12:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido longo de viscolinho floral, busto torcido, cintura marcada e alças, mais de 300 vendidos.\n\nCódigo da peça na Shopee: AEG-SZL-PTF\n#vestidolongo #lookverao #modafeminina",
+   "imagem": "post1-1-pin.jpg",
+   "alt": "Modelo com vestido longo floral com busto torcido e fenda, preto",
+   "titulo": "Vestido longo floral preto com busto torcido e fenda 🌸 achadinho da Shopee",
+   "pasta": "1094867428101989956",
+   "link": "https://s.shopee.com.br/40j3DNbnI0"
+  },
+  {
+   "chave": "pin-1-2",
+   "canal": "pinterest",
+   "dueAt": "2026-12-25T12:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nConjunto casual de linho com blusa e bermuda, mais de 300 vendidos.\n\nCódigo da peça na Shopee: BYZ-KVZ-QRK\n#conjuntofeminino #lookcasual #modafeminina",
+   "imagem": "post1-2-pin.jpg",
+   "alt": "Modelo com conjunto de linho com blusa e bermuda, terracota",
+   "titulo": "Conjunto de linho terracota: blusa e bermuda para o verão 🧡",
+   "pasta": "1094867428102110306",
+   "link": "https://s.shopee.com.br/6fjoOHjNZ4"
+  },
+  {
+   "chave": "pin-1-3",
+   "canal": "pinterest",
+   "dueAt": "2026-12-25T13:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nBody de um ombro só, drapeado (kit com 2), mais de 2.800 vendidos.\n\nCódigo da peça na Shopee: BHZ-VPW-RPM\n#bodyfeminino #lookcasual #modafeminina",
+   "imagem": "post1-3-pin.jpg",
+   "alt": "Modelo com body de um ombro só drapeado, rosa bebê",
+   "titulo": "Body rosa bebê de um ombro só para usar com jeans 🌸 achadinho da Shopee",
+   "pasta": "1094867428102006241",
+   "link": "https://s.shopee.com.br/9fNPxoFt1R"
+  },
+  {
+   "chave": "pin-1-4",
+   "canal": "pinterest",
+   "dueAt": "2026-12-25T13:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido longo de duna, três marias, com bojo e decote V, mais de 300 vendidos.\n\nCódigo da peça na Shopee: AJA-QNZ-HQF\n#vestidolongo #lookdomingo #modafeminina",
+   "imagem": "post1-4-pin.jpg",
+   "alt": "Modelo com vestido longo três marias com decote V, azul-marinho",
+   "titulo": "Vestido longo três marias azul-marinho com decote V 💙 achadinho da Shopee",
+   "pasta": "1094867428102110310",
+   "link": "https://s.shopee.com.br/7VIvNp24FU"
+  },
+  {
+   "chave": "ig-2",
+   "canal": "instagram",
+   "dueAt": "2026-12-25T20:30:00-03:00",
+   "texto": "Looks pra festa à noite: qual é o seu? ✨\nPreto, vinho, azul royal ou vermelho: 4 vestidos pra brilhar na festa ✨\nTudo da Shopee. Qual é o seu favorito: 1, 2, 3 ou 4?\nO link de cada peça tá na bio 🔗\n\n#lookfesta #vestidodefesta #inspiracaodelook #modafeminina #roupasfemininas #dailydalulu",
+   "imagens": [
+    "igr2-1.jpg",
+    "igr2-2.jpg",
+    "igr2-3.jpg",
+    "igr2-4.jpg"
+   ],
+   "alt": [
+    "Modelo com vestido longo ombro a ombro com fenda, preto",
+    "Modelo com vestido longo de festa com fenda, vinho",
+    "Modelo com vestido longo de um ombro só com babado e fenda, azul royal",
+    "Modelo com vestido curto drapeado frente única, vermelho"
+   ]
+  },
+  {
+   "chave": "yt-2",
+   "canal": "daily_youtube",
+   "dueAt": "2026-12-25T20:30:00-03:00",
+   "titulo": "Looks pra festa à noite #shorts",
+   "descricao": "Preto, vinho, azul royal ou vermelho: qual vestido você escolheria?",
+   "imagens": [
+    "igr2-1.jpg",
+    "igr2-2.jpg",
+    "igr2-3.jpg",
+    "igr2-4.jpg"
+   ],
+   "abertura": [
+    "Looks pra",
+    "festa à noite"
+   ],
+   "final": [
+    "1, 2, 3 ou 4? Comenta!",
+    "Links na descrição"
+   ],
+   "itens": [
+    {
+     "motivo": "Ombro a ombro e fenda lateral",
+     "nome": "Vestido preto com fenda"
+    },
+    {
+     "motivo": "Longo de festa, em duna",
+     "nome": "Vestido vinho"
+    },
+    {
+     "motivo": "Um ombro com babado e fenda",
+     "nome": "Vestido azul royal"
+    },
+    {
+     "motivo": "Drapeado e frente única",
+     "nome": "Vestido vermelho"
+    }
+   ]
+  },
+  {
+   "chave": "pin-2-1",
+   "canal": "pinterest",
+   "dueAt": "2026-12-25T20:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido longo ombro a ombro de viscolycra, com fenda lateral, mais de 500 vendidos.\n\nCódigo da peça na Shopee: CLQ-FRR-HRD\n#vestidolongo #lookfesta #modafeminina",
+   "imagem": "post2-1-pin.jpg",
+   "alt": "Modelo com vestido longo ombro a ombro com fenda, preto",
+   "titulo": "Vestido longo preto ombro a ombro com fenda para festa 🖤 achadinho da Shopee",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/8fUslybDwr"
+  },
+  {
+   "chave": "pin-2-2",
+   "canal": "pinterest",
+   "dueAt": "2026-12-25T21:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido longo de festa em duna, para formatura e casamento, mais de 1.000 vendidos.\n\nCódigo da peça na Shopee: AWG-NUH-HRZ\n#vestidodefesta #lookconvidada #modafeminina",
+   "imagem": "post2-2-pin.jpg",
+   "alt": "Modelo com vestido longo de festa com fenda, vinho",
+   "titulo": "Vestido longo vinho de festa para formatura e casamento 🍷",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/9pgqA7sqjB"
+  },
+  {
+   "chave": "pin-2-3",
+   "canal": "pinterest",
+   "dueAt": "2026-12-25T21:45:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido longo de duna, um ombro só com babado e fenda, mais de 700 vendidos.\n\nCódigo da peça na Shopee: BBX-KCQ-LKA\n#vestidolongo #lookconvidada #modafeminina",
+   "imagem": "post2-3-pin.jpg",
+   "alt": "Modelo com vestido longo de um ombro só com babado e fenda, azul royal",
+   "titulo": "Vestido longo azul royal de um ombro só com babado 💙 achadinho da Shopee",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/9fNPxpB9UM"
+  },
+  {
+   "chave": "pin-2-4",
+   "canal": "pinterest",
+   "dueAt": "2026-12-25T22:15:00-03:00",
+   "texto": "Veja cores, tamanhos e avaliações no link 👇\nVestido curto drapeado, frente única com amarração, mais de 1.900 vendidos.\n\nCódigo da peça na Shopee: BAK-XXE-BNH\n#vestidocurto #lookfesta #modafeminina",
+   "imagem": "post2-4-pin.jpg",
+   "alt": "Modelo com vestido curto drapeado frente única, vermelho",
+   "titulo": "Vestido curto vermelho drapeado frente única para festa ❤️",
+   "pasta": "1094867428102027495",
+   "link": "https://s.shopee.com.br/80FByldQVD"
+  }
+ ]
+}
