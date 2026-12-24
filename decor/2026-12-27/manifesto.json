@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-27",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Banheiro com cara de spa ✨",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-1227-1.jpg",
+     "produto": "23693095062",
+     "nome": "kit lavabo mármore",
+     "codigo": "",
+     "cenario": "banheiro-pia (perto)"
+    },
+    {
+     "arquivo": "decor-1227-2.jpg",
+     "produto": "45518067445",
+     "nome": "dispensers de sabonete",
+     "codigo": "",
+     "cenario": "banheiro-pia (perto)"
+    },
+    {
+     "arquivo": "decor-1227-3.jpg",
+     "produto": "22693905921",
+     "nome": "lixeira branca",
+     "codigo": "",
+     "cenario": "banheiro-pia (aberto)"
+    },
+    {
+     "arquivo": "decor-1227-4.jpg",
+     "produto": "58217047136",
+     "nome": "porta-cotonetes",
+     "codigo": "",
+     "cenario": "banheiro-pia (perto)"
+    },
+    {
+     "arquivo": "decor-1227-5.jpg",
+     "produto": "58253005545",
+     "nome": "potes de acrílico",
+     "codigo": "",
+     "cenario": "banheiro-pia (perto)"
+    },
+    {
+     "arquivo": "decor-1227-6.jpg",
+     "produto": "23399136915",
+     "nome": "prateleiras de acrílico",
+     "codigo": "",
+     "cenario": "banheiro-pia (parede)"
+    }
+   ]
+  }
+ ]
+}

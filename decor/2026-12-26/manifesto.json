@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-26",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Home office de Pinterest ✨",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-1226-1.jpg",
+     "produto": "20257637666",
+     "nome": "desk pad caramelo",
+     "codigo": "",
+     "cenario": "ang4-frente perto"
+    },
+    {
+     "arquivo": "decor-1226-2.jpg",
+     "produto": "23794209006",
+     "nome": "abajur cogumelo",
+     "codigo": "",
+     "cenario": "ang5-canto perto"
+    },
+    {
+     "arquivo": "decor-1226-3.jpg",
+     "produto": "55318067099",
+     "nome": "organizador ripado",
+     "codigo": "",
+     "cenario": "ang2-zoom perto"
+    },
+    {
+     "arquivo": "decor-1226-4.jpg",
+     "produto": "58203899022",
+     "nome": "kit 4 vasos",
+     "codigo": "",
+     "cenario": "ang1-lado média"
+    },
+    {
+     "arquivo": "decor-1226-5.jpg",
+     "produto": "58210162456",
+     "nome": "calendário de mesa",
+     "codigo": "",
+     "cenario": "ang3-cima de cima"
+    },
+    {
+     "arquivo": "decor-1226-6.jpg",
+     "produto": "58218273453",
+     "nome": "porta-pincéis rosa",
+     "codigo": "",
+     "cenario": "ang5-canto perto"
+    }
+   ]
+  }
+ ]
+}
