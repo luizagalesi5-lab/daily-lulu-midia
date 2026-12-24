@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-27",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Inspo look tardezinha ☀️",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "23094644378",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "58218065616",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "58267360902",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "22698831264",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Looks pra um date à noite 🥂",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "54665832598",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "23394949945",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "23498387956",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "58259487520",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}

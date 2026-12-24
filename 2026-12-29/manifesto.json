@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-29",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Ideias de looks pro Ano Novo 🥂",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58250051504",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "53655642554",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "58220429955",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "58263868684",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Looks casual chic pra salvar 🤍",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "23398687684",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "22995180498",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "22599040312",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "58265460969",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
