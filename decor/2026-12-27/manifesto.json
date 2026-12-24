@@ -28,7 +28,8 @@
      "produto": "22693905921",
      "nome": "lixeira branca",
      "codigo": "",
-     "cenario": "banheiro-pia (aberto)"
+     "cenario": "banheiro-pia (aberto)",
+     "corte_ig": 0.27
     },
     {
      "arquivo": "decor-1227-4.jpg",
