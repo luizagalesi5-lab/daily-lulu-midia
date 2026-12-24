@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-24 19:44 UTC",
+ "itens": {
+  "20257637666": {
+   "itemId": 20257637666,
+   "productName": "Desk Pad Grande Couro Caramelo Feltro Costurado Básico ",
+   "priceMin": "18.9",
+   "sales": 399,
+   "commissionRate": "0.25",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23794209006": {
+   "itemId": 23794209006,
+   "productName": "Abajur de Mesa Cogumelo LED Bivolt Luminária Decorativa Quarto Sala Cabeceira Setup Luz Quente",
+   "priceMin": "79.99",
+   "sales": 88,
+   "commissionRate": "0.23",
+   "ratingStar": "4.8",
+   "periodStartTime": 1793073588,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "55318067099": {
+   "itemId": 55318067099,
+   "productName": "Organizador de Mesa Ripado Porta Canetas Chaves Controle Remoto Objetos Escritório Aparador Quarto Sala",
+   "priceMin": "22.89",
+   "sales": 83,
+   "commissionRate": "0.23",
+   "ratingStar": "4.9",
+   "periodStartTime": 1789915440,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58203899022": {
+   "itemId": 58203899022,
+   "productName": "Kit 4 Vaso de Plantas Suculentas Vaso Decorativo em Gesso para e Cactos Decoração Sala Pequena Mesas",
+   "priceMin": "21.4",
+   "sales": 1658,
+   "commissionRate": "0.18",
+   "ratingStar": "4.5",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58210162456": {
+   "itemId": 58210162456,
+   "productName": "Calendário de Mesa Decorativo Escritório Plaquinhas Dourado Permanente Sala De Estar Decoração",
+   "priceMin": "23.75",
+   "sales": 250,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58218273453": {
+   "itemId": 58218273453,
+   "productName": "Porta Pincéis Maquiagem Organizador Mesa Porta Canetas Laço Elegante  3 em 1",
+   "priceMin": "26.91",
+   "sales": 419,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1792777995,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}

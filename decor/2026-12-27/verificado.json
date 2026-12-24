@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-24 19:44 UTC",
+ "itens": {
+  "23693095062": {
+   "itemId": 23693095062,
+   "productName": "Kit Banheiro Lavabo Pia Porta Escova Dente Sabonete Líquido Algodão Cotonete Organização Elegante",
+   "priceMin": "31.99",
+   "sales": 645,
+   "commissionRate": "0.25",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "45518067445": {
+   "itemId": 45518067445,
+   "productName": "Kit 2 Porta Sabonete 300ml Detergente Líquido Dispenser Dosador Moderno Banheiro Lavabo",
+   "priceMin": "27.9",
+   "sales": 100,
+   "commissionRate": "0.23",
+   "ratingStar": "4.9",
+   "periodStartTime": 1789795412,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22693905921": {
+   "itemId": 22693905921,
+   "productName": "Lixeira Cesto Clean 5 Litros Banheiro Escritório Quarto lavanderia lavabo Multiuso com Tampa Higiênica e Anel Porta Saco",
+   "priceMin": "39.9",
+   "sales": 1435,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58217047136": {
+   "itemId": 58217047136,
+   "productName": "Porta Cotonetes e Algodão em Disco com Tampa - Organizador para Banheiro e Maquiagem",
+   "priceMin": "19.99",
+   "sales": 979,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787829930,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58253005545": {
+   "itemId": 58253005545,
+   "productName": "🧴✨ Porta Cotonetes e Algodão com Tampa de Acrílico Transparente – Organizador Multiuso para Maquiagens, Elásticos, Banhe",
+   "priceMin": "13.3",
+   "sales": 726,
+   "commissionRate": "0.12",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23399136915": {
+   "itemId": 23399136915,
+   "productName": "Kit - 2 Prateleiras Acrílico Invisível Flutuante 38Cm Organizador De Banheiro Minimalista Moderno Com Suportes",
+   "priceMin": "39.9",
+   "sales": 689,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-24 19:43 UTC",
+ "itens": {
+  "58215936744": {
+   "itemId": 58215936744,
+   "productName": "Kit 2 Mantas Para Sofá ou Cama Luxo 2,10x1,20 Decorativa Protetora",
+   "priceMin": "38.99",
+   "sales": 970,
+   "commissionRate": "0.18",
+   "ratingStar": "4.6",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58208224816": {
+   "itemId": 58208224816,
+   "productName": "Cesto Porta Objetos Organizador de Mesa Decorativo e Porta Treco Moderno",
+   "priceMin": "35.73",
+   "sales": 1737,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22094672956": {
+   "itemId": 22094672956,
+   "productName": "Porta Retrato com Base Madeira e Vidro Duplo Personalizado Presente Romântico Decorativo",
+   "priceMin": "19.98",
+   "sales": 2454,
+   "commissionRate": "0.13",
+   "ratingStar": "4.7",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "50500547385": {
+   "itemId": 50500547385,
+   "productName": "Abajur Portátil LED com Bico para Garrafa Luminária Recarregável USB, Toque Touch, Decorativa para Mesa e Bar",
+   "priceMin": "37.8",
+   "sales": 674,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "46306153826": {
+   "itemId": 46306153826,
+   "productName": "Espelho Para Banheiro Redondo Penteadeira Decorativo Sala Quarto Hall Adnet Costurado 60cm Sem Alça",
+   "priceMin": "24.79",
+   "sales": 1108,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58254131538": {
+   "itemId": 58254131538,
+   "productName": "Cesto Florata Organizador de Mesa Porta Objetos Decorativo Centro de Mesa Moderno",
+   "priceMin": "49.9",
+   "sales": 148,
+   "commissionRate": "0.23",
+   "ratingStar": "4.7",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}
