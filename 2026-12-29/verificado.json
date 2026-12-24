@@ -1,0 +1,49 @@
+{
+ "geradoEm": "2026-12-24 21:38 UTC",
+ "itens": {
+  "22698831264": {
+   "itemId": 22698831264,
+   "productName": "Macacão Feminino Pantalona Romana Amarração Elegante Chique Sensorial Marrant",
+   "priceMin": "99.99",
+   "sales": 566,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58211309125": {
+   "itemId": 58211309125,
+   "productName": "Conjunto Feminino Cropped + Saia Midi Canelada Tricot Casual Tendência Versátil Moda Fashion",
+   "priceMin": "42.9",
+   "sales": 576,
+   "commissionRate": "0.17",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23398687684": {
+   "itemId": 23398687684,
+   "productName": "Conjunto Feminino Alfaiataria Camisa Manga Longa com Botões + Short Cintura Alta cor bege.",
+   "priceMin": "67.18",
+   "sales": 1055,
+   "commissionRate": "0.16",
+   "ratingStar": "4.7",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22698458616": {
+   "itemId": 22698458616,
+   "productName": "Conjunto Feminino Alfaiataria Cropped e Shorts Cintura Alta Viscolinho Elegante",
+   "priceMin": "62.99",
+   "sales": 486,
+   "commissionRate": "0.17",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}
