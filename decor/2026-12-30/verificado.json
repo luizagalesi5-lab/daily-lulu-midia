@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-25 22:16 UTC",
+ "itens": {
+  "53409645629": {
+   "itemId": 53409645629,
+   "productName": "Cortina Sala e Quarto Linho com Forro Microfibra Premium de Luxo",
+   "priceMin": "128.99",
+   "sales": 3146,
+   "commissionRate": "0.21",
+   "ratingStar": "4.7",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23297437603": {
+   "itemId": 23297437603,
+   "productName": "Tapete Sala 1,50 x 1,00 Quarto Peludo Felpudo Promoção Varias Cores",
+   "priceMin": "29.89",
+   "sales": 656,
+   "commissionRate": "0.13",
+   "ratingStar": "4.7",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58214035788": {
+   "itemId": 58214035788,
+   "productName": "Luminária de Mesa Moderna Touch com Controle Remoto, Luz LED de Cabeceira com Timer Ajustável",
+   "priceMin": "45.58",
+   "sales": 509,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "47800585641": {
+   "itemId": 47800585641,
+   "productName": "Organizador de Joias Gancho Coração Porta Bijuterias Colares e Pulseiras",
+   "priceMin": "10.76",
+   "sales": 1245,
+   "commissionRate": "0.14",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23999636323": {
+   "itemId": 23999636323,
+   "productName": "Porta Joias com Espelho LED Recarregável USB Organizador de Joias 4 Divisórias Luxo Rosa Preto",
+   "priceMin": "24.99",
+   "sales": 1313,
+   "commissionRate": "0.13",
+   "ratingStar": "5",
+   "periodStartTime": 1795530942,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "6085674950": {
+   "itemId": 6085674950,
+   "productName": "Cabideiro De Parede Estilo Sanfona Madeira Premium Sanfonado",
+   "priceMin": "14.99",
+   "sales": 398,
+   "commissionRate": "0.14",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}

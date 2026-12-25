@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-25 22:15 UTC",
+ "itens": {
+  "58269273079": {
+   "itemId": 58269273079,
+   "productName": "Kit 2 Capas Almofada 40x40 Suede Aveludado Zíper Invisível Decorativa Sofá Cama Sala Quarto",
+   "priceMin": "17.91",
+   "sales": 1978,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1790702144,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "41872872024": {
+   "itemId": 41872872024,
+   "productName": "Tapete Sala Felpudo 2,00x2,50/2,00X1,50 / 1,50X1,00 /2,00X0,60 /1,00X0,60 Vários Tamanhos",
+   "priceMin": "36.9",
+   "sales": 2042,
+   "commissionRate": "0.13",
+   "ratingStar": "4.6",
+   "periodStartTime": 1796379360,
+   "periodEndTime": 1811818799,
+   "noAr": true
+  },
+  "58216788175": {
+   "itemId": 58216788175,
+   "productName": "Luminaria de Piso  c/ Cúpula Moderna BiVolt Chão Estilo Minimalista Abajur LED Sala Estar Premium Design",
+   "priceMin": "99",
+   "sales": 396,
+   "commissionRate": "0.13",
+   "ratingStar": "4.5",
+   "periodStartTime": 1792719674,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22898186514": {
+   "itemId": 22898186514,
+   "productName": "Kit 4 Castiçal De Vidro  Porta Vela Decoração Solitário Luxo Mesa Enfeite Natal Cartiçal  Candelabro Suporte De vela",
+   "priceMin": "39.99",
+   "sales": 690,
+   "commissionRate": "0.14",
+   "ratingStar": "5",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58269434606": {
+   "itemId": 58269434606,
+   "productName": "Kit Vaso Decorativo com Bandeja HOME para Sala, Rack, Aparador e Centro de Mesa",
+   "priceMin": "16.49",
+   "sales": 219,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1791490033,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "5268123254": {
+   "itemId": 5268123254,
+   "productName": "Almofada Decorativa Nó Nozinho Escandinavo Sala/Quarto",
+   "priceMin": "19.99",
+   "sales": 500,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}
