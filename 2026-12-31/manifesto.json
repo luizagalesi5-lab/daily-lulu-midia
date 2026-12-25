@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-31",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Inspiração de looks pro verão ☀️",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58216784785",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "22994461779",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "50850063611",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "16568598152",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Looks pro feriado que amei 🤍",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "23795166439",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "22894694320",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "23592638658",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "22498989836",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}

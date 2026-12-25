@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-30",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Looks de Réveillon que amei 🤍",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "58262831138",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "58267337723",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "18897764334",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "47104994778",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Looks pra festa de fim de ano ✨",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "22393736844",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "58214794784",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "58267801182",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "23198673243",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}

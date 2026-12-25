@@ -1,0 +1,67 @@
+{
+ "data": "2027-01-01",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "12:00",
+   "cta": "Primeiros looks do ano 🤍",
+   "fotos": [
+    {
+     "arquivo": "p1a.jpg",
+     "produto": "22199483115",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1b.jpg",
+     "produto": "58265626535",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1c.jpg",
+     "produto": "58252947868",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p1d.jpg",
+     "produto": "22799140254",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  },
+  {
+   "post": 2,
+   "horario": "20:30",
+   "cta": "Looks pra um aniversário 🥂",
+   "fotos": [
+    {
+     "arquivo": "p2a.jpg",
+     "produto": "22698990692",
+     "num": "1",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2b.jpg",
+     "produto": "58216324839",
+     "num": "2",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2c.jpg",
+     "produto": "25594482276",
+     "num": "3",
+     "codigo": ""
+    },
+    {
+     "arquivo": "p2d.jpg",
+     "produto": "58256572912",
+     "num": "4",
+     "codigo": ""
+    }
+   ]
+  }
+ ]
+}
