@@ -21,7 +21,8 @@
      "produto": "41872872024",
      "nome": "tapete felpudo",
      "codigo": "",
-     "cenario": "sala-mesinha (aberto)"
+     "cenario": "sala-mesinha (aberto)",
+     "corte_ig": 0.27
     },
     {
      "arquivo": "decor-1228-3.jpg",
@@ -35,7 +36,8 @@
      "produto": "22898186514",
      "nome": "castiçais de vidro",
      "codigo": "",
-     "cenario": "sala-mesinha (perto)"
+     "cenario": "sala-mesinha (perto)",
+     "corte_ig": 0.27
     },
     {
      "arquivo": "decor-1228-5.jpg",
