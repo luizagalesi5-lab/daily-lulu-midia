@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-30",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Quarto aconchegante e organizado 🤍",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-1230-1.jpg",
+     "produto": "53409645629",
+     "nome": "cortina de linho",
+     "codigo": "",
+     "cenario": "quarto (janela)"
+    },
+    {
+     "arquivo": "decor-1230-2.jpg",
+     "produto": "23297437603",
+     "nome": "tapete bege",
+     "codigo": "",
+     "cenario": "quarto-cama (aberto)"
+    },
+    {
+     "arquivo": "decor-1230-3.jpg",
+     "produto": "58214035788",
+     "nome": "abajur touch",
+     "codigo": "",
+     "cenario": "quarto-criado-noite (perto)"
+    },
+    {
+     "arquivo": "decor-1230-4.jpg",
+     "produto": "47800585641",
+     "nome": "organizador de joias",
+     "codigo": "",
+     "cenario": "quarto-comoda (perto)"
+    },
+    {
+     "arquivo": "decor-1230-5.jpg",
+     "produto": "23999636323",
+     "nome": "porta-joias com espelho LED",
+     "codigo": "",
+     "cenario": "quarto-comoda (perto)"
+    },
+    {
+     "arquivo": "decor-1230-6.jpg",
+     "produto": "6085674950",
+     "nome": "cabideiro sanfona",
+     "codigo": "",
+     "cenario": "quarto-cama (perto)"
+    }
+   ]
+  }
+ ]
+}

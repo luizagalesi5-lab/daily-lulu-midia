@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-28",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Sala de revista com achadinhos da Shopee ✨",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-1228-1.jpg",
+     "produto": "58269273079",
+     "nome": "kit de capas de almofada",
+     "codigo": "",
+     "cenario": "sala-sofa (fechado)"
+    },
+    {
+     "arquivo": "decor-1228-2.jpg",
+     "produto": "41872872024",
+     "nome": "tapete felpudo",
+     "codigo": "",
+     "cenario": "sala-mesinha (aberto)"
+    },
+    {
+     "arquivo": "decor-1228-3.jpg",
+     "produto": "58216788175",
+     "nome": "luminária de piso",
+     "codigo": "",
+     "cenario": "sala-rack (aberto)"
+    },
+    {
+     "arquivo": "decor-1228-4.jpg",
+     "produto": "22898186514",
+     "nome": "castiçais de vidro",
+     "codigo": "",
+     "cenario": "sala-mesinha (perto)"
+    },
+    {
+     "arquivo": "decor-1228-5.jpg",
+     "produto": "58269434606",
+     "nome": "vaso com bandeja HOME",
+     "codigo": "",
+     "cenario": "sala-rack (perto)"
+    },
+    {
+     "arquivo": "decor-1228-6.jpg",
+     "produto": "5268123254",
+     "nome": "almofada nó verde",
+     "codigo": "",
+     "cenario": "sala-sofa (perto)"
+    }
+   ]
+  }
+ ]
+}

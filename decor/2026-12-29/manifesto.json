@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-29",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Cantinho do café dos sonhos 🤍",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-1229-1.jpg",
+     "produto": "58206930384",
+     "nome": "pote de café",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    },
+    {
+     "arquivo": "decor-1229-2.jpg",
+     "produto": "58203699746",
+     "nome": "bandeja de café da manhã",
+     "codigo": "",
+     "cenario": "jantar-mesa (perto)"
+    },
+    {
+     "arquivo": "decor-1229-3.jpg",
+     "produto": "54110125357",
+     "nome": "garrafa térmica",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    },
+    {
+     "arquivo": "decor-1229-4.jpg",
+     "produto": "21653372073",
+     "nome": "caixa de chás",
+     "codigo": "",
+     "cenario": "cozinha-bancada (de cima)"
+    },
+    {
+     "arquivo": "decor-1229-5.jpg",
+     "produto": "58273079512",
+     "nome": "açucareiro",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    },
+    {
+     "arquivo": "decor-1229-6.jpg",
+     "produto": "58252549276",
+     "nome": "bandeja de madeira",
+     "codigo": "",
+     "cenario": "jantar-mesa (de cima)"
+    }
+   ]
+  }
+ ]
+}
