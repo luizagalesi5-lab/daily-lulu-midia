@@ -1,0 +1,75 @@
+{
+ "itens": [
+  {
+   "chave": "ig-1",
+   "canal": "decor_instagram",
+   "dueAt": "2026-12-30T19:30:00-03:00",
+   "texto": "Quarto aconchegante e organizado 🤍\nCortina de linho, tapete felpudo, abajur touch, organizador de joias, porta-joias com espelho e cabideiro: 6 achadinhos da Shopee pro seu quarto.\n\nCopia o código da foto e cola na busca da Shopee 🛒\n\n#decoracaodequarto #quartoaconchegante #casadecorada #decordalulu #achadinhosdecasa #decoracao",
+   "imagens": [
+    "saida/ig1-1.jpg",
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "alt": [
+    "Cortina de linho com forro de microfibra",
+    "Tapete felpudo 1,50 x 1,00",
+    "Luminária de mesa touch com controle remoto",
+    "Organizador de joias de parede com ganchos de coração",
+    "Porta-joias com espelho de LED",
+    "Cabideiro de parede sanfona de madeira"
+   ]
+  },
+  {
+   "chave": "yt-1",
+   "canal": "decor_youtube",
+   "dueAt": "2026-12-30T19:30:00-03:00",
+   "imagens": [
+    "saida/ig1-1.jpg",
+    "saida/ig1-2.jpg",
+    "saida/ig1-3.jpg",
+    "saida/ig1-4.jpg",
+    "saida/ig1-5.jpg",
+    "saida/ig1-6.jpg"
+   ],
+   "titulo": "Quarto aconchegante e organizado com 6 achadinhos da Shopee #shorts",
+   "descricao": "Cortina de linho, tapete felpudo, abajur touch, organizador de joias, porta-joias com espelho e cabideiro, tudo achado na Shopee.",
+   "abertura": [
+    "Quarto aconchegante e organizado",
+    "6 achadinhos da Shopee pro seu quarto"
+   ],
+   "itens": [
+    {
+     "motivo": "Com forro de microfibra",
+     "nome": "Cortina de linho"
+    },
+    {
+     "motivo": "Bege e macio",
+     "nome": "Tapete felpudo"
+    },
+    {
+     "motivo": "Luz quente com controle",
+     "nome": "Abajur touch"
+    },
+    {
+     "motivo": "Gancho de coração, rosa",
+     "nome": "Organizador de joias"
+    },
+    {
+     "motivo": "Com espelho de LED",
+     "nome": "Porta-joias"
+    },
+    {
+     "motivo": "Madeira clara, extensível",
+     "nome": "Cabideiro sanfona"
+    }
+   ],
+   "final": [
+    "Qual você levaria?",
+    "Código na foto e link na descrição"
+   ]
+  }
+ ]
+}
