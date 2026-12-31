@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-31 00:28 UTC",
+ "itens": {
+  "18298991250": {
+   "itemId": 18298991250,
+   "productName": "Tapete Capacho Bem Vindo 60x40cm Porta de Entrada Antiderrapante Emborrachado Lavável Decorativo",
+   "priceMin": "23.9",
+   "sales": 362,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58269238454": {
+   "itemId": 58269238454,
+   "productName": "Sapateira Organizadora Vertical 6 Prateleiras Para Entrada Elegante",
+   "priceMin": "29.44",
+   "sales": 108,
+   "commissionRate": "0.19",
+   "ratingStar": "4.8",
+   "periodStartTime": 1790683917,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23394946349": {
+   "itemId": 23394946349,
+   "productName": "Sapateira 12 Pares MDF Branca Resistente Fácil Montagem  Organizador Hall Entrada",
+   "priceMin": "91.97",
+   "sales": 249,
+   "commissionRate": "0.16",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58259389273": {
+   "itemId": 58259389273,
+   "productName": "Bandeja Decorativa Oval Multiuso Porta Joias Perfumes Chaves Organizador para Banheiro Sala e Aparador",
+   "priceMin": "12.99",
+   "sales": 121,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1791490033,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "17442914180": {
+   "itemId": 17442914180,
+   "productName": "Porta Chaves LUMAI com Cesto Metálico Perfurado e 5 Ganchos de Bambu - Chaveiro Hall, Sala e Cozinha - Suporte de Chave",
+   "priceMin": "99.9",
+   "sales": 113,
+   "commissionRate": "0.13",
+   "ratingStar": "5",
+   "periodStartTime": 1790376209,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58257504246": {
+   "itemId": 58257504246,
+   "productName": "Tapete Capacho Super Absorvente Antiderrapante para Porta de Entrada Banheiro Cozinha",
+   "priceMin": "12.88",
+   "sales": 112,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}

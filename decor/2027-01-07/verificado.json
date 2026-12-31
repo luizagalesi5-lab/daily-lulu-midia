@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-31 00:29 UTC",
+ "itens": {
+  "23794071024": {
+   "itemId": 23794071024,
+   "productName": "Mesa Lateral Redonda Decorativa MDF 30cm para Sala Quarto Pé Palito",
+   "priceMin": "38",
+   "sales": 1720,
+   "commissionRate": "0.13",
+   "ratingStar": "4.7",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58272540673": {
+   "itemId": 58272540673,
+   "productName": "Manta de Tricô 100% Algodão para Sofá e Poltrona 150x130cm com Franjas  Decorativa Sala Maciê Home",
+   "priceMin": "39.9",
+   "sales": 133,
+   "commissionRate": "0.15",
+   "ratingStar": "4.7",
+   "periodStartTime": 1795209193,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "20797999446": {
+   "itemId": 20797999446,
+   "productName": "Velas clássicas aromáticas pote vidro 150g",
+   "priceMin": "28.4",
+   "sales": 163,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "22898870384": {
+   "itemId": 22898870384,
+   "productName": "Luminária De Mesa Sem Fio Com Toque Recarregável LED Moderna Abajur Restaurante Leitura COD",
+   "priceMin": "40.9",
+   "sales": 301,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23197775727": {
+   "itemId": 23197775727,
+   "productName": "Livro Caixa Decorativo Porta Objetos MDF Cru Bíblia Sagrada Livro Revista Papel Convite Medida 20,5x26,5x5",
+   "priceMin": "24.84",
+   "sales": 97,
+   "commissionRate": "0.23",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23998836812": {
+   "itemId": 23998836812,
+   "productName": "Kit 3 Mesas Lateral Forma Orgânica – Perfeitas para Sala, Quarto ou Escritório- Envio Imediato!",
+   "priceMin": "99.89",
+   "sales": 699,
+   "commissionRate": "0.13",
+   "ratingStar": "4.5",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}
