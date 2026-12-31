@@ -1,0 +1,71 @@
+{
+ "geradoEm": "2026-12-31 00:32 UTC",
+ "itens": {
+  "23094140657": {
+   "itemId": 23094140657,
+   "productName": "Pote de Vidro Hermético Tampa de Bambu Kit 2 ou 3 Potes Porta Mantimentos Canelado Âmbar Cozinha",
+   "priceMin": "56.91",
+   "sales": 239,
+   "commissionRate": "0.13",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "23994191319": {
+   "itemId": 23994191319,
+   "productName": "Kit 6 Potes Hermético 1,1 Litro Armazenar Alimento Organizar",
+   "priceMin": "65.94",
+   "sales": 283,
+   "commissionRate": "0.23",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58216453943": {
+   "itemId": 58216453943,
+   "productName": "Porta Ovos Acrílico Capacidade 32 Ovos Organizador Gaveteiro Dupla Capacidade Geladeira",
+   "priceMin": "28.99",
+   "sales": 1680,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58211293674": {
+   "itemId": 58211293674,
+   "productName": "Kit 7 Organizador Acrílico Modular Geladeira Gavetas Maquiagem Cristal",
+   "priceMin": "24.9",
+   "sales": 1403,
+   "commissionRate": "0.13",
+   "ratingStar": "4.6",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "58269076381": {
+   "itemId": 58269076381,
+   "productName": "Porta Pano de Prato Adesivo Sem Furos Organizador de Cozinha Premium Preto Branco Fixação Forte 3M",
+   "priceMin": "17.2",
+   "sales": 244,
+   "commissionRate": "0.13",
+   "ratingStar": "4.8",
+   "periodStartTime": 1790977737,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  },
+  "46458708478": {
+   "itemId": 46458708478,
+   "productName": "Escorredor Louça 12 ou 10 Pratos Porta Talheres Copos Talher Aço Carbono Bancada Apartamento Prático",
+   "priceMin": "65.9",
+   "sales": 207,
+   "commissionRate": "0.16",
+   "ratingStar": "4.9",
+   "periodStartTime": 1787713200,
+   "periodEndTime": 32503651199,
+   "noAr": true
+  }
+ }
+}
