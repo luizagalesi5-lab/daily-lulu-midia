@@ -1,0 +1,57 @@
+{
+ "data": "2027-01-07",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Cantinho de leitura na sala 🤍",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-0107-1.jpg",
+     "produto": "23794071024",
+     "nome": "mesa lateral redonda",
+     "codigo": "",
+     "cenario": "sala-sofa"
+    },
+    {
+     "arquivo": "decor-0107-2.jpg",
+     "produto": "58272540673",
+     "nome": "manta de tricô terracota",
+     "codigo": "",
+     "cenario": "sala-sofa"
+    },
+    {
+     "arquivo": "decor-0107-3.jpg",
+     "produto": "20797999446",
+     "nome": "vela aromática",
+     "codigo": "",
+     "cenario": "sala-mesinha"
+    },
+    {
+     "arquivo": "decor-0107-4.jpg",
+     "produto": "22898870384",
+     "nome": "luminária sem fio",
+     "codigo": "",
+     "cenario": "sala-mesinha"
+    },
+    {
+     "arquivo": "decor-0107-5.jpg",
+     "produto": "23197775727",
+     "nome": "caixa livro decorativa",
+     "codigo": "",
+     "cenario": "sala-mesinha"
+    },
+    {
+     "arquivo": "decor-0107-6.jpg",
+     "produto": "23998836812",
+     "nome": "mesas laterais orgânicas",
+     "codigo": "",
+     "cenario": "sala-sofa"
+    }
+   ]
+  }
+ ]
+}

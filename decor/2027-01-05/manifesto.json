@@ -1,0 +1,57 @@
+{
+ "data": "2027-01-05",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Passeio pela entrada da casa ✨",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-0105-1.jpg",
+     "produto": "18298991250",
+     "nome": "capacho bem-vindo cinza",
+     "codigo": "",
+     "cenario": "entrada-aparador (aberto)"
+    },
+    {
+     "arquivo": "decor-0105-2.jpg",
+     "produto": "58269238454",
+     "nome": "sapateira vertical preta",
+     "codigo": "",
+     "cenario": "entrada-aparador (aberto)"
+    },
+    {
+     "arquivo": "decor-0105-3.jpg",
+     "produto": "23394946349",
+     "nome": "sapateira branca",
+     "codigo": "",
+     "cenario": "entrada-aparador (aberto)"
+    },
+    {
+     "arquivo": "decor-0105-4.jpg",
+     "produto": "58259389273",
+     "nome": "bandeja oval preta",
+     "codigo": "",
+     "cenario": "entrada-aparador (perto)"
+    },
+    {
+     "arquivo": "decor-0105-5.jpg",
+     "produto": "17442914180",
+     "nome": "porta-chaves com cesta",
+     "codigo": "",
+     "cenario": "entrada-aparador (perto)"
+    },
+    {
+     "arquivo": "decor-0105-6.jpg",
+     "produto": "58257504246",
+     "nome": "tapete HOME",
+     "codigo": "",
+     "cenario": "entrada-aparador (aberto)"
+    }
+   ]
+  }
+ ]
+}

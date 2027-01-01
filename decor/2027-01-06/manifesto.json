@@ -1,0 +1,57 @@
+{
+ "data": "2027-01-06",
+ "posts": [
+  {
+   "post": 1,
+   "horario": "19:30",
+   "capa": "Cozinha organizada e bonita 🤍",
+   "capa_topo": 0.19,
+   "capa_topo_ig": 0.05,
+   "capa_topo_t7": 0.055,
+   "fotos": [
+    {
+     "arquivo": "decor-0106-1.jpg",
+     "produto": "23094140657",
+     "nome": "potes de vidro âmbar",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    },
+    {
+     "arquivo": "decor-0106-2.jpg",
+     "produto": "23994191319",
+     "nome": "potes herméticos",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    },
+    {
+     "arquivo": "decor-0106-3.jpg",
+     "produto": "58216453943",
+     "nome": "porta-ovos",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    },
+    {
+     "arquivo": "decor-0106-4.jpg",
+     "produto": "58211293674",
+     "nome": "organizador de talheres",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    },
+    {
+     "arquivo": "decor-0106-5.jpg",
+     "produto": "58269076381",
+     "nome": "porta-pano de parede",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    },
+    {
+     "arquivo": "decor-0106-6.jpg",
+     "produto": "46458708478",
+     "nome": "escorredor de louça",
+     "codigo": "",
+     "cenario": "cozinha-bancada (perto)"
+    }
+   ]
+  }
+ ]
+}
